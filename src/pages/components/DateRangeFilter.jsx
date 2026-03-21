@@ -64,7 +64,7 @@ export default function DateRangeFilter({ min, max, dateRange, onChangeCommitted
         marks={marks}
         min={min}
         max={max}
-        value={dateRange}
+        value={uiRange}
         onChange={handleChange}
         onChangeCommitted={handleCommitted}
         valueLabelDisplay="auto"

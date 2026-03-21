@@ -2,7 +2,7 @@ import { useRef, useMemo, useState, useCallback, useEffect } from "react";
 import { useOutletContext } from 'react-router';
 
 import { DateTime } from "luxon";
-import { Paper, Typography } from '@mui/material';
+import { Backdrop, CircularProgress, Paper, Typography } from '@mui/material';
 
 import { useJsApiLoader } from "@react-google-maps/api";
 import { Map, APIProvider, useMap } from "@vis.gl/react-google-maps";
@@ -99,6 +99,8 @@ export default function GoogleMaps() {
 
   const initialRange = [DateTime.now().year - 10, MAX_DATE_YEAR];
   const [appliedDateRange, setAppliedDateRange] = useState(initialRange);
+  const [pendingDateRange, setPendingDateRange] = useState(null);
+  const [isApplyingDateFilter, setIsApplyingDateFilter] = useState(false);
   const [minYear, maxYear] = appliedDateRange;
 
   const { isLoaded } = useJsApiLoader({
@@ -190,7 +192,44 @@ export default function GoogleMaps() {
     setSelectedMarkerId(null);
     setActiveState((prev) => (prev === abbrev ? null : abbrev));
   }, []);
-  
+
+  const handleDateRangeCommitted = useCallback((nextRange) => {
+    if (!Array.isArray(nextRange)) return;
+
+    if (
+      nextRange[0] === appliedDateRange[0] &&
+      nextRange[1] === appliedDateRange[1]
+    ) {
+      return;
+    }
+
+    setSelectedMarkerId(null);
+    setPendingDateRange(nextRange);
+    setIsApplyingDateFilter(true);
+  }, [appliedDateRange]);
+
+  useEffect(() => {
+    if (!pendingDateRange) return;
+
+    let applyFrame = 0;
+    let settleFrame = 0;
+
+    applyFrame = window.requestAnimationFrame(() => {
+      setAppliedDateRange(pendingDateRange);
+      setPendingDateRange(null);
+
+      // Wait one more paint so the overlay stays visible while the filtered markers redraw.
+      settleFrame = window.requestAnimationFrame(() => {
+        setIsApplyingDateFilter(false);
+      });
+    });
+
+    return () => {
+      if (applyFrame) window.cancelAnimationFrame(applyFrame);
+      if (settleFrame) window.cancelAnimationFrame(settleFrame);
+    };
+  }, [pendingDateRange]);
+
   return isLoaded ? (
     <div className="advanced-marker">
       <APIProvider
@@ -198,9 +237,21 @@ export default function GoogleMaps() {
         libraries={['marker']}
       >
         <div id="map-container" style={{ position: 'relative' }}>
+          <Backdrop
+            open={isApplyingDateFilter}
+            sx={{
+              position: 'absolute',
+              zIndex: 11,
+              color: '#fff',
+              backgroundColor: 'rgba(10, 16, 12, 0.34)',
+            }}
+          >
+            <CircularProgress color="inherit" size={36} thickness={4.2} />
+          </Backdrop>
+
           <Map
             mapTypeControlOptions={{ style: google.maps.MapTypeControlStyle.DROPDOWN_MENU }}
-            mapId={import.meta.env.VITE_GOOGLE_MAPS_MAP_ID}
+            mapId={import.meta.env.VITE_GOOGLE_MAPS_ID}
             style={mapStyle}
             reuseMaps
             defaultCenter={mapCenter}
@@ -261,8 +312,8 @@ export default function GoogleMaps() {
               min={MIN_DATE_YEAR}
               max={MAX_DATE_YEAR}
               dateRange={appliedDateRange}
-              onChangeCommitted={setAppliedDateRange}
-              />
+              onChangeCommitted={handleDateRangeCommitted}
+            />
           </Paper>
         </div>
       </APIProvider>
