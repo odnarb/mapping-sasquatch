@@ -29,6 +29,64 @@ const mapCenter = {
 
 const thisYear = DateTime.now().year;
 
+function latRad(lat) {
+  const sin = Math.sin((lat * Math.PI) / 180);
+  const radX2 = Math.log((1 + sin) / (1 - sin)) / 2;
+
+  return Math.max(Math.min(radX2, Math.PI), -Math.PI) / 2;
+}
+
+function getBoundsZoom(bounds, map, padding = 64, maxZoom = 16) {
+  const mapDiv = map?.getDiv?.();
+  const width = Math.max((mapDiv?.clientWidth ?? 0) - padding * 2, 1);
+  const height = Math.max((mapDiv?.clientHeight ?? 0) - padding * 2, 1);
+  const ne = bounds?.getNorthEast?.();
+  const sw = bounds?.getSouthWest?.();
+
+  if (!ne || !sw) return maxZoom;
+
+  const lngDiff = ne.lng() - sw.lng();
+  const lngFraction = ((lngDiff < 0 ? lngDiff + 360 : lngDiff) || 0.000001) / 360;
+  const latFraction = Math.max((latRad(ne.lat()) - latRad(sw.lat())) / Math.PI, 0.000001);
+  const latZoom = Math.log2(height / 256 / latFraction);
+  const lngZoom = Math.log2(width / 256 / lngFraction);
+
+  return Math.max(0, Math.min(Math.floor(Math.min(latZoom, lngZoom)), maxZoom));
+}
+
+function animateMapZoom(map, targetZoom, stepDelay = 120) {
+  if (!map || !Number.isFinite(targetZoom)) return () => { };
+
+  let cancelled = false;
+  let timeoutId = 0;
+
+  const tick = () => {
+    if (cancelled) return;
+
+    const currentZoom = map.getZoom() ?? 0;
+
+    if (Math.abs(currentZoom - targetZoom) < 0.1) {
+      map.setZoom(targetZoom);
+      return;
+    }
+
+    const nextZoom =
+      currentZoom < targetZoom
+        ? Math.min(currentZoom + 1, targetZoom)
+        : Math.max(currentZoom - 1, targetZoom);
+
+    map.setZoom(nextZoom);
+    timeoutId = window.setTimeout(tick, stepDelay);
+  };
+
+  tick();
+
+  return () => {
+    cancelled = true;
+    if (timeoutId) window.clearTimeout(timeoutId);
+  };
+}
+
 function lowerBound(arr, targetTs) {
   let low = 0;
   let high = arr.length;
@@ -66,12 +124,25 @@ function ClusterController({ markerInstances }) {
   const map = useMap();
   const clustererRef = useRef(null);
   const rafRef = useRef(0);
+  const stopZoomAnimationRef = useRef(() => { });
 
   useEffect(() => {
     if (!map) return;
 
     if (!clustererRef.current) {
-      clustererRef.current = new MarkerClusterer({ map });
+      clustererRef.current = new MarkerClusterer({
+        map,
+        onClusterClick: (_, cluster, currentMap) => {
+          stopZoomAnimationRef.current?.();
+
+          const bounds = cluster.bounds;
+          if (!bounds) return;
+
+          const targetZoom = getBoundsZoom(bounds, currentMap);
+          currentMap.panTo(cluster.position);
+          stopZoomAnimationRef.current = animateMapZoom(currentMap, targetZoom);
+        },
+      });
     }
 
     const clusterer = clustererRef.current;
@@ -89,6 +160,14 @@ function ClusterController({ markerInstances }) {
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
     };
   }, [map, markerInstances]);
+
+  useEffect(() => {
+    return () => {
+      stopZoomAnimationRef.current?.();
+      clustererRef.current?.setMap?.(null);
+      clustererRef.current = null;
+    };
+  }, []);
 
   return null;
 }
