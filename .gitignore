@@ -88,6 +88,7 @@ out
 # Nuxt.js build / generate output
 .nuxt
 dist
+/dist-private/
 
 # Gatsby files
 .cache/
@@ -148,3 +149,12 @@ dist-ssr
 *.sw?
 
 data/*
+/tmp/
+__pycache__/
+*.py[cod]
+/docs/redesign/concepts/national/reports.json
+# Ship the finding aids, keep original source text and media local.
+/public/bfro-reviewed/*
+!/public/bfro-reviewed/index.json
+/public/bobbie-short/*
+!/public/bobbie-short/index.json

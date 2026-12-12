@@ -1,62 +1,26 @@
-import {
-    Box,
-    Container,
-    Paper,
-    Stack,
-    Typography,
-    Button,
-    Link,
-} from "@mui/material";
+import { Link } from 'react-router'
+import { LuArrowRight } from 'react-icons/lu'
+import SupportLinks from '../atlas/SupportLinks'
+import ridge from '../atlas/art/ridge.png'
 
 export default function Donate() {
-    return (
-        <Container maxWidth="sm">
-            <Paper elevation={1} sx={{ p: { xs: 2, sm: 3 }, mt: 4, borderRadius: 2 }}>
-                <Stack spacing={2} textAlign="left">
-                    <Typography variant="h4" component="h1">
-                        Support Mapping Sasquatch
-                    </Typography>
-
-                    <Typography variant="body1">
-                        Mapping Sasquatch is a free, open-source project dedicated to preserving and analyzing
-                        encounter data without paywalls, ads, or hidden agendas.
-                    </Typography>
-
-                    <Typography variant="body1">
-                        Community support directly funds development, infrastructure, and new features such as
-                        improved mapping, filtering, and AI-assisted pattern analysis.
-                    </Typography>
-
-                    <Typography variant="body2" color="text.secondary">
-                        Donations are entirely optional. The platform remains public regardless of contribution.
-                    </Typography>
-
-                    <Button
-                        variant="contained"
-                        size="large"
-                        href="https://www.gofundme.com/f/mapping-sasquatch"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Donate via GoFundMe
-                    </Button>
-
-                    <Typography variant="caption" color="text.secondary">
-                        Prefer not to donate? You can still explore the data or contribute to
-                        the project on GitHub.
-                    </Typography>
-
-                    <Typography variant="caption">
-                        <Link
-                            href="https://github.com/odnarb/mapping-sasquatch"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View the project on GitHub
-                        </Link>
-                    </Typography>
-                </Stack>
-            </Paper>
-        </Container>
-    );
+  return <article className="project-story project-support">
+    <div className="project-spread">
+      <div>
+        <h1>Keep the atlas free.</h1>
+        <p>Mapping Sasquatch is an independent project. Contributions help cover map services, hosting and the work of bringing more collections online.</p>
+        <SupportLinks/>
+        <small>Donations are optional. Everyone has the same access to the archive.</small>
+      </div>
+      <img src={ridge} alt="Illustration of a trail along a golden mountain ridge"/>
+    </div>
+    <section className="project-essay">
+      <h2>Other ways to help</h2>
+      <div>
+        <p>Found a misplaced pin or a date that conflicts with an account? Open an issue on GitHub with the collection name, report number or page, and a link to the published source. Leave out private addresses and witness contact details.</p>
+        <p>Developers can help improve the map, contribute a new importer or test the interface on a phone.</p>
+        <Link to="/sources" className="ar-link">Explore the source records <LuArrowRight/></Link>
+      </div>
+    </section>
+  </article>
 }

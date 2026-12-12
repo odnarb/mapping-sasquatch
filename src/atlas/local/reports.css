@@ -1,0 +1,164 @@
+.ar-page:has(.local-reports) { padding-bottom: 0; scroll-padding-bottom: 88px }
+.local-reports {
+  padding-bottom: 52px;
+  display: grid;
+  grid-template-columns: minmax(245px, 29%) minmax(0,1fr);
+  gap: clamp(45px, 6.3vw, 94px);
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+.local-reports :is(h1,h2,h3,h4,p,fieldset,legend,dl,dd) { margin: 0; padding: 0; border: 0 }
+.local-reports :is(fieldset,label) { min-width: 0 }
+.local-reports small { color: var(--sub); font: 460 13px/1.55 var(--sans) }
+.local-reports :is(button,a) { min-height: 42px }
+.local-reports :is(button,a) svg { width: 17px; height: 17px; stroke-width: 1.8 }
+.local-reports button:disabled { opacity: .52 }
+.lr-guide { position: sticky; top: 28px; align-self: start }
+.lr-guide > img { width: 100%; height: clamp(122px,20dvh,214px); display: block; object-fit: cover; object-position: center 75%; border-radius: 4px }
+.lr-guide nav { padding-block: 15px; border-bottom: 1px solid var(--line) }
+.lr-guide button { display: flex; align-items: center; gap: 15px; width: 100%; color: var(--sub); font-size: 15px; min-height: 50px }
+.lr-guide nav strong { font-weight: 545 }
+.lr-guide button:hover, .lr-guide button[aria-current], .lr-guide .lr-shelf:hover { color: var(--rust) }
+.lr-guide button[aria-current] strong { font-weight: 740 }
+.lr-guide nav span {
+  display: grid; place-items: center; width: 29px; height: 29px; border-radius: 50%;
+  border: 1px solid #aab8ac; font: 500 13px/1 var(--mono); position: relative;
+}
+.lr-guide button:not(:last-child) span::after { content: ''; position: absolute; height: 21px; top: 28px; width: 1px; background: #bdc8bc }
+.lr-guide [aria-current] span { color: var(--bright); border-color: var(--rust); background: var(--rust) }
+.lr-guide .lr-shelf { gap: 10px; color: var(--ink); font-weight: 650; min-height: 60px }
+.lr-shelf b { margin-left: auto; font: 500 15px var(--mono); color: var(--rust) }
+.lr-private, .lr-local { display: flex; align-items: flex-start; gap: 9px }
+.lr-private svg, .lr-local svg { margin-top: 2px; color: var(--forest); width: 17px; height: 17px }
+.lr-mobile { display: none }
+.lr-main { min-width: 0; display: grid; grid-template-columns: minmax(0,1fr); gap: 22px }
+.lr-title { padding-bottom: 23px; border-bottom: 1px solid var(--line) }
+.lr-title h1 { margin-top: 4px; font: 540 clamp(43px, 4.25vw, 62px)/1.02 var(--serif); letter-spacing: -.04em; text-wrap: balance; outline: none }
+.lr-title p { font-size: 16px; line-height: 1.5; color: var(--sub); margin-top: 10px; max-width: 64ch; text-wrap: pretty }
+.lr-main form, .lr-sheet, .lr-detail, .lr-files, .lr-infra { display: grid; gap: 23px; grid-template-columns: minmax(0,1fr) }
+.lr-sheet { animation: lr-appear .22s ease-out }
+@keyframes lr-appear { from { opacity: .65; transform: translateY(3px) } }
+.lr-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 16px }
+.lr-field, .lr-choices legend { display: block; font-weight: 665; font-size: 15px }
+.lr-field small, .lr-choices small { display: inline-block; margin-left: 8px }
+.local-reports :is(input:not([type=file]),textarea,select) {
+  display: block; color: var(--ink); background: var(--bright); width: 100%; min-width: 0; margin-top: 8px;
+  font: 460 15px/1.5 var(--sans); padding: 11px 13px; border: 1px solid #b2bdb0; border-radius: 7px;
+}
+.local-reports :is(input,textarea)::placeholder { color: var(--sub); opacity: 1 }
+.local-reports textarea { resize: vertical; padding: 14px 16px; font-size: 16px; line-height: 1.6 }
+.local-reports textarea[rows="7"] { font: 430 20px/1.55 var(--serif); padding: 17px 18px; min-height: 185px; height: clamp(190px,25vh,325px) }
+.local-reports textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
+.local-reports .lr-help { margin-top: -16px }
+.lr-choices > div { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px }
+.lr-choices button {
+  background: var(--bright); border-radius: 7px; border: 1px solid #c6cec1;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-weight: 555;
+  padding: 8px 13px; min-height: 41px;
+}
+.lr-choices button:hover { border-color: var(--forest) }
+.lr-choices button[aria-pressed=true] { background: var(--forest); color: var(--bright); border-color: var(--forest) }
+.lr-choices button[aria-pressed=true] svg { width: 15px; height: 15px; stroke-width: 2.5; color: #ffe2bc }
+.lr-main form > footer, .lr-row, .lr-done { display: flex; align-items: center; gap: 6px 18px; flex-wrap: wrap }
+.lr-main form > footer {
+  border-top: 1px solid var(--line); padding: 16px 0; position: sticky; bottom: 0; background: var(--paper); z-index: 1;
+}
+.lr-main form > footer button { display: flex; font-weight: 620; align-items: center; gap: 7px; padding: 0 4px }
+.lr-main form > footer .ar-action { margin-left: auto; min-height: 48px; padding: 0 19px; font-size: 15px }
+.lr-cancel { color: var(--sub) }
+.lr-main .lr-local { margin-top: -24px }
+.lr-main :is(button,textarea,input,select,a,summary) { scroll-margin: 18px 0 100px }
+.lr-main [role=alert], .lr-back:hover,.lr-cancel:hover { color: var(--rust) }
+.lr-notice { color: var(--forest); display: flex; align-items: center; gap: 9px; font-weight: 635 }
+.lr-groups { margin-top: -22px }
+.lr-group { border-bottom: 1px solid var(--line) }
+.lr-group:last-child { border-bottom: 0 }
+.lr-group-head { display: flex; align-items: center; gap: 15px; width: 100%; text-align: left; padding-block: 16px }
+.lr-group-head span { min-width: 0; flex: 1 }
+.lr-group-head strong { font-size: 17px; font-weight: 640 }
+.lr-group-head small { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; margin-top: 2px }
+.lr-group-head:hover, .lr-group-head[aria-expanded=true], .lr-group[data-selected=true] .lr-group-head { color: var(--rust) }
+.lr-group-head svg:first-child { width: 23px; height: 23px; stroke-width: 1.6 }
+.lr-group-head[aria-expanded=true] svg:last-child, .lr-entry[open] summary svg { transform: rotate(180deg) }
+.lr-group[data-selected=true] .lr-group-head small { color: var(--forest) }
+.lr-detail { padding: 6px 0 12px 38px; gap: 19px }
+.lr-infra { gap: 10px; padding: 17px; border-radius: 6px; background: var(--tint) }
+.lr-infra button { text-align: left; width: fit-content }
+.lr-done { padding: 0 0 22px 38px; justify-content: space-between }
+.lr-files { gap: 14px }
+.lr-drop {
+  display: grid; place-items: center; gap: 10px; background: var(--bright);
+  border: 1.5px dashed #7c9586; border-radius: 9px; padding: 26px 17px;
+}
+.lr-drop:hover, .lr-drop[data-over=true] { background: var(--tint); border-color: var(--forest) }
+.lr-drop strong, .lr-drop > span { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 5px; font-size: 16px; color: var(--rust) }
+.lr-drop strong span { color: var(--ink); font-weight: 515 }
+.lr-drop > span { gap: 16px; color: var(--forest) }
+.lr-drop > span svg { width: 25px; height: 25px; stroke-width: 1.6 }
+.lr-file { display: grid; gap: 12px; grid-template-columns: minmax(0,1fr); border-top: 1px solid var(--line); padding-top: 14px }
+.lr-file > button { justify-self: start }
+.lr-original { display: flex; align-items: center; justify-content: space-between; gap: 5px 12px; flex-wrap: wrap }
+.lr-original > span { display: flex; gap: 8px; align-items: center; font-weight: 640; min-width: 0 }
+.lr-original > span small { flex: none }
+.lr-original :is(video,audio,img) { width: 100%; display: block; max-height: 42vh; object-fit: contain; background: var(--tint); border-radius: 6px }
+.lr-review { display: grid; gap: 20px; grid-template-columns: minmax(0,1fr) }
+.lr-review > section { padding-bottom: 16px; border-bottom: 1px solid var(--line) }
+.lr-review > section:last-child { border-bottom: 0; padding-bottom: 0 }
+.lr-review header { display: flex; align-items: center; justify-content: space-between; gap: 12px }
+.lr-review h3 { font: 560 26px/1.13 var(--serif); letter-spacing: -.028em }
+.lr-review h4 { font-size: 16px; margin-top: 12px }
+.lr-review p { font-size: 16px; white-space: pre-wrap; line-height: 1.65; margin-top: 8px }
+.lr-review dl > div { display: grid; grid-template-columns: minmax(105px, 26%) 1fr; gap: 16px; padding-top: 8px }
+.lr-review dt { color: var(--sub) }
+.lr-review dd { white-space: pre-wrap }
+.lr-entry { border-top: 1px solid var(--line) }
+.lr-entry summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px 0 }
+.lr-entry summary::-webkit-details-marker { display: none }
+.lr-entry summary:hover { color: var(--rust) }
+.lr-entry summary strong { display: block; font: 560 26px/1.12 var(--serif); letter-spacing: -.02em }
+.lr-entry summary small { display: block; margin-top: 6px }
+.lr-entry .lr-row { padding: 5px 0 18px }
+.lr-entry .lr-review { padding: 20px; background: var(--bright); border-radius: 8px }
+.lr-entry .lr-review h3 { font-size: 21px }
+@media (max-width: 960px) {
+  .lr-grid { grid-template-columns: minmax(0,1fr) }
+  .lr-guide { position: static }
+  .lr-detail,.lr-done { padding-left: 0 }
+}
+@media (max-width: 760px) {
+  .local-reports { display: block }
+  .lr-guide { display: none }
+  .lr-main { gap: 18px }
+  .lr-main form, .lr-sheet { gap: 20px }
+  .lr-mobile { display: flex; justify-content: space-between; align-items: center; gap: 9px; flex-wrap: wrap }
+  .lr-mobile label { display: grid; font: 500 12px var(--mono); color: var(--sub); gap: 3px }
+  .local-reports .lr-mobile label select { font: 650 14px var(--sans); border: 0; width: fit-content; padding: 0; margin: 0; color: var(--ink); background: none }
+  .lr-mobile button.ar-link { font-size: 13px; gap: 6px }
+  .lr-title { padding-bottom: 15px }
+  .lr-title h1 { font-size: clamp(38px,9.6vw,50px); margin: 0 }
+  .lr-title p { font-size: 15px; margin-top: 8px }
+  .lr-main form > footer { gap: 6px 12px; padding-block: 12px max(12px, env(safe-area-inset-bottom)) }
+  .lr-main form:has(input:focus,textarea:focus) > footer { position: static }
+  .lr-main form > footer .ar-action { padding-inline: 14px }
+  .lr-main form > footer span { display: none }
+  .lr-group { min-width: 0 }
+  .lr-groups { margin-top: -18px }
+  .lr-group-head { gap: 12px }
+  .lr-group-head strong { font-size: 16px }
+  .lr-group-head small { white-space: normal; line-height: 1.4 }
+  .lr-entry .lr-review { padding: 15px }
+  .lr-review dl > div { display: flex; flex-direction: column; gap: 2px }
+  .local-reports :is(input:not([type=file]),textarea,select:not(.lr-mobile select)) { font-size: 16px }
+  .lr-choices button { flex: auto; padding-inline: 12px }
+  .lr-drop strong span { display: none }
+  .lr-main .lr-local { margin-top: -12px }
+  .ar-page:has(.local-reports) .project-body { margin-top: 12px }
+}
+@media (max-width: 385px) {
+  .lr-mobile label { display: grid; gap: 4px }
+  .lr-main form > footer { gap: 4px }
+  .lr-main form > footer :is(.lr-back,.lr-cancel) { font-size: 13px }
+  .lr-main form > footer .ar-action { padding-inline: 9px; font-size: 14px }
+  .lr-main form > footer .ar-action svg:first-child { display: none }
+  .lr-main form > footer .lr-back svg { display: none }
+}

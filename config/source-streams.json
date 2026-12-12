@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "youtube_bigfoot_society",
+      "name": "Bigfoot Society",
+      "platform": "youtube",
+      "enabled": false,
+      "handle": "BigfootSociety",
+      "channel_id": null,
+      "publisher_group": "bigfoot_society",
+      "activation_note": "Verify channel identity with a bounded API sample; metadata discovery only."
+    },
+    {
+      "id": "youtube_sasquatch_chronicles",
+      "name": "Sasquatch Chronicles official channel",
+      "platform": "youtube",
+      "enabled": false,
+      "handle": "sasquatchchronicles",
+      "channel_id": "UCKaj8rccZ9n6d0dPgHsZmBg",
+      "publisher_group": "sasquatch_chronicles",
+      "activation_note": "Verify channel identity with a bounded API sample; metadata discovery only."
+    },
+    {
+      "id": "youtube_sasquatch_theory",
+      "name": "SASQUATCH THEORY",
+      "platform": "youtube",
+      "enabled": false,
+      "handle": "SASQUATCHTHEORY",
+      "channel_id": "UCxoEnj_MmdmaZn39_lYQMfQ",
+      "publisher_group": "sasquatch_theory",
+      "activation_note": "Verify channel identity with a bounded API sample; metadata discovery only."
+    },
+    {
+      "id": "youtube_my_bigfoot_sighting",
+      "name": "My Bigfoot Sighting",
+      "platform": "youtube",
+      "enabled": false,
+      "handle": "MyBigfootSighting",
+      "channel_id": null,
+      "publisher_group": "vic_cundiff",
+      "activation_note": "Verify channel identity with a bounded API sample; metadata discovery only."
+    },
+    {
+      "id": "youtube_yowie_witness_reports",
+      "name": "Yowiehunters Witness Reports",
+      "platform": "youtube",
+      "enabled": false,
+      "handle": "YowieSightings",
+      "channel_id": "UCJc4xuqi8BHCOm_PxIhP66Q",
+      "publisher_group": "australian_yowie_research",
+      "activation_note": "Verify channel identity with a bounded API sample; metadata discovery only."
+    },
+    {
+      "id": "youtube_rmso",
+      "name": "Rocky Mountain Sasquatch",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "RMSObigfoot",
+      "channel_id": "UCb2B7zBcor24wwAIhEFAUpQ",
+      "publisher_group": "rmso",
+      "publisher_url": "https://www.rockymountainsasquatch.com/",
+      "aliases": ["RMSO", "RMSObigfoot", "Rocky Mountain Sasquatch Organization"],
+      "activation_note": "Recent public uploads only. Check for repeated reports across the blog, videos and social posts."
+    },
+    {
+      "id": "youtube_cabin_in_the_woods",
+      "name": "Cabin in the Woods",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "cabininthewoods517",
+      "channel_id": "UCEHibL-s83HaKEwrCvljTrw",
+      "publisher_group": "cabin_in_the_woods",
+      "aliases": ["Cabin in the Woods 517", "cabininthewoods517"],
+      "activation_note": "Robert Maxwell's channel. Distinguish interviews and first-person reports from expeditions and general discussion."
+    },
+    {
+      "id": "youtube_base_camp_chris",
+      "name": "Base Camp Chris",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "basecampchris",
+      "channel_id": "UC9d3IC4jpy9NmdISrwjIX0g",
+      "publisher_group": "base_camp_chris",
+      "aliases": ["BaseCampChris"],
+      "activation_note": "Separate submitted accounts from narration and compilations. Filter unrelated camping stories."
+    },
+    {
+      "id": "youtube_subarctic_alaska_sasquatch",
+      "name": "Subarctic Alaska Sasquatch",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "subarcticalaskasasquatch",
+      "channel_id": "UCcCU9zeM05A1pLz3DxQPIWw",
+      "publisher_group": "subarctic_alaska_sasquatch",
+      "publisher_url": "https://subarcticalaskasasquatch.com/",
+      "aliases": ["SubarcticAlaskaSasquatch"],
+      "activation_note": "Fred Roehl's channel. Distinguish individual accounts from compilations and commentary."
+    },
+    {
+      "id": "web_rmso",
+      "name": "Rocky Mountain Sasquatch Organization blog",
+      "platform": "web",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "rmsobigfoot",
+      "feed_url": "https://rmsobigfoot.blogspot.com/feeds/posts/default",
+      "blog_id": "5674484373741200236",
+      "publisher_group": "rmso",
+      "activation_note": "Check original accounts against the channel and existing reports. Keep editorial summaries and external reposts separate."
+    },
+    {
+      "id": "x-bfro-updates",
+      "name": "BFRO Updates",
+      "platform": "x",
+      "enabled": false,
+      "handle": "BFRO_Updates",
+      "activation_note": "Verify identity and report yield; configure spending controls before enabling paid reads."
+    },
+    {
+      "id": "x-matt-moneymaker",
+      "name": "Matt Moneymaker",
+      "platform": "x",
+      "enabled": false,
+      "handle": "MattMoneymaker1",
+      "activation_note": "Verify identity and report yield; configure spending controls before enabling paid reads."
+    },
+    {
+      "id": "x-sasquatch-chronicles",
+      "name": "Sasquatch Chronicles",
+      "platform": "x",
+      "enabled": false,
+      "handle": "sasquatchchron",
+      "activation_note": "Verify identity and report yield; configure spending controls before enabling paid reads."
+    },
+    {
+      "id": "x-bigfoot-society",
+      "name": "Bigfoot Society",
+      "platform": "x",
+      "enabled": false,
+      "handle": "bigfoot_society",
+      "activation_note": "Verify identity and report yield; configure spending controls before enabling paid reads."
+    },
+    {
+      "id": "x-thomas-marcum",
+      "name": "Thomas Marcum / The Crypto Crew",
+      "platform": "x",
+      "enabled": false,
+      "handle": "ThomasMarcumTCC",
+      "activation_note": "Verify identity and report yield; configure spending controls before enabling paid reads."
+    },
+    {
+      "id": "x-rmso-provisional",
+      "name": "Rocky Mountain Sasquatch / RMSO",
+      "platform": "x",
+      "enabled": false,
+      "handle": "RMSOBigfoot",
+      "publisher_group": "rmso",
+      "identity_status": "historical_publisher_link_current_ownership_unverified",
+      "identity_evidence": "https://rmsobigfoot.blogspot.com/2018/04/",
+      "activation_note": "RMSO linked this handle in 2018. Verify present ownership, report yield and spending limits before enabling paid reads."
+    },
+    {
+      "id": "reddit-bigfoot",
+      "name": "r/bigfoot",
+      "platform": "reddit",
+      "enabled": false,
+      "access_approved": false,
+      "subreddit": "bigfoot",
+      "activation_note": "Document Reddit approval for the actual independent-analysis use case before enabling."
+    },
+    {
+      "id": "reddit-bigfootsightings",
+      "name": "r/bigfootsightings",
+      "platform": "reddit",
+      "enabled": false,
+      "access_approved": false,
+      "subreddit": "bigfootsightings",
+      "activation_note": "Document Reddit approval for the actual independent-analysis use case before enabling."
+    }
+  ]
+}

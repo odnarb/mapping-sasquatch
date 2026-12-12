@@ -1,0 +1,1352 @@
+{
+  "audited_at": "2026-10-08",
+  "catalog_path": "data\\Bobbie-Short-sightings-catalog.json",
+  "catalog_sha256": "3235c32639baddea4ac445e808f3ab5277a3d34cb3a8c032591c29f75eafc8cf",
+  "source_page_files": [
+    {
+      "part": "part1",
+      "path": "data\\analysis\\bobbie-short-audit\\source-text\\part1-pages.json",
+      "file_sha256": "3f479eab9029f31c19dfc876f1cf90e2c5c391855990e733f89407506dc28525",
+      "pdf_sha256": "48b0e58bdfcf6d94ca66df2a95f34d91df0e2eb232d8f9ff3513386568a13b9b",
+      "physical_pages": 157
+    },
+    {
+      "part": "part2",
+      "path": "data\\analysis\\bobbie-short-audit\\source-text\\part2-pages.json",
+      "file_sha256": "50c6b3d3173fde1d0ac374dc58af6df378176e53012ef83b6f6b2b159c666fc3",
+      "pdf_sha256": "e8b232f478c54f59c5af70d8bcb928f0ff4414784dd233d36511bfaffbcf131f",
+      "physical_pages": 406
+    }
+  ],
+  "conclusion": "The 353 records are extraction chunks with inconsistent incident boundaries. They are not a validated count of sightings or independent incidents. The source text is valuable; inherited date/location/behavior attributes need incident-level re-extraction and review.",
+  "counts": {
+    "records": 353,
+    "by_part": {
+      "part2": 250,
+      "part1": 103
+    },
+    "unique_ids": 353,
+    "duplicate_id_count": 0,
+    "exact_normalized_narrative_duplicate_groups": 0,
+    "text_overlap_candidate_pairs": 3,
+    "high_text_overlap_pairs": 0,
+    "manually_confirmed_repeated_account_pairs": 2,
+    "repeated_nonincident_quotation_pairs": 1,
+    "multi_page_chunks": 272,
+    "chunks_at_least_6_pages": 21,
+    "source_span_errors": 0,
+    "calendar_invalid_dates": 0,
+    "selected_year_absent_from_narrative": 0,
+    "selected_year_differs_from_first_mentioned_year_screen": 76,
+    "region_name_collision_flags": 21,
+    "manually_confirmed_nonincident_only_chunks_minimum": 1,
+    "max_remaining_candidates_after_known_back_matter_exclusion": 352
+  },
+  "count_interpretation": "352 is only the number of remaining candidate chunks after excluding known back matter, not an upper/lower bound on incidents. Other chunks contain zero, one, or several incidents. Exact/near text matching cannot establish incident independence. First-year mismatches are a review screen, not proven errors.",
+  "schema": {
+    "top_level_key_issues": [],
+    "nested_type_counts": {
+      "behaviors": {
+        "list": 317,
+        "NoneType": 36
+      },
+      "behaviors[]": {
+        "str": 1049
+      },
+      "date": {
+        "dict": 353
+      },
+      "date.day": {
+        "int": 108
+      },
+      "date.month": {
+        "str": 165
+      },
+      "date.year": {
+        "int": 353
+      },
+      "evidence": {
+        "dict": 353
+      },
+      "evidence.audio_mentioned": {
+        "bool": 353
+      },
+      "evidence.photos_mentioned": {
+        "bool": 353
+      },
+      "evidence.tracks_mentioned": {
+        "bool": 353
+      },
+      "id": {
+        "str": 353
+      },
+      "location": {
+        "dict": 353
+      },
+      "location.city_state": {
+        "dict": 224,
+        "NoneType": 129
+      },
+      "location.city_state.city": {
+        "str": 224
+      },
+      "location.city_state.state": {
+        "str": 224
+      },
+      "location.county": {
+        "NoneType": 214,
+        "str": 139
+      },
+      "location.regions": {
+        "list": 353
+      },
+      "location.regions[]": {
+        "str": 530
+      },
+      "narrative": {
+        "str": 353
+      },
+      "physical_description": {
+        "dict": 241,
+        "NoneType": 112
+      },
+      "physical_description.beard": {
+        "bool": 9
+      },
+      "physical_description.eye_color": {
+        "str": 9
+      },
+      "physical_description.genitalia_mentioned": {
+        "bool": 9
+      },
+      "physical_description.hair_colors": {
+        "list": 222
+      },
+      "physical_description.hair_colors[]": {
+        "str": 442
+      },
+      "physical_description.height_ft": {
+        "float": 74
+      },
+      "physical_description.teeth_note": {
+        "str": 24
+      },
+      "physical_description.weight_lb": {
+        "int": 27
+      },
+      "source": {
+        "dict": 353
+      },
+      "source.page_end": {
+        "int": 353
+      },
+      "source.page_start": {
+        "int": 353
+      },
+      "source.pdf": {
+        "str": 353
+      },
+      "summary": {
+        "str": 353
+      },
+      "witness": {
+        "dict": 353
+      },
+      "witness.name": {
+        "NoneType": 305,
+        "str": 48
+      }
+    },
+    "notes": "Uniform top-level keys do not validate semantic attributes. Null behavior/physical-description fields are represented explicitly."
+  },
+  "span_distribution_inclusive_pages": {
+    "1": 81,
+    "2": 161,
+    "3": 56,
+    "4": 20,
+    "5": 14,
+    "6": 7,
+    "7": 5,
+    "8": 3,
+    "9": 5,
+    "12": 1
+  },
+  "longest_chunks": [
+    {
+      "id": "part2_0002",
+      "part": "part2",
+      "page_start": 9,
+      "page_end": 20,
+      "inclusive_pages": 12,
+      "narrative_characters": 29119
+    },
+    {
+      "id": "part1_0102",
+      "part": "part1",
+      "page_start": 144,
+      "page_end": 152,
+      "inclusive_pages": 9,
+      "narrative_characters": 23948
+    },
+    {
+      "id": "part1_0005",
+      "part": "part1",
+      "page_start": 16,
+      "page_end": 23,
+      "inclusive_pages": 8,
+      "narrative_characters": 23344
+    },
+    {
+      "id": "part1_0014",
+      "part": "part1",
+      "page_start": 33,
+      "page_end": 41,
+      "inclusive_pages": 9,
+      "narrative_characters": 23073
+    },
+    {
+      "id": "part2_0032",
+      "part": "part2",
+      "page_start": 73,
+      "page_end": 81,
+      "inclusive_pages": 9,
+      "narrative_characters": 22125
+    },
+    {
+      "id": "part2_0160",
+      "part": "part2",
+      "page_start": 250,
+      "page_end": 258,
+      "inclusive_pages": 9,
+      "narrative_characters": 22010
+    },
+    {
+      "id": "part2_0175",
+      "part": "part2",
+      "page_start": 279,
+      "page_end": 287,
+      "inclusive_pages": 9,
+      "narrative_characters": 20813
+    },
+    {
+      "id": "part1_0015",
+      "part": "part1",
+      "page_start": 41,
+      "page_end": 47,
+      "inclusive_pages": 7,
+      "narrative_characters": 19324
+    },
+    {
+      "id": "part2_0068",
+      "part": "part2",
+      "page_start": 124,
+      "page_end": 130,
+      "inclusive_pages": 7,
+      "narrative_characters": 17190
+    },
+    {
+      "id": "part2_0248",
+      "part": "part2",
+      "page_start": 393,
+      "page_end": 399,
+      "inclusive_pages": 7,
+      "narrative_characters": 16766
+    },
+    {
+      "id": "part2_0179",
+      "part": "part2",
+      "page_start": 296,
+      "page_end": 302,
+      "inclusive_pages": 7,
+      "narrative_characters": 15874
+    },
+    {
+      "id": "part2_0142",
+      "part": "part2",
+      "page_start": 218,
+      "page_end": 224,
+      "inclusive_pages": 7,
+      "narrative_characters": 15276
+    },
+    {
+      "id": "part2_0024",
+      "part": "part2",
+      "page_start": 59,
+      "page_end": 64,
+      "inclusive_pages": 6,
+      "narrative_characters": 14781
+    },
+    {
+      "id": "part1_0019",
+      "part": "part1",
+      "page_start": 49,
+      "page_end": 54,
+      "inclusive_pages": 6,
+      "narrative_characters": 13671
+    },
+    {
+      "id": "part1_0077",
+      "part": "part1",
+      "page_start": 118,
+      "page_end": 122,
+      "inclusive_pages": 5,
+      "narrative_characters": 13513
+    },
+    {
+      "id": "part2_0011",
+      "part": "part2",
+      "page_start": 34,
+      "page_end": 39,
+      "inclusive_pages": 6,
+      "narrative_characters": 12643
+    },
+    {
+      "id": "part2_0173",
+      "part": "part2",
+      "page_start": 274,
+      "page_end": 278,
+      "inclusive_pages": 5,
+      "narrative_characters": 12454
+    },
+    {
+      "id": "part2_0166",
+      "part": "part2",
+      "page_start": 263,
+      "page_end": 268,
+      "inclusive_pages": 6,
+      "narrative_characters": 12331
+    },
+    {
+      "id": "part2_0072",
+      "part": "part2",
+      "page_start": 134,
+      "page_end": 138,
+      "inclusive_pages": 5,
+      "narrative_characters": 12107
+    },
+    {
+      "id": "part2_0239",
+      "part": "part2",
+      "page_start": 380,
+      "page_end": 384,
+      "inclusive_pages": 5,
+      "narrative_characters": 12032
+    }
+  ],
+  "invalid_source_span_ids": [],
+  "invalid_dates": [],
+  "selected_year_absent_ids": [],
+  "first_year_mismatch_screen": [
+    {
+      "id": "part2_0002",
+      "selected_year": 1990,
+      "first_year_mentioned": 1900
+    },
+    {
+      "id": "part2_0003",
+      "selected_year": 1966,
+      "first_year_mentioned": 1979
+    },
+    {
+      "id": "part2_0009",
+      "selected_year": 1969,
+      "first_year_mentioned": 2009
+    },
+    {
+      "id": "part2_0014",
+      "selected_year": 2012,
+      "first_year_mentioned": 2005
+    },
+    {
+      "id": "part2_0017",
+      "selected_year": 1999,
+      "first_year_mentioned": 1992
+    },
+    {
+      "id": "part2_0028",
+      "selected_year": 2011,
+      "first_year_mentioned": 1997
+    },
+    {
+      "id": "part2_0030",
+      "selected_year": 1992,
+      "first_year_mentioned": 1977
+    },
+    {
+      "id": "part2_0035",
+      "selected_year": 2009,
+      "first_year_mentioned": 1960
+    },
+    {
+      "id": "part2_0037",
+      "selected_year": 2001,
+      "first_year_mentioned": 1988
+    },
+    {
+      "id": "part2_0043",
+      "selected_year": 1958,
+      "first_year_mentioned": 1947
+    },
+    {
+      "id": "part2_0048",
+      "selected_year": 2011,
+      "first_year_mentioned": 2010
+    },
+    {
+      "id": "part2_0055",
+      "selected_year": 1966,
+      "first_year_mentioned": 2011
+    },
+    {
+      "id": "part2_0056",
+      "selected_year": 2002,
+      "first_year_mentioned": 1963
+    },
+    {
+      "id": "part2_0068",
+      "selected_year": 1805,
+      "first_year_mentioned": 2001
+    },
+    {
+      "id": "part2_0070",
+      "selected_year": 2011,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part2_0071",
+      "selected_year": 1784,
+      "first_year_mentioned": 1960
+    },
+    {
+      "id": "part2_0073",
+      "selected_year": 1975,
+      "first_year_mentioned": 1995
+    },
+    {
+      "id": "part2_0076",
+      "selected_year": 2011,
+      "first_year_mentioned": 1969
+    },
+    {
+      "id": "part2_0081",
+      "selected_year": 2012,
+      "first_year_mentioned": 1996
+    },
+    {
+      "id": "part2_0084",
+      "selected_year": 2010,
+      "first_year_mentioned": 1980
+    },
+    {
+      "id": "part2_0087",
+      "selected_year": 2000,
+      "first_year_mentioned": 1992
+    },
+    {
+      "id": "part2_0089",
+      "selected_year": 2008,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part2_0090",
+      "selected_year": 1992,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part2_0103",
+      "selected_year": 2003,
+      "first_year_mentioned": 1990
+    },
+    {
+      "id": "part2_0107",
+      "selected_year": 2002,
+      "first_year_mentioned": 1994
+    },
+    {
+      "id": "part2_0114",
+      "selected_year": 2008,
+      "first_year_mentioned": 2007
+    },
+    {
+      "id": "part2_0122",
+      "selected_year": 1904,
+      "first_year_mentioned": 1800
+    },
+    {
+      "id": "part2_0123",
+      "selected_year": 2005,
+      "first_year_mentioned": 2003
+    },
+    {
+      "id": "part2_0132",
+      "selected_year": 2012,
+      "first_year_mentioned": 1950
+    },
+    {
+      "id": "part2_0144",
+      "selected_year": 2010,
+      "first_year_mentioned": 1984
+    },
+    {
+      "id": "part2_0153",
+      "selected_year": 2007,
+      "first_year_mentioned": 1993
+    },
+    {
+      "id": "part2_0156",
+      "selected_year": 2003,
+      "first_year_mentioned": 2007
+    },
+    {
+      "id": "part2_0159",
+      "selected_year": 2011,
+      "first_year_mentioned": 2006
+    },
+    {
+      "id": "part2_0160",
+      "selected_year": 1999,
+      "first_year_mentioned": 2009
+    },
+    {
+      "id": "part2_0161",
+      "selected_year": 1973,
+      "first_year_mentioned": 2004
+    },
+    {
+      "id": "part2_0165",
+      "selected_year": 1909,
+      "first_year_mentioned": 2002
+    },
+    {
+      "id": "part2_0166",
+      "selected_year": 1959,
+      "first_year_mentioned": 1998
+    },
+    {
+      "id": "part2_0168",
+      "selected_year": 1976,
+      "first_year_mentioned": 1944
+    },
+    {
+      "id": "part2_0170",
+      "selected_year": 1967,
+      "first_year_mentioned": 2012
+    },
+    {
+      "id": "part2_0175",
+      "selected_year": 1914,
+      "first_year_mentioned": 1990
+    },
+    {
+      "id": "part2_0179",
+      "selected_year": 1998,
+      "first_year_mentioned": 1940
+    },
+    {
+      "id": "part2_0183",
+      "selected_year": 1995,
+      "first_year_mentioned": 1900
+    },
+    {
+      "id": "part2_0187",
+      "selected_year": 2012,
+      "first_year_mentioned": 1994
+    },
+    {
+      "id": "part2_0198",
+      "selected_year": 2009,
+      "first_year_mentioned": 1996
+    },
+    {
+      "id": "part2_0203",
+      "selected_year": 2003,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part2_0204",
+      "selected_year": 1996,
+      "first_year_mentioned": 1997
+    },
+    {
+      "id": "part2_0206",
+      "selected_year": 1972,
+      "first_year_mentioned": 1935
+    },
+    {
+      "id": "part2_0213",
+      "selected_year": 2012,
+      "first_year_mentioned": 2011
+    },
+    {
+      "id": "part2_0218",
+      "selected_year": 1999,
+      "first_year_mentioned": 1980
+    },
+    {
+      "id": "part2_0227",
+      "selected_year": 2009,
+      "first_year_mentioned": 1986
+    },
+    {
+      "id": "part2_0229",
+      "selected_year": 1974,
+      "first_year_mentioned": 2002
+    },
+    {
+      "id": "part2_0230",
+      "selected_year": 2001,
+      "first_year_mentioned": 1973
+    },
+    {
+      "id": "part2_0235",
+      "selected_year": 2001,
+      "first_year_mentioned": 1983
+    },
+    {
+      "id": "part2_0238",
+      "selected_year": 2001,
+      "first_year_mentioned": 1986
+    },
+    {
+      "id": "part2_0249",
+      "selected_year": 2010,
+      "first_year_mentioned": 1998
+    },
+    {
+      "id": "part1_0004",
+      "selected_year": 1991,
+      "first_year_mentioned": 1985
+    },
+    {
+      "id": "part1_0005",
+      "selected_year": 1784,
+      "first_year_mentioned": 1982
+    },
+    {
+      "id": "part1_0008",
+      "selected_year": 1889,
+      "first_year_mentioned": 1880
+    },
+    {
+      "id": "part1_0014",
+      "selected_year": 1934,
+      "first_year_mentioned": 1960
+    },
+    {
+      "id": "part1_0024",
+      "selected_year": 1999,
+      "first_year_mentioned": 2005
+    },
+    {
+      "id": "part1_0026",
+      "selected_year": 2001,
+      "first_year_mentioned": 1950
+    },
+    {
+      "id": "part1_0032",
+      "selected_year": 2008,
+      "first_year_mentioned": 2009
+    },
+    {
+      "id": "part1_0033",
+      "selected_year": 2001,
+      "first_year_mentioned": 1978
+    },
+    {
+      "id": "part1_0035",
+      "selected_year": 2003,
+      "first_year_mentioned": 2004
+    },
+    {
+      "id": "part1_0038",
+      "selected_year": 1988,
+      "first_year_mentioned": 2010
+    },
+    {
+      "id": "part1_0039",
+      "selected_year": 2000,
+      "first_year_mentioned": 2003
+    },
+    {
+      "id": "part1_0052",
+      "selected_year": 2008,
+      "first_year_mentioned": 2005
+    },
+    {
+      "id": "part1_0063",
+      "selected_year": 2007,
+      "first_year_mentioned": 1977
+    },
+    {
+      "id": "part1_0067",
+      "selected_year": 1975,
+      "first_year_mentioned": 1997
+    },
+    {
+      "id": "part1_0072",
+      "selected_year": 2008,
+      "first_year_mentioned": 1987
+    },
+    {
+      "id": "part1_0073",
+      "selected_year": 1998,
+      "first_year_mentioned": 1977
+    },
+    {
+      "id": "part1_0081",
+      "selected_year": 1999,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part1_0083",
+      "selected_year": 2011,
+      "first_year_mentioned": 1997
+    },
+    {
+      "id": "part1_0084",
+      "selected_year": 1981,
+      "first_year_mentioned": 1997
+    },
+    {
+      "id": "part1_0089",
+      "selected_year": 2005,
+      "first_year_mentioned": 1991
+    },
+    {
+      "id": "part1_0094",
+      "selected_year": 2011,
+      "first_year_mentioned": 2002
+    }
+  ],
+  "region_name_collision_flags": [
+    {
+      "id": "part2_0001",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0002",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0008",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0013",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0018",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0045",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0054",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0075",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0086",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0107",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0158",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0159",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part2_0201",
+      "longer_region": "West Virginia",
+      "unsupported_separate_region": "Virginia",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0025",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0026",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0045",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0046",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0047",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0070",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0091",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    },
+    {
+      "id": "part1_0092",
+      "longer_region": "New Mexico",
+      "unsupported_separate_region": "Mexico",
+      "rule": "shorter name has no standalone occurrence after removing longer name"
+    }
+  ],
+  "exact_normalized_narrative_duplicate_groups": [],
+  "text_overlap_method": "Lowercase alphanumeric tokens, unique 5-token shingles; candidate discovery excludes shingles present in >10 chunks; compare candidates with >=25 shared discovery shingles and >=40 shingles in the smaller text. Report complete-set containment >=0.35; high overlap >=0.65. These are inspection candidates, not automatic merges.",
+  "text_overlap_candidates": [
+    {
+      "ids": [
+        "part1_0033",
+        "part1_0049"
+      ],
+      "shared_5_token_shingles": 93,
+      "shorter_text_shingle_fraction": 0.5138,
+      "jaccard": 0.1629,
+      "screen": "partial_text_overlap",
+      "whole_chunk_duplicate_status": "not_determined",
+      "review_disposition": "same_account_repeated_within_larger_chunk",
+      "assessment": "The Fort Totten/Silas Ironheart account appears again after the Portage Island account in part1_0049. These chunks must be segmented before incident deduplication.",
+      "evidence": [
+        {
+          "id": "part1_0033",
+          "phrase": "I took this one lady back home",
+          "verified_physical_pages": [
+            68
+          ]
+        },
+        {
+          "id": "part1_0049",
+          "phrase": "I took this one lady back home",
+          "verified_physical_pages": [
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        "part2_0175",
+        "part1_0006"
+      ],
+      "shared_5_token_shingles": 223,
+      "shorter_text_shingle_fraction": 0.4735,
+      "jaccard": 0.0597,
+      "screen": "partial_text_overlap",
+      "whole_chunk_duplicate_status": "not_determined",
+      "review_disposition": "repeated_historical_quotation_not_incident_duplicate",
+      "assessment": "Shared text is a historical quotation about clothing, shelter and winter subsistence. The match does not establish that either whole chunk is a duplicate encounter.",
+      "evidence": [
+        {
+          "id": "part2_0175",
+          "phrase": "They wore no clothing of any description",
+          "verified_physical_pages": [
+            280
+          ]
+        },
+        {
+          "id": "part1_0006",
+          "phrase": "They wore no clothing of any description",
+          "verified_physical_pages": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        "part2_0195",
+        "part1_0022"
+      ],
+      "shared_5_token_shingles": 169,
+      "shorter_text_shingle_fraction": 0.3588,
+      "jaccard": 0.1981,
+      "screen": "partial_text_overlap",
+      "whole_chunk_duplicate_status": "not_determined",
+      "review_disposition": "same_named_historical_account_retold",
+      "assessment": "Both versions identify George Brusseau's grandfather Elliott and the 1944 Nighthawk account of two Sasquatch fighting. Wording differs, so exact matching misses this repeated account.",
+      "evidence": [
+        {
+          "id": "part2_0195",
+          "phrase": "George Brusseau",
+          "verified_physical_pages": [
+            321
+          ]
+        },
+        {
+          "id": "part2_0195",
+          "phrase": "grandfather Elliott",
+          "verified_physical_pages": [
+            321
+          ]
+        },
+        {
+          "id": "part1_0022",
+          "phrase": "George Brusseau",
+          "verified_physical_pages": [
+            56
+          ]
+        },
+        {
+          "id": "part1_0022",
+          "phrase": "grandfather Elliott",
+          "verified_physical_pages": [
+            56
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewed_examples": [
+    {
+      "id": "part2_0001",
+      "issue": "region_substring_collision",
+      "assessment": "Mexico is only mentioned as part of New Mexico. The Mexico region tag is unsupported as a separate country location. The chunk also extends from the encounter into author commentary and the next case introduction.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 7,
+        "page_end": 9
+      },
+      "inherited_date": {
+        "year": 2011,
+        "month": "March",
+        "day": 7
+      },
+      "inherited_location": {
+        "regions": [
+          "Mexico",
+          "New Mexico"
+        ],
+        "county": null,
+        "city_state": {
+          "city": "Thoreau",
+          "state": "New Mexico"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "March 7, 2011, in Thoreau",
+          "verified_physical_pages": [
+            7
+          ]
+        },
+        {
+          "phrase": "New Mexico",
+          "verified_physical_pages": [
+            7,
+            9
+          ]
+        },
+        {
+          "phrase": "Another incident in snow",
+          "verified_physical_pages": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2_0002",
+      "issue": "date_from_unrelated_commentary",
+      "assessment": "The opening railroad account places the event in winter 1950, with January recalled uncertainly. The selected August 1990 date belongs to later Desert Storm/B2 discussion, about 18,000 characters into this 12-page chunk. Do not correct the whole chunk to one incident date; split first.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 9,
+        "page_end": 20
+      },
+      "inherited_date": {
+        "year": 1990,
+        "month": "August"
+      },
+      "inherited_location": {
+        "regions": [
+          "Mexico",
+          "New Mexico"
+        ],
+        "county": null,
+        "city_state": {
+          "city": "Tucumcari",
+          "state": "New Mexico"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "winter in 1950, January",
+          "verified_physical_pages": [
+            9
+          ]
+        },
+        {
+          "phrase": "Desert Storm in August 1990",
+          "verified_physical_pages": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2_0068",
+      "issue": "multiple_accounts_and_historical_quotation_date",
+      "assessment": "The opening Berry Creek account was reported in summer 2001. The selected August 20, 1805 date comes from a later Meriwether Lewis quotation. Multiple intervening accounts make one encounter date invalid.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 124,
+        "page_end": 130
+      },
+      "inherited_date": {
+        "year": 1805,
+        "month": "August",
+        "day": 20
+      },
+      "inherited_location": {
+        "regions": [
+          "California"
+        ],
+        "county": "Butte",
+        "city_state": {
+          "city": "Butte County",
+          "state": "California"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "In summer 2001",
+          "verified_physical_pages": [
+            124
+          ]
+        },
+        {
+          "phrase": "August 20, 1805, Meriwether Lewis",
+          "verified_physical_pages": [
+            126
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2_0243",
+      "issue": "background_date_and_multiple_incidents",
+      "assessment": "1919 describes enlargement of Shaver Lake, not the dated encounter. The chunk also describes a 1901 railroad account and a separate Calawah story referring to summer 1946. County/state fields likewise span different stories.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 387,
+        "page_end": 388
+      },
+      "inherited_date": {
+        "year": 1919
+      },
+      "inherited_location": {
+        "regions": [
+          "California",
+          "Washington"
+        ],
+        "county": "Clallam",
+        "city_state": {
+          "city": "Clovis",
+          "state": "California"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "enlarged the lake in 1919",
+          "verified_physical_pages": [
+            387
+          ]
+        },
+        {
+          "phrase": "run in 1901",
+          "verified_physical_pages": [
+            387
+          ]
+        },
+        {
+          "phrase": "summer of 1946",
+          "verified_physical_pages": [
+            387
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part1_0102",
+      "issue": "correspondence_date_and_back_matter",
+      "assessment": "January 25, 2012 is Paul Hulsey's response date, not a stated encounter date. The nine-page chunk continues through commentary and the beginning of source references.",
+      "source": {
+        "pdf": "part1",
+        "page_start": 144,
+        "page_end": 152
+      },
+      "inherited_date": {
+        "year": 2012,
+        "month": "January",
+        "day": 25
+      },
+      "inherited_location": {
+        "regions": [
+          "North Carolina"
+        ],
+        "county": null,
+        "city_state": null
+      },
+      "evidence": [
+        {
+          "phrase": "Paul Hulsey Wednesday, January 25, 2012",
+          "verified_physical_pages": [
+            144
+          ]
+        },
+        {
+          "phrase": "Personal correspondence",
+          "verified_physical_pages": [
+            152
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part1_0103",
+      "issue": "bibliography_and_biography_mislabeled_as_report",
+      "assessment": "This final Part 1 chunk begins at bibliography item 14 and continues through references and an illustrator biography. August 19, 2008 comes from citation 15; Arlington, Texas comes from a copyright attribution. It is not a standalone sighting record.",
+      "source": {
+        "pdf": "part1",
+        "page_start": 153,
+        "page_end": 157
+      },
+      "inherited_date": {
+        "year": 2008,
+        "month": "August",
+        "day": 19
+      },
+      "inherited_location": {
+        "regions": [
+          "Maryland",
+          "Oregon",
+          "Texas",
+          "Virginia"
+        ],
+        "county": null,
+        "city_state": {
+          "city": "Arlington",
+          "state": "Texas"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "14. Oregon Bigfoot",
+          "verified_physical_pages": [
+            153
+          ]
+        },
+        {
+          "phrase": "August 19, 2008",
+          "verified_physical_pages": [
+            153
+          ]
+        },
+        {
+          "phrase": "Arlington, Texas",
+          "verified_physical_pages": [
+            153
+          ]
+        },
+        {
+          "phrase": "RobRoy continues his quest",
+          "verified_physical_pages": [
+            157
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2_0249",
+      "issue": "multiple_incidents_and_road_name_region",
+      "assessment": "The opening account concerns fall 1998 in the Jedney (B.C.) area off the Alaska Highway. A later account is dated May 28, 2010 near Stuart Island; the chunk discusses British Columbia. Its sole Alaska region tag conflates a highway name with an encounter state, while the date is selected from a later account.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 399,
+        "page_end": 401
+      },
+      "inherited_date": {
+        "year": 2010,
+        "month": "May",
+        "day": 28
+      },
+      "inherited_location": {
+        "regions": [
+          "Alaska"
+        ],
+        "county": null,
+        "city_state": null
+      },
+      "evidence": [
+        {
+          "phrase": "During the fall of 1998",
+          "verified_physical_pages": [
+            399
+          ]
+        },
+        {
+          "phrase": "Alaska Highway",
+          "verified_physical_pages": [
+            399
+          ]
+        },
+        {
+          "phrase": "May 28, 2010",
+          "verified_physical_pages": [
+            400
+          ]
+        },
+        {
+          "phrase": "British Columbia today",
+          "verified_physical_pages": [
+            401
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2_0250",
+      "issue": "aggregate_claim_and_photo_captions",
+      "assessment": "This chunk combines a hearsay missing-person total, discussion of structures/hair and photo captions. Its 2013 label does not turn the material into one sighting or establish that missing people were Sasquatch encounters.",
+      "source": {
+        "pdf": "part2",
+        "page_start": 401,
+        "page_end": 406
+      },
+      "inherited_date": {
+        "year": 2013
+      },
+      "inherited_location": {
+        "regions": [
+          "British Columbia",
+          "Canada"
+        ],
+        "county": null,
+        "city_state": null
+      },
+      "evidence": [
+        {
+          "phrase": "21 people",
+          "verified_physical_pages": [
+            401
+          ]
+        },
+        {
+          "phrase": "gone missing in the Pitt Lake Region",
+          "verified_physical_pages": [
+            401
+          ]
+        },
+        {
+          "phrase": "Evidence of bark stripping",
+          "verified_physical_pages": [
+            403,
+            404
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part1_0033",
+      "issue": "reporting_date_and_next_heading_contamination",
+      "assessment": "The narrative explicitly places the Fort Totten account in 1978, then signs it January 2001. The inherited date uses the signature date. Ontario appears in the next account's heading at the end of the chunk, not as this encounter's location.",
+      "source": {
+        "pdf": "part1",
+        "page_start": 68,
+        "page_end": 68
+      },
+      "inherited_date": {
+        "year": 2001,
+        "month": "January"
+      },
+      "inherited_location": {
+        "regions": [
+          "North Dakota",
+          "Ontario"
+        ],
+        "county": null,
+        "city_state": {
+          "city": "Totten",
+          "state": "North Dakota"
+        }
+      },
+      "evidence": [
+        {
+          "phrase": "just before dawn in 1978",
+          "verified_physical_pages": [
+            68
+          ]
+        },
+        {
+          "phrase": "January 2001",
+          "verified_physical_pages": [
+            68
+          ]
+        },
+        {
+          "phrase": "Bigfoot Tracks Weemusk First Nation, Ontario",
+          "verified_physical_pages": [
+            68
+          ]
+        }
+      ]
+    }
+  ],
+  "recommended_handling": "Retain the inherited catalog as a legacy extraction. Build source-anchored incident segments from the PDFs, separating narrative, commentary, correspondence, publications, references and captions. Keep event date distinct from publication/correspondence date. Assign geography only from each incident's evidence; do not import these chunks as 353 mapped sightings.",
+  "catalog_modified": false
+}

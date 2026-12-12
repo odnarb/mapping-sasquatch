@@ -1,0 +1,571 @@
+{
+  "researched_on": "2026-10-08",
+  "scope": "YouTube channels and publisher websites with firsthand sighting accounts, interviews or submitted encounter reports. Public pages and examples were checked; no archive was scraped or media downloaded.",
+  "status_definitions": {
+    "last_checked": "Research verification date, not an ingestion or scrape date.",
+    "publication_observed": "A dated item actually observed, not a claim that it is the publisher's latest item.",
+    "feed_status": "content_type_seen means the web fetcher reached an XML/RSS response but could not parse that content type; pagination, item count and completeness still need validation."
+  },
+  "sources": [
+    {
+      "id": "youtube_bigfoot_society",
+      "name": "Bigfoot Society",
+      "type": "youtube",
+      "priority": "high",
+      "url": "https://www.youtube.com/@BigfootSociety",
+      "handle": "BigfootSociety",
+      "channel_id": null,
+      "channel_id_resolution": "Use channels.list(forHandle=BigfootSociety); publisher links confirm handle.",
+      "publisher_group": "bigfoot_society",
+      "content": "Eyewitness interviews, call-ins and investigator interviews; filter general discussion and archive reruns.",
+      "example_url": "https://www.youtube.com/watch?v=ICYQetYLXAE",
+      "example_title": "Filmmakers Recorded Strange Howls in Shawnee National Forest",
+      "example_evidence_url": "https://www.bigfootsocietypodcast.com/filmmakers-recorded-strange-howls-in-shawnee-national-forest/",
+      "publication_observed": "2026-10-07",
+      "publication_basis": "Publisher episode page with matching YouTube embed, not YouTube API timestamp.",
+      "ingestion": "YouTube API uploads playlist for discovery; publisher website has a WEBVTT transcript in the episode page. Prefer publisher permission for text analysis.",
+      "completeness": "Public releases only; membership editions, shorts and reruns may repeat the same encounter.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.bigfootsocietypodcast.com/",
+        "https://www.bigfootsocietypodcast.com/filmmakers-recorded-strange-howls-in-shawnee-national-forest/"
+      ]
+    },
+    {
+      "id": "youtube_sasquatch_chronicles",
+      "name": "Sasquatch Chronicles official channel",
+      "type": "youtube",
+      "priority": "high",
+      "url": "https://www.youtube.com/channel/UCKaj8rccZ9n6d0dPgHsZmBg",
+      "handle": "sasquatchchronicles",
+      "channel_id": "UCKaj8rccZ9n6d0dPgHsZmBg",
+      "publisher_group": "sasquatch_chronicles",
+      "content": "Witness accounts and public podcast episodes.",
+      "example_url": "https://www.youtube.com/watch?v=Bl7SG1FHEws",
+      "example_title": "Sasquatch Chronicles | Season 1 | Episode 1 | Do NOT Pull Over",
+      "publication_observed": null,
+      "ingestion": "Public uploads via API; official blog or podcast feed for fuller coverage.",
+      "completeness": "Official publisher warns about pirated channels and member-only episode copies. Public YouTube is not the full show archive.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UCKaj8rccZ9n6d0dPgHsZmBg",
+        "https://sasquatchchronicles.com/youtube-update/",
+        "https://www.youtube.com/watch?v=Bl7SG1FHEws"
+      ]
+    },
+    {
+      "id": "youtube_sasquatch_theory",
+      "name": "SASQUATCH THEORY",
+      "type": "youtube",
+      "priority": "high",
+      "url": "https://www.youtube.com/@SASQUATCHTHEORY",
+      "handle": "SASQUATCHTHEORY",
+      "channel_id": "UCxoEnj_MmdmaZn39_lYQMfQ",
+      "channel_id_resolution": "Publisher-supplied channel membership URL in official podcast description.",
+      "publisher_group": "sasquatch_theory",
+      "content": "Miguel Ramirez interviews witnesses and records field visits; separate direct observations from narrator interpretation.",
+      "example_url": "https://music.amazon.com/podcasts/d07656be-052f-4d65-acf2-f3bb828dc749/episodes/dbd6e4ee-1169-4eee-bf3a-d8f2cb49ecd7/sasquatch-theory-bigfoot-grabbed-my-vehicle-a-terrifying-bigfoot-encounter-near-nasa-in-mississippi",
+      "example_title": "BIGFOOT GRABBED MY VEHICLE! | A TERRIFYING BIGFOOT ENCOUNTER NEAR NASA IN MISSISSIPPI",
+      "example_note": "Publisher podcast edition verified; direct YouTube ID for this episode not resolved. Describes a November 2019 encounter, not a 2026 sighting.",
+      "publication_observed": "2026-10",
+      "ingestion": "Resolve uploads playlist with channel ID; request publisher transcripts or licensed podcast audio for extraction.",
+      "completeness": "Selected public interviews, field videos and unrelated cryptid material; no complete encounter census.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.sasquatchtheory.com/",
+        "https://podcasts.apple.com/us/podcast/sasquatch-theory/id1757327783",
+        "https://music.amazon.com/podcasts/d07656be-052f-4d65-acf2-f3bb828dc749/episodes/dbd6e4ee-1169-4eee-bf3a-d8f2cb49ecd7/sasquatch-theory-bigfoot-grabbed-my-vehicle-a-terrifying-bigfoot-encounter-near-nasa-in-mississippi"
+      ]
+    },
+    {
+      "id": "youtube_my_bigfoot_sighting",
+      "name": "My Bigfoot Sighting",
+      "type": "youtube",
+      "priority": "high",
+      "url": "https://www.youtube.com/@MyBigfootSighting",
+      "handle": "MyBigfootSighting",
+      "channel_id": null,
+      "channel_id_resolution": "Resolve by forHandle before enabling. A secondary directory suggests UC_v5B0Q81aLiatYVABOEZWw, not independently API-verified.",
+      "publisher_group": "vic_cundiff",
+      "content": "First-person witness monologues; publisher describes a format without interviewer interruptions.",
+      "example_url": "https://www.youtube.com/watch?v=tf4ivI8HLi0",
+      "example_title": "Yep. That's a Bigfoot! - My Bigfoot Sighting Episode 163",
+      "publication_observed": null,
+      "ingestion": "YouTube metadata plus public podcast feed; retain episode number and guest for linking.",
+      "completeness": "Episodes may contain multiple events and recur across Bigfoot Eyewitness Radio, other podcasts and premium editions.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.spreaker.com/podcast/my-bigfoot-sighting--5101987",
+        "https://www.youtube.com/watch?v=tf4ivI8HLi0",
+        "https://podcasts.apple.com/us/podcast/my-bigfoot-sighting/id1589077549"
+      ]
+    },
+    {
+      "id": "youtube_yowie_witness_reports",
+      "name": "Yowiehunters Witness Reports",
+      "type": "youtube",
+      "priority": "high_if_australia_in_scope",
+      "url": "https://www.youtube.com/channel/UCJc4xuqi8BHCOm_PxIhP66Q",
+      "handle": "YowieSightings",
+      "channel_id": "UCJc4xuqi8BHCOm_PxIhP66Q",
+      "publisher_group": "australian_yowie_research",
+      "content": "Australian witness audio interviews with numbered reports, complementing AYR's text archive.",
+      "example_url": "https://shows.acast.com/yowiehunters-witness-reports/episodes/yowie-sighting-at-witheren-queensland-in-201",
+      "example_title": "Yowie Sighting at Witheren, Queensland in 2015",
+      "example_note": "Publisher says this podcast is an extended version of its YouTube episode.",
+      "publication_observed": "2022-08-01",
+      "ingestion": "YouTube uploads metadata and AYR/Acast archive by agreement; do not assume the smaller podcast archive covers all YouTube interviews.",
+      "permission": "Channel explicitly requires written consent for use, alteration or reproduction of its material. Metadata discovery can precede a publisher content agreement.",
+      "completeness": "AYR says only some received reports are published; witness identities remain confidential. Latest publication date not established.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UCJc4xuqi8BHCOm_PxIhP66Q",
+        "https://www.yowiehunters.com.au/about-us",
+        "https://shows.acast.com/yowiehunters-witness-reports/episodes/yowie-sighting-at-witheren-queensland-in-201"
+      ]
+    },
+    {
+      "id": "youtube_rmso",
+      "name": "Rocky Mountain Sasquatch",
+      "type": "youtube",
+      "priority": "medium",
+      "url": "https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ",
+      "handle": "RMSObigfoot",
+      "channel_id": "UCb2B7zBcor24wwAIhEFAUpQ",
+      "channel_id_resolution": "Verified the channel page and matched its stable ID in the public YouTube Atom feed.",
+      "publisher_group": "rmso",
+      "content": "Submitted sightings, field investigations and report retellings. Prefer original witness submissions on the blog.",
+      "ingestion": "Recent metadata and links for review only. No transcripts, media downloads or full archive backfill.",
+      "completeness": "Compilations and reports reused from BFRO can overlap other sources. Compare the blog and video before adding a lead.",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ",
+        "https://www.youtube.com/@RMSObigfoot",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCb2B7zBcor24wwAIhEFAUpQ",
+        "https://www.youtube.com/watch?v=4ZN25otXmdc",
+        "https://www.rockymountainsasquatch.com/",
+        "https://rmsobigfoot.blogspot.com/2018/04/",
+        "https://rmsobigfoot.blogspot.com/2026/09/encounter-with-huron-forest-sasquatch.html?m=0"
+      ],
+      "prior_observation": {
+        "example_url": "https://www.rockymountainsasquatch.com/",
+        "example_title": "Neanderthal Like Yowie Comparison and Huron Sasquatch Confrontation",
+        "example_note": "Video listed on official site; direct YouTube video ID not resolved.",
+        "publication_observed": "2026-09-27",
+        "publication_basis": "Official site video listing, not API timestamp.",
+        "last_checked": "2026-10-08"
+      },
+      "aliases": [
+        "RMSO",
+        "RMSObigfoot",
+        "Rocky Mountain Sasquatch Organization"
+      ],
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb2B7zBcor24wwAIhEFAUpQ",
+      "example_url": "https://www.youtube.com/watch?v=4ZN25otXmdc",
+      "example_summary": "Family picnic account in the Wasatch Mountains",
+      "publication_observed": "2026-04-01",
+      "publication_basis": "Sample video publication on YouTube.",
+      "last_checked": "2026-12-12",
+      "related_urls": [
+        "https://www.rockymountainsasquatch.com/"
+      ]
+    },
+    {
+      "id": "youtube_cabin_in_the_woods",
+      "name": "Cabin in the Woods",
+      "type": "youtube",
+      "priority": "medium",
+      "url": "https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw",
+      "handle": "cabininthewoods517",
+      "aliases": [
+        "Cabin in the Woods 517",
+        "cabininthewoods517"
+      ],
+      "channel_id": "UCEHibL-s83HaKEwrCvljTrw",
+      "channel_id_resolution": "Verified the channel page and matched its stable ID in the public YouTube Atom feed.",
+      "publisher_group": "cabin_in_the_woods",
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEHibL-s83HaKEwrCvljTrw",
+      "content": "Robert Maxwell discusses reported experiences, including interpretations involving lights, UFOs and infrasound. Preserve the distinction between a witness statement and the host discussion.",
+      "example_url": "https://www.youtube.com/watch?v=5JVBcYwTdUY",
+      "example_summary": "Discussion of unusual lights and infrasound in accounts",
+      "publication_observed": "2026-02-01",
+      "publication_basis": "Sample video publication on YouTube.",
+      "ingestion": "Recent metadata and links for review only. No transcripts, media downloads or full archive backfill.",
+      "completeness": "Includes general discussion and trips. Cross-check appearances on other channels and require a traceable witness account.",
+      "last_checked": "2026-12-12",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw",
+        "https://www.youtube.com/@cabininthewoods517",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCEHibL-s83HaKEwrCvljTrw",
+        "https://www.youtube.com/watch?v=5JVBcYwTdUY",
+        "https://www.youtube.com/watch?v=pY4vGyCY-sA",
+        "https://www.youtube.com/watch?v=Q9mprgsbMiw"
+      ]
+    },
+    {
+      "id": "youtube_base_camp_chris",
+      "name": "Base Camp Chris",
+      "type": "youtube",
+      "priority": "medium",
+      "url": "https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g",
+      "handle": "basecampchris",
+      "aliases": [
+        "BaseCampChris"
+      ],
+      "channel_id": "UC9d3IC4jpy9NmdISrwjIX0g",
+      "channel_id_resolution": "Verified the channel page and matched its stable ID in the public YouTube Atom feed.",
+      "publisher_group": "base_camp_chris",
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9d3IC4jpy9NmdISrwjIX0g",
+      "content": "Narrated campfire stories include submitted encounters. Keep the claimed event location separate from the recording location in El Dorado National Forest.",
+      "example_url": "https://www.youtube.com/watch?v=AEkgWqiOEf0",
+      "example_summary": "Narrated June 2012 Minnesota encounter",
+      "publication_observed": "2026-09-13",
+      "publication_basis": "Sample video publication on YouTube.",
+      "ingestion": "Recent metadata and links for review only. No transcripts, media downloads or full archive backfill.",
+      "completeness": "Mixed topics. Review narration and compilations for original sources, dates, locations and distinct incidents.",
+      "last_checked": "2026-12-12",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g",
+        "https://www.youtube.com/@basecampchris",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC9d3IC4jpy9NmdISrwjIX0g",
+        "https://www.youtube.com/watch?v=AEkgWqiOEf0"
+      ]
+    },
+    {
+      "id": "youtube_subarctic_alaska_sasquatch",
+      "name": "Subarctic Alaska Sasquatch",
+      "type": "youtube",
+      "priority": "high",
+      "url": "https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw",
+      "handle": "subarcticalaskasasquatch",
+      "aliases": [
+        "SubarcticAlaskaSasquatch"
+      ],
+      "channel_id": "UCcCU9zeM05A1pLz3DxQPIWw",
+      "channel_id_resolution": "Verified the channel page and matched its stable ID in the public YouTube Atom feed.",
+      "publisher_group": "subarctic_alaska_sasquatch",
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcCU9zeM05A1pLz3DxQPIWw",
+      "content": "Fred Roehl presents accounts from Alaska, including reports of the Hairy Man. Match numbered narratives to the publisher website and separate individual reports from commentary.",
+      "example_url": "https://www.youtube.com/watch?v=i9CAbMr2dyk",
+      "example_summary": "Denali Highway cyclist account, report 320",
+      "publication_observed": "2026-11-30",
+      "publication_basis": "Sample video publication on YouTube.",
+      "ingestion": "Recent metadata and links for review only. No transcripts, media downloads or full archive backfill.",
+      "completeness": "Report 320 links the publisher summary to this video. Link those records as a single lead. The numbered series does not establish archive completeness.",
+      "last_checked": "2026-12-12",
+      "last_scraped": null,
+      "citations": [
+        "https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw",
+        "https://www.youtube.com/@subarcticalaskasasquatch",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCcCU9zeM05A1pLz3DxQPIWw",
+        "https://www.youtube.com/watch?v=i9CAbMr2dyk",
+        "https://subarcticalaskasasquatch.com/",
+        "https://subarcticalaskasasquatch.com/320-denali-highway-route-turns-retreat-bikes",
+        "https://subarcticalaskasasquatch.com/map"
+      ],
+      "related_urls": [
+        "https://subarcticalaskasasquatch.com/"
+      ]
+    },
+    {
+      "id": "web_bigfoot_society",
+      "name": "Bigfoot Society episode pages and blog",
+      "type": "website_podcast",
+      "priority": "high",
+      "url": "https://www.bigfootsocietypodcast.com/",
+      "publisher_group": "bigfoot_society",
+      "content": "Episode descriptions, witness interviews and some full timestamped transcripts; best initial extraction pilot.",
+      "example_url": "https://www.bigfootsocietypodcast.com/filmmakers-recorded-strange-howls-in-shawnee-national-forest/",
+      "additional_example_url": "https://www.bigfootsocietypodcast.com/blog/pennsylvania-bigfoot-encounter-near-the-allegheny-river-a-midnight-roadside-sighting/",
+      "publication_observed": "2026-10-07",
+      "feed_url": null,
+      "feed_status": "Public Spreaker player confirmed; current canonical podcast RSS not resolved. Site /rss/ did not return parsable content in research tool.",
+      "ingestion": "Request publisher-authorized text export/RSS; low-frequency episode-index discovery then extract dated transcript fields where permitted.",
+      "completeness": "Public episode list; page examples do not prove every episode has a transcript or archive pagination is complete.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.bigfootsocietypodcast.com/",
+        "https://www.bigfootsocietypodcast.com/filmmakers-recorded-strange-howls-in-shawnee-national-forest/"
+      ]
+    },
+    {
+      "id": "web_sasquatch_chronicles",
+      "name": "Sasquatch Chronicles listener reports and public episodes",
+      "type": "website_blog_podcast",
+      "priority": "high",
+      "url": "https://sasquatchchronicles.com/",
+      "publisher_group": "sasquatch_chronicles",
+      "content": "Original listener emails and interviews alongside outside-video reposts; preserve this distinction.",
+      "example_url": "https://sasquatchchronicles.com/the-screams-and-two-lights-appeared/",
+      "publication_observed": "2026-10-06",
+      "feed_url": "https://sasquatchchronicles.com/feed/",
+      "feed_status": "candidate_not_content_verified",
+      "alternate_feed_candidate": "https://sasquatchchronicles.libsyn.com/rss",
+      "ingestion": "Validate public feeds before activation; link listener submission to later episode to prevent double counting.",
+      "completeness": "Public posts only; membership episodes excluded. Mixed-topic blog requires a sighting-report filter.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://sasquatchchronicles.com/",
+        "https://sasquatchchronicles.com/the-screams-and-two-lights-appeared/",
+        "https://sasquatchchronicles.com/youtube-update/"
+      ]
+    },
+    {
+      "id": "web_rmso",
+      "name": "Rocky Mountain Sasquatch Organization blog",
+      "type": "website_blog",
+      "priority": "high_with_origin_filter",
+      "url": "https://rmsobigfoot.blogspot.com/",
+      "publisher_group": "rmso",
+      "content": "Direct witness emails, sketches and accounts alongside secondary news and video summaries.",
+      "example_url": "https://rmsobigfoot.blogspot.com/2026/09/encounter-with-huron-forest-sasquatch.html?m=0",
+      "publication_observed": "2026-09-24",
+      "example_encounter_date": "1993-11-13",
+      "feed_url": "https://rmsobigfoot.blogspot.com/feeds/posts/default",
+      "feed_status": "atom_verified_recent_window_only",
+      "ingestion": "Blogger Atom for discovery. Confirm the original witness narrative and separate commentary, reports copied from other publishers and video cross-posts. Website map and full archive remain uncollected.",
+      "completeness": "Feed is a discovery window; article links, map labels and publication dates do not imply complete or precise incident coverage.",
+      "last_checked": "2026-12-12",
+      "last_scraped": null,
+      "citations": [
+        "https://rmsobigfoot.blogspot.com/2026/09/encounter-with-huron-forest-sasquatch.html?m=0",
+        "https://www.rockymountainsasquatch.com/",
+        "https://rmsobigfoot.blogspot.com/feeds/posts/default?alt=rss",
+        "https://www.rockymountainsasquatch.com/sightings-map.html",
+        "https://www.rockymountainsasquatch.com/blog.html",
+        "https://rmsobigfoot.blogspot.com/feeds/posts/default"
+      ],
+      "aliases": [
+        "RMSO blog",
+        "Rocky Mountain Sasquatch"
+      ],
+      "related_urls": [
+        "https://www.rockymountainsasquatch.com/",
+        "https://www.rockymountainsasquatch.com/sightings-map.html",
+        "https://www.rockymountainsasquatch.com/blog.html"
+      ],
+      "transport": "atom",
+      "blog_id": "5674484373741200236",
+      "rss_endpoint_sample": {
+        "checked_at": "2026-10-08T15:45:59.839934+00:00",
+        "method": "single GET, max 5 MiB, 20 second timeout, at least 1 second between requests",
+        "requested_url": "https://rmsobigfoot.blogspot.com/feeds/posts/default?alt=rss",
+        "archive_acquired": false,
+        "valid_xml": null,
+        "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      },
+      "rss_endpoint_checked_at": "2026-10-08T15:45:59.839934+00:00"
+    },
+    {
+      "id": "web_subarctic_alaska_sasquatch",
+      "name": "Subarctic Alaska Sasquatch reports",
+      "type": "website_blog",
+      "priority": "high",
+      "url": "https://subarcticalaskasasquatch.com/",
+      "publisher_group": "subarctic_alaska_sasquatch",
+      "related_urls": [
+        "https://subarcticalaskasasquatch.com/map"
+      ],
+      "content": "Numbered summaries link to video narratives. The map is a discovery aid. Check encounter details and preserve location uncertainty.",
+      "example_url": "https://subarcticalaskasasquatch.com/320-denali-highway-route-turns-retreat-bikes",
+      "example_summary": "Report 320 describes cyclists on Denali Highway and links the corresponding video.",
+      "publication_observed": null,
+      "publication_basis": "The linked YouTube publication is dated independently of the web page and encounter.",
+      "ingestion": "Manual review of public report pages. No feed advertised on the checked homepage.",
+      "feed_status": "no_advertised_feed_found",
+      "acquisition_status": "researched_not_acquired",
+      "completeness": "Numbered reports and map coverage have not been reconciled. Deduplicate website and YouTube versions using report number and linked video ID.",
+      "last_checked": "2026-12-12",
+      "last_scraped": null,
+      "citations": [
+        "https://subarcticalaskasasquatch.com/",
+        "https://subarcticalaskasasquatch.com/map",
+        "https://subarcticalaskasasquatch.com/320-denali-highway-route-turns-retreat-bikes",
+        "https://www.youtube.com/watch?v=i9CAbMr2dyk",
+        "https://subarcticalaskasasquatch.com/322-childs-imagination-isnt-always-imaginary"
+      ]
+    },
+    {
+      "id": "web_pnw_bigfoot_search",
+      "name": "PNW Bigfoot Search reports and field updates",
+      "type": "website_blog",
+      "priority": "high",
+      "url": "https://www.pnwbigfootsearch.com/reports",
+      "publisher_group": "pnw_bigfoot_search",
+      "content": "Witness-submission fields, encounter dates, redacted identities, field observations and photographs.",
+      "example_url": "https://www.pnwbigfootsearch.com/post/hairy-biped-sighting-near-vernonia-or-2021",
+      "example_encounter_date": "2021-10-04",
+      "example_publication_date": "2023-05-29",
+      "publication_observed": "2026-09-24",
+      "publication_basis": "Reports index displays a new Forlorn Lakes track report; homepage mentions August 2026 field observation.",
+      "feed_url": "https://www.pnwbigfootsearch.com/blog-feed.xml",
+      "feed_status": "single_GET_blocked_by_workspace_network_XML_content_type_previously_seen_not_parsed",
+      "ingestion": "Wix RSS discovery plus public report pages after robots/terms check; ask for structured archive export.",
+      "completeness": "Homepage says 270+ incidents; public archive completeness unverified. Some items came from Bigfoot Mapping Project. Example title says Rhododendron while URL says Vernonia: preserve conflict for review.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.pnwbigfootsearch.com/",
+        "https://www.pnwbigfootsearch.com/reports",
+        "https://www.pnwbigfootsearch.com/post/hairy-biped-sighting-near-vernonia-or-2021",
+        "https://www.pnwbigfootsearch.com/blog-feed.xml"
+      ],
+      "endpoint_checked_at": "2026-10-08T15:46:00.856865+00:00",
+      "endpoint_sample": {
+        "checked_at": "2026-10-08T15:46:00.856865+00:00",
+        "method": "single GET, max 5 MiB, 20 second timeout, at least 1 second between requests",
+        "requested_url": "https://www.pnwbigfootsearch.com/blog-feed.xml",
+        "archive_acquired": false,
+        "valid_xml": null,
+        "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      }
+    },
+    {
+      "id": "web_my_bigfoot_sighting",
+      "name": "My Bigfoot Sighting public podcast",
+      "type": "podcast_feed",
+      "priority": "high",
+      "url": "https://www.spreaker.com/podcast/my-bigfoot-sighting--5101987",
+      "publisher_group": "vic_cundiff",
+      "content": "Long firsthand witness accounts and episode descriptions; suitable source feed independent of YouTube.",
+      "example_url": "https://podcasts.apple.com/us/podcast/i-saw-a-bigfoot-in-my-backyard-in-2018-my-bigfoot/id1589077549?i=1000744834098",
+      "example_title": "I Saw a Bigfoot in My Backyard in 2018 - Episode 200",
+      "publication_observed": null,
+      "activity_evidence": "Official podcast listing contains 2026 episodes; exact most recent date not established.",
+      "feed_url": "https://www.spreaker.com/show/5101987/episodes/feed",
+      "feed_status": "single_GET_blocked_by_workspace_network_XML_content_type_previously_seen_not_parsed",
+      "ingestion": "Public RSS metadata; publisher-approved transcripts/audio analysis. Keep premium content separate.",
+      "completeness": "Do not treat public feed as full premium archive; witness may describe many encounters per episode.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.spreaker.com/podcast/my-bigfoot-sighting--5101987",
+        "https://www.spreaker.com/show/5101987/episodes/feed",
+        "https://podcasts.apple.com/us/podcast/i-saw-a-bigfoot-in-my-backyard-in-2018-my-bigfoot/id1589077549?i=1000744834098"
+      ],
+      "endpoint_checked_at": "2026-10-08T15:46:01.865487+00:00",
+      "endpoint_sample": {
+        "checked_at": "2026-10-08T15:46:01.865487+00:00",
+        "method": "single GET, max 5 MiB, 20 second timeout, at least 1 second between requests",
+        "requested_url": "https://www.spreaker.com/show/5101987/episodes/feed",
+        "archive_acquired": false,
+        "valid_xml": null,
+        "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      }
+    },
+    {
+      "id": "web_bigfoot_and_beyond",
+      "name": "Bigfoot and Beyond with Cliff and Bobo",
+      "type": "podcast_website",
+      "priority": "medium_filter_witness_episodes",
+      "url": "https://www.bigfootandbeyondpodcast.com/",
+      "publisher_group": "bigfoot_and_beyond",
+      "content": "Selected witness interviews among general research, science and Q&A episodes.",
+      "example_url": "https://www.spreaker.com/episode/ep-374-sara-returns-to-the-marble-mountains--72818392",
+      "example_title": "Ep. 374 - Sara Returns to the Marble Mountains!",
+      "publication_observed": "2026-07-06",
+      "feed_url": null,
+      "feed_status": "Podcast hosting verified; canonical RSS unresolved.",
+      "ingestion": "Publisher RSS or authorized episode archive, matching episode number and guest.",
+      "completeness": "Example explicitly repeats the original episode 055 interview in its second half: strong known duplicate test case. Premium bonus episodes are a separate archive.",
+      "last_checked": "2026-10-08",
+      "last_scraped": null,
+      "citations": [
+        "https://www.bigfootandbeyondpodcast.com/",
+        "https://www.spreaker.com/episode/ep-374-sara-returns-to-the-marble-mountains--72818392"
+      ]
+    }
+  ],
+  "additional_candidates": [
+    {
+      "name": "Australian Yowie Research website",
+      "url": "https://www.yowiehunters.com.au/",
+      "recommendation": "Coordinate with dataset research: text archive plus audio interviews, international expansion. Seek permission and verify public archive coverage.",
+      "citation": "https://www.yowiehunters.com.au/about-us"
+    },
+    {
+      "name": "Phantoms & Monsters",
+      "url": "https://phantomsandmonsters.com/",
+      "recommendation": "Lower-priority discovery candidate: eyewitness reports mixed with many other paranormal categories. Current JavaScript pages did not expose article text to the research fetcher; do not enable full-text ingestion until source-specific verification.",
+      "example_url": "https://phantomsandmonsters.com/post/1770493800318",
+      "activity_observed": "2026-10-03",
+      "activity_citation": "https://phantomsandmonsters.com/openvideo/",
+      "feed_url": null,
+      "last_scraped": null
+    },
+    {
+      "name": "Squatchable",
+      "url": "https://squatchable.com/",
+      "recommendation": "Link-discovery only; articles summarize YouTube and existing reports. Do not treat as new independent evidence or a new sighting by default.",
+      "example_url": "https://squatchable.com/article.asp?id=12600"
+    }
+  ],
+  "youtube_api": {
+    "checked": "2026-10-08",
+    "recommended_flow": [
+      "Use a server-side API key with YouTube Data API v3 enabled for public metadata; no personal account password is needed.",
+      "Resolve a verified publisher handle using channels.list(part=snippet,contentDetails,forHandle=...). Cache channel ID and returned relatedPlaylists.uploads.",
+      "Use playlistItems.list(part=snippet,contentDetails,playlistId=...,maxResults=50) with nextPageToken for backfill; persist item/video IDs and resume token. Revisit the newest pages for updates.",
+      "Fetch videos.list for current metadata as needed. Keep API data per publisher, separate from independently licensed report observations.",
+      "Optional PubSubHubbub callback for uploads/title/description updates; reconcile periodically for missing or removed entries."
+    ],
+    "quotas": {
+      "current_default": "Official Sep 14 2026 guide states 100 search.list calls, 100 videos.insert calls, and 10,000 units/day combined for other endpoints. Read actual project quota from Cloud Console.",
+      "channels_list_cost": 1,
+      "playlist_items_list_cost": 1,
+      "playlist_page_size_max": 50,
+      "note": "Prefer uploads playlists over keyword search for known channels; do not assume old search quota descriptions remain current.",
+      "citations": [
+        "https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits",
+        "https://developers.google.com/youtube/v3/docs/channels/list",
+        "https://developers.google.com/youtube/v3/docs/playlistItems/list"
+      ]
+    },
+    "push": {
+      "hub": "https://pubsubhubbub.appspot.com/",
+      "documented_topic_template": "https://www.youtube.com/xml/feeds/videos.xml?channel_id=CHANNEL_ID",
+      "requires": "Public callback server and subscription renewal.",
+      "citation": "https://developers.google.com/youtube/v3/guides/push_notifications"
+    },
+    "transcripts": {
+      "limitation": "Official captions.download requires OAuth and permission to edit the video; ordinary viewer login does not unlock third-party caption downloads. Cost200 units/request.",
+      "recommended_alternative": "Publisher-provided transcripts or a direct license for independently supplied podcast audio. Public YouTube player transcript availability does not establish API download permission.",
+      "citation": "https://developers.google.com/youtube/v3/docs/captions/download"
+    },
+    "policy_constraints": {
+      "summary": "Refresh or delete ordinary cached API data within30days. Reflect removals and metadata changes. Do not download/store audiovisual content without YouTube written approval, scrape YouTube applications, use undocumented APIs, or assume permission for cross-owner API-data aggregation or derived metrics. Treat YouTube as per-channel discovery/display; source independent encounter facts through publisher agreements. Retain a separate provenance and rights record.",
+      "citation": "https://developers.google.com/youtube/terms/developer-policies"
+    }
+  },
+  "ingestion_quality_rules": [
+    "Separate content publication time, original submission time and claimed encounter time; a new episode can report a decades-old event.",
+    "A source item is not an encounter: one episode can contain multiple incidents, and one incident may appear in many episodes and sites.",
+    "Store firsthand/secondhand/repost status and links to BFRO or other referenced report IDs; do not infer independent corroboration from syndication.",
+    "Keep coarse or redacted locations coarse; do not infer witness homes or exact encounter coordinates from thumbnails, titles or nearest towns.",
+    "Feed availability proves a current discovery window, not full archive completeness. Track advertised totals, pagination coverage, date range and inaccessible items separately.",
+    "For public website backfills, inspect robots and terms first, use conditional GET, identify the client and throttle conservatively. Establish publisher permission for bulk text/media reuse.",
+    "These are reports of claimed observations, not independently verified species detections. Preserve uncertainty and author wording."
+  ],
+  "research_limitations": [
+    "Several direct YouTube video requests were throttled. Publisher links and search-indexed primary YouTube metadata established candidate identity, but API identity/playlist validation remains outstanding.",
+    "RMSO Blogger Atom parsed successfully on December 12. The original October RSS checks for RMSO, My Bigfoot Sighting and PNW Bigfoot Search remain documented separately.",
+    "No account was accessed, no publisher was contacted, and no bulk ingestion or archive-completeness assertion was made."
+  ],
+  "supplement": {
+    "date": "2026-12-12",
+    "scope": "Four YouTube channel IDs and their public Atom endpoints checked. Added the RMSO website links and the Subarctic numbered report site. No independent witness archive verified for Cabin in the Woods or Base Camp Chris. Runtime collection dates are in the generated registry."
+  }
+}
