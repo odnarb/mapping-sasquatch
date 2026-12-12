@@ -1,0 +1,160 @@
+/* The panel can be narrower than the viewport at desktop widths. */
+.pa-chart {
+  container-type: inline-size;
+  --pa-selected: #d4f974;
+  --pa-bar: #608783;
+  --pa-muted: #b4c8c6;
+  --pa-rule: #31484c;
+  min-width: 0;
+  padding: 4px var(--sidepad, 22px) 8px;
+  color: #eef6f3;
+  font: 500 14px/1.35 'DM Sans', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.pa-chart button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 0;
+  background: none;
+  color: inherit;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+.pa-chart button:focus-visible, .pa-chart input:focus-visible {
+  outline: 2px solid var(--pa-selected);
+  outline-offset: 2px;
+}
+.pa-chart button:disabled { cursor: default; opacity: .52 }
+.pa-chart button:not(:disabled):hover { color: var(--pa-selected) }
+.pa-chart .pa-axes {
+  display: flex;
+  padding: 3px;
+  background: #0b1a1c;
+  border-radius: 7px;
+}
+.pa-chart .pa-axes button {
+  flex: 1 1 auto;
+  padding: 0 4px;
+  color: var(--pa-muted);
+  border-radius: 5px;
+  min-height: 33px;
+  font-size: 13px;
+}
+.pa-chart .pa-axes [aria-pressed=true] { color: #fafffe; background: var(--pa-rule) }
+.pa-heading, .pa-actions, .pa-dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.pa-heading { margin-top: 10px; min-height: 34px }
+.pa-chart .pa-heading button { font-size: 16px; letter-spacing: -.025em; font-weight: 650 }
+.pa-heading svg { color: var(--pa-muted); width: 15px; height: 15px }
+.pa-heading label, .pa-heading > span, .pa-chart .pa-note {
+  font-size: 12px;
+  color: var(--pa-muted);
+}
+.pa-heading label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer }
+.pa-heading input { accent-color: var(--pa-selected); margin: 0; width: 15px; height: 15px }
+.pa-bars {
+  display: flex;
+  align-items: stretch;
+  height: clamp(90px, 15dvh, 174px);
+  margin: 23px 0 24px;
+  background: repeating-linear-gradient(to top, var(--pa-rule) 0px 1px, transparent 1px 25%);
+}
+.pa-chart .pa-bars button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border-radius: 0;
+}
+.pa-bar {
+  position: relative;
+  display: block;
+  width: 69%;
+  max-width: 60px;
+  border-radius: 3px 3px 0 0;
+  background: var(--pa-bar);
+  transition: background-color .13s;
+}
+.pa-bar b, .pa-tick {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.pa-bar b {
+  top: -19px;
+  font: 500 12px/1 'IBM Plex Mono', monospace;
+  letter-spacing: -.035em;
+}
+.pa-tick { top: calc(100% + 6px); color: var(--pa-muted); font-size: 12px }
+.pa-chart .pa-bars :is([aria-pressed=true], button:not(:disabled):hover) .pa-bar { background: var(--pa-selected) }
+.pa-chart .pa-bars :is([aria-pressed=true], button:not(:disabled):hover) :is(b, .pa-tick),
+.pa-chart .pa-actions [aria-pressed=true] { color: var(--pa-selected) }
+.pa-chart .pa-note { margin: 32px 0 0; line-height: 1.45 }
+.pa-actions { gap: 14px; padding-top: 6px }
+.pa-chart .pa-actions button { min-height: 34px; font-size: 13px; font-weight: 600; gap: 5px }
+.pa-actions svg { width: 16px; height: 16px }
+.pa-chart .pa-actions .pa-missing {
+  margin-right: auto;
+  font-weight: 500;
+  color: var(--pa-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pa-chart .pa-dialog {
+  width: min(520px, 100% - 24px);
+  max-height: 82dvh;
+  padding: 0;
+  margin: auto;
+  color: inherit;
+  background: #122326;
+  border: 1px solid var(--pa-rule);
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  overscroll-behavior: contain;
+}
+.pa-chart .pa-dialog::backdrop { background: #061515ac }
+.pa-dialog > div { padding: 0 clamp(15px, 4vw, 26px) 24px }
+.pa-dialog-head { position: sticky; top: 0; z-index: 1; padding: 14px 0 10px; background: #122326 }
+.pa-chart .pa-dialog h2 { margin: 0; color: inherit; font: 650 22px/1.2 'DM Sans', sans-serif; letter-spacing: -.03em }
+.pa-chart .pa-dialog-head button { width: 36px; height: 36px; font-size: 20px }
+.pa-chart .pa-dialog p { margin: 0; color: var(--pa-muted); font-size: 14px }
+.pa-chart .pa-dialog p + p, .pa-chart .pa-dialog table + p { margin-top: 16px }
+.pa-chart .pa-dialog dl { margin: 14px 0; font-size: 14px }
+.pa-dialog dl > div { display: grid; grid-template-columns: 90px 1fr; border-top: 1px solid var(--pa-rule); padding: 8px 0 }
+.pa-dialog dd { margin: 0; color: var(--pa-muted) }
+.pa-dialog table { border-collapse: collapse; font-size: 13px; width: 100%; margin-top: 12px; color: inherit }
+.pa-dialog :is(th,td) { padding: 9px 4px; border-bottom: 1px solid var(--pa-rule); text-align: right }
+.pa-dialog th:first-child { text-align: left; padding-left: 0; font-weight: 550; max-width: 135px; overflow-wrap: anywhere }
+.pa-dialog thead { color: var(--pa-muted); font-size: 12px }
+.pa-dialog tr > :nth-child(3) { color: var(--pa-selected) }
+.pa-ratio, .pa-ratio i { display: block; height: 3px; border-radius: 3px }
+.pa-ratio { width: 90%; background: var(--pa-rule); margin-top: 6px }
+.pa-ratio i { background: var(--pa-selected) }
+@container (max-width: 365px) {
+  .pa-chart .pa-axes button, .pa-chart .pa-actions button { font-size: 12px }
+  .pa-chart .pa-heading button { font-size: 15px }
+  .pa-actions { gap: 10px }
+  .pa-tick { font-size: 11px }
+  .pa-bar b { font-size: 11px }
+  .pa-bars[data-axis=Decade] b { font-size: 10px }
+}
+@container (max-width: 302px) {
+  .pa-chart .pa-axes button { font-size: 11px; padding: 0 2px }
+  .pa-chart .pa-actions button { font-size: 11px }
+  .pa-chart .pa-heading button { font-size: 14px }
+  .pa-actions { gap: 8px }
+  .pa-actions svg { display: none }
+  .pa-tick, .pa-bar b { font-size: 10px }
+}

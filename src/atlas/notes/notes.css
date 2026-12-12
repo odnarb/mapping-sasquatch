@@ -1,0 +1,248 @@
+.field-notes {
+  --note-paper: #fbf6e9;
+  --note-ink: #172f29;
+  --note-rule: #d9d4c4;
+  --note-dim: #51645a;
+  --note-rust: #9b3913;
+  --note-type: 'Newsreader', Georgia, serif;
+  --note-ui: 'DM Sans', sans-serif;
+  --note-code: 'IBM Plex Mono', monospace;
+  display: grid;
+  grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
+  grid-template-rows: 100%;
+  align-items: start;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  color: var(--note-ink);
+  background: var(--note-paper);
+  overflow: auto;
+  overscroll-behavior: contain;
+  font: 450 15px/1.5 var(--note-ui);
+  color-scheme: light;
+}
+.field-notes :where(h1,h2,h3,p,figure,blockquote) {margin: 0}
+.field-notes button, .field-notes a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  gap: 8px;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  font: 600 15px/1.3 var(--note-ui);
+  color: inherit;
+}
+.field-notes a:not(.fn-cta) {font: inherit; font-weight: 550; gap: 3px; text-decoration: underline; text-underline-offset: 3px}
+.field-notes button {min-height: 44px}
+.field-notes button:hover, .field-notes a:hover, .field-notes summary:hover,
+.field-notes .fn-save[aria-pressed=true] {color: var(--note-rust)}
+.field-notes :is(button,a,input,summary):focus-visible {outline: 2px solid var(--note-rust); outline-offset: 3px}
+.field-notes svg {width: 19px; height: 19px; flex: none}
+.field-notes a:not(.fn-cta) svg {width: 14px; height: 14px}
+.field-notes.fn-empty {display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 16px; padding: 22px}
+.field-notes.fn-empty h1 {font: 500 44px/1 var(--note-type)}
+
+.field-notes .fn-art {
+  margin: 0;
+  position: sticky;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #20392f;
+}
+.fn-art img {display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 61%}
+.fn-art figcaption {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  max-width: calc(100% - 48px);
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: rgba(8,28,25,.7);
+  color: #fffef7;
+  font-size: 12px;
+}
+.fn-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  width: min(100%, 940px);
+  margin: 0 auto;
+  padding: 0 clamp(40px, 5.4vw, 114px);
+  overflow-wrap: anywhere;
+}
+.fn-edition, .fn-turn, .fn-index-top > div {display: flex; align-items: center; justify-content: space-between; gap: 16px}
+.fn-edition {min-height: 76px; border-bottom: 1px solid var(--note-rule); font-size: 14px}
+.fn-edition button {font-size: 14px; gap: 12px}
+.fn-edition span, .fn-next small {
+  font: 500 12px/1.3 var(--note-code);
+  letter-spacing: .035em;
+  color: var(--note-rust);
+}
+.fn-copy {flex: 1; display: flex; flex-direction: column; align-items: start; justify-content: center; padding: 30px 0}
+.fn-copy h1 {
+  max-width: min(100%,16ch);
+  color: var(--note-ink);
+  font: 500 clamp(54px, 5vw, 80px)/.99 var(--note-type);
+  letter-spacing: -.038em;
+  text-wrap: balance;
+  outline: none;
+}
+.fn-copy h1.fn-medium, .fn-reading .fn-copy h1 {font-size: clamp(38px, 3.6vw, 60px); max-width: 100%; line-height: 1.04}
+.fn-copy h1.fn-long {font-size: clamp(30px, 2.8vw, 46px); max-width: 100%; line-height: 1.08}
+.fn-copy .fn-facts {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+  font: 600 14px/1.4 var(--note-ui);
+  color: var(--note-rust);
+  margin: 18px 0 28px;
+}
+.fn-facts span + span::before {content: '·'; margin-right: 10px}
+.fn-copy .fn-accuracy {display: flex; gap: 6px; align-items: center; margin: -16px 0 22px; color: var(--note-dim); font-size: 14px}
+.fn-accuracy svg {width: 16px}
+.fn-deck, .fn-noexcerpt {font: 440 22px/1.46 var(--note-type); max-width: 50ch}
+.fn-copy blockquote {font: 500 28px/1.29 var(--note-type); letter-spacing: -.016em; margin: 24px 0 32px; text-wrap: pretty}
+.fn-copy .fn-preview {font-size: clamp(20px, 1.65vw, 26px); margin-top: 0; line-height: 1.4; font-weight: 440}
+.fn-copy .fn-noexcerpt {margin-bottom: 22px}
+.fn-actions {display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px}
+.fn-actions .fn-save {min-width: 44px}
+.field-notes .fn-cta {
+  padding: 0 20px;
+  gap: 16px;
+  min-height: 48px;
+  background: #102f27;
+  color: var(--note-paper);
+  border-radius: 6px;
+}
+.field-notes .fn-cta:is(:hover,:focus-visible) {background: var(--note-rust); color: var(--note-paper)}
+.fn-source {font: 450 13px/1.5 var(--note-ui); color: var(--note-dim); margin-top: 20px}
+.fn-turn {min-height: 108px; padding: 16px 0; border-top: 1px solid var(--note-rule)}
+.fn-turn button:not(.fn-next) {border: 1px solid var(--note-rule); width: 44px; height: 44px; border-radius: 50%; flex: none}
+.fn-turn .fn-next {font: 600 21px/1.14 var(--note-type); gap: 16px; margin-left: auto; text-align: left; white-space: normal}
+.fn-next small {display: block; margin-bottom: 6px}
+.fn-next img {width: 52px; height: 64px; object-fit: cover; border-radius: 3px}
+.fn-next span span {display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden}
+
+.fn-reading .fn-copy {justify-content: flex-start; padding-top: 44px}
+.fn-reading .fn-actions {margin-bottom: 12px}
+.fn-prose, .fn-nearby, .fn-problem {width: 100%}
+.field-notes h2 {font: 580 30px/1.15 var(--note-type); letter-spacing: -.022em}
+.fn-prose h2 {border-top: 1px solid var(--note-rule); margin: 20px 0 16px; padding-top: 32px}
+.fn-prose p {font: 440 21px/1.6 var(--note-type); white-space: pre-wrap; overflow-wrap: anywhere}
+.fn-prose details {margin: 22px 0}
+.fn-prose summary {width: fit-content; padding: 12px 0; cursor: pointer; font-weight: 600}
+.fn-prose h3 {font: 600 14px/1.4 var(--note-ui); margin: 14px 0 6px; color: var(--note-rust)}
+.fn-prose details p {font-size: 19px}
+.fn-prose + .fn-citation, .fn-nearby {padding: 26px 0; margin-top: 22px; border-block: 1px solid var(--note-rule); width: 100%}
+.fn-citation h2 {font: 650 15px/1.4 var(--note-ui); letter-spacing: normal}
+.fn-citation p, .fn-nearby p {margin-top: 5px; color: var(--note-dim); font: 450 14px/1.55 var(--note-ui)}
+.fn-nearby {border: 0; padding: 10px 0 16px}
+.fn-nearby p {margin-bottom: 12px}
+.fn-reading .fn-summary {margin-top: 16px}
+.fn-problem p {margin-bottom: 14px; color: var(--note-rust)}
+
+.field-notes .fn-index {
+  margin: auto;
+  padding: 0;
+  background: var(--note-paper);
+  color: var(--note-ink);
+  width: min(580px, calc(100% - 28px));
+  max-width: none;
+  max-height: 88dvh;
+  border-radius: 14px;
+  border: 0;
+  box-shadow: 0 4px 16px #12241d33;
+  overscroll-behavior: contain;
+}
+.fn-index::backdrop {background: rgba(7,28,22,.52)}
+.fn-index > div {display: flex; flex-direction: column; max-height: 88dvh}
+.fn-index-top, .fn-index-list {padding: 0 24px}
+.fn-index-top {padding-block: 14px; border-bottom: 1px solid var(--note-rule)}
+.fn-index-top button {width: 44px}
+.fn-index-top label {display: flex; align-items: center; gap: 8px; margin: 8px 0; border: 1px solid #b9bead; border-radius: 6px; padding: 0 12px; background: #fffef7}
+.fn-index-top input {min-width: 0; flex: 1; border: 0; padding: 0; background: transparent; min-height: 44px; color: var(--note-ink); font: 450 16px var(--note-ui)}
+.fn-index-top small, .fn-row small {font: 450 13px/1.4 var(--note-ui); color: var(--note-dim); display: block; margin-top: 5px}
+.fn-index-top .fn-collection {margin-top: 10px; font-size: 14px; color: var(--note-rust); gap: 6px}
+.fn-index-list {overflow: auto; min-height: 0; flex: 1 1 auto; overscroll-behavior: contain}
+.field-notes .fn-row {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  white-space: normal;
+  width: 100%;
+  font: 550 21px/1.15 var(--note-type);
+  padding: 18px 0;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--note-rule);
+}
+.fn-row img {width: 48px; height: 60px; border-radius: 3px; object-fit: cover}
+.fn-row svg {margin-left: auto}
+.fn-row[aria-current=true] {color: var(--note-rust)}
+.fn-index .fn-more {margin: 10px auto; width: 100%; text-decoration: underline; text-underline-offset: 4px}
+@media(max-height:780px) and (min-width:761px), (max-width:1150px) {
+  .fn-copy {padding: 25px 0}
+  .fn-copy h1 {font-size: 52px}
+  .fn-deck, .fn-noexcerpt {font-size: 20px}
+  .fn-copy blockquote {font-size: 24px}
+  .fn-turn {min-height: 92px}
+  .fn-edition {min-height: 62px}
+  .fn-copy .fn-facts {font-size: 13px; gap: 4px 6px}
+  .fn-facts span + span::before {margin-right: 6px}
+  .fn-actions {column-gap: 16px}
+}
+@media(max-width:1150px) {
+  .fn-page {padding: 0 36px}
+}
+@media(max-width:960px) {
+  .field-notes {grid-template-columns: minmax(0, 40%) minmax(0,1fr)}
+  .fn-page {padding: 0 26px}
+  .fn-edition {gap: 8px}
+  .fn-art figcaption {left: 16px; bottom: 12px; max-width: calc(100% - 32px); font-size: 11px}
+  .fn-copy h1 {font-size: 46px}
+  .fn-turn .fn-next {font-size: 19px}
+}
+@media(max-width:760px) {
+  .field-notes {display: block}
+  .field-notes .fn-art {position: relative; height: clamp(200px, 30dvh, 410px)}
+  .fn-art img {object-position: 50% 69%}
+  .field-notes:has(.fn-reading) .fn-art {display: none}
+  .fn-page {padding: 0 22px; min-height: 0}
+  .fn-edition {min-height: 52px}
+  .fn-edition button {font-size: 13px; gap: 8px}
+  .fn-edition span {font-size: 11px}
+  .fn-copy, .fn-reading .fn-copy {padding: 24px 0 28px}
+  .fn-copy h1 {font-size: clamp(40px, 11.5vw, 54px); line-height: 1.03}
+  .fn-copy h1.fn-medium, .fn-reading .fn-copy h1 {font-size: 35px}
+  .fn-copy h1.fn-long {font-size: 28px}
+  .fn-copy .fn-facts {margin: 12px 0 18px; font-size: 12px}
+  .fn-copy .fn-accuracy {margin: -8px 0 16px; font-size: 13px}
+  .fn-copy .fn-deck, .fn-noexcerpt {font-size: 19px; line-height: 1.38}
+  .fn-copy blockquote {font-size: 22px; margin: 20px 0}
+  .fn-copy .fn-preview {font-size: 20px; margin-top: 0}
+  .fn-actions {column-gap: 14px}
+  .fn-actions :is(button,a) {font-size: 14px}
+  .fn-actions .fn-cta {padding: 0 14px; min-height: 44px; gap: 10px}
+  .fn-source {font-size: 12px; margin-top: 14px}
+  .fn-turn .fn-next {gap: 10px}
+  .fn-next img {width: 44px; height: 56px}
+  .fn-prose p {font-size: 20px; line-height: 1.52}
+  .fn-index-top, .fn-index-list {padding-inline: 18px}
+}
+@media(max-width:372px) {
+  .field-notes .fn-art {height: clamp(144px, 23dvh, 220px)}
+  .fn-page {padding: 0 16px}
+  .fn-copy .fn-deck {font-size: 18px}
+  .fn-copy blockquote {font-size: 20px; margin: 16px 0}
+  .fn-copy h1 {font-size: 37px}
+  .fn-copy .fn-facts {font-size: 11px}
+  .fn-actions {column-gap: 6px}
+  .fn-actions :is(button,a) {font-size: 13px}
+  .fn-actions .fn-cta {padding: 0 10px}
+  .fn-actions .fn-save {min-width: 40px}
+}

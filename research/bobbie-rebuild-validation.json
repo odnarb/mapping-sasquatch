@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "catalog_path": "data/Bobbie-Short-accounts-reviewed.json",
+  "catalog_sha256": "bb043d73ec86351ae858321cbe299946475ddde5896adbf6e88a986732ed64a3",
+  "manifest_built_at": "2026-10-08T17:15:10.097648Z",
+  "checks": [
+    {
+      "check": "P1-001: recover Entire numbered Owens Valley footprint account(2) omitted",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "(2) “The setting is in the Owens Valley near Independence, California, in the middle 1800s.",
+          "physical_page": 65,
+          "account_ids": [
+            "bs-p1-0065-006-00000"
+          ]
+        },
+        {
+          "quote": "Large human tracks were seen one morning in some moist earth near the mill at San Carlos",
+          "physical_page": 65,
+          "account_ids": [
+            "bs-p1-0065-006-00000"
+          ]
+        },
+        {
+          "quote": "of Chrysopolis; a settlement on the east bank of the Owens River",
+          "physical_page": 66,
+          "account_ids": [
+            "bs-p1-0065-006-00000"
+          ]
+        },
+        {
+          "quote": "Cite: Indian Legends and Songs, by Guy Chaffee Earl, 1980. via Peter Guttilla, 1980 with permission.",
+          "physical_page": 66,
+          "account_ids": [
+            "bs-p1-0065-006-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P1-003: recover Ruby Creek continuation and following cultural prose omitted",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "they were able to follow the tracks of the Sasquatch from the cabin to the creek",
+          "physical_page": 31,
+          "account_ids": [
+            "bs-p1-0031-007-00000"
+          ]
+        },
+        {
+          "quote": "Dunn was flabbergasted by its footprint. It was narrow at the heel and wide at the toes.",
+          "physical_page": 32,
+          "account_ids": [
+            "bs-p1-0031-007-00000"
+          ]
+        },
+        {
+          "quote": "The term, “Qaxdascidi” however, describes (in their original language) a malevolent entity",
+          "physical_page": 32,
+          "account_ids": []
+        },
+        {
+          "quote": "Much has been written about the existence of the quiet man in the grassy plains region.",
+          "physical_page": 32,
+          "account_ids": []
+        }
+      ]
+    },
+    {
+      "check": "P2-O01: recover I-5 fuel-hauler account, itself describing two sightings",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "a driver hauling fuel while working for a major oil company",
+          "physical_page": 4,
+          "account_ids": [
+            "bs-p2-0004-008-00000"
+          ]
+        },
+        {
+          "quote": "Both occurred up the Interstate 5 corridor",
+          "physical_page": 5,
+          "account_ids": [
+            "bs-p2-0004-008-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O02: recover Amos Washington road encounter in Texas",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "The informant, Amos Washington said he had to gear down",
+          "physical_page": 5,
+          "account_ids": [
+            "bs-p2-0005-003-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O03: recover Steven M. Jasper County road encounter",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "Steven M. had an unusual road encounter in Jasper County, Missouri",
+          "physical_page": 6,
+          "account_ids": [
+            "bs-p2-0006-003-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O04: recover Women driving to Lambkins Restaurant near Lincoln, Montana",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "they had to open and get Lambkins Restaurant ready for the morning breakfast crowd",
+          "physical_page": 6,
+          "account_ids": [
+            "bs-p2-0006-005-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O05: recover Separate I-80 driver account supplied through Stan Huhtala",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "The man was traveling down I-80 in California between Sacramento and Reno",
+          "physical_page": 7,
+          "account_ids": [
+            "bs-p2-0007-002-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O06: recover Wayne A. M. Tennessee account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "It was described by Wayne A. M. of Camp Tom Howard, Tennessee in October of 2004",
+          "physical_page": 7,
+          "account_ids": [
+            "bs-p2-0007-004-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O07: recover Bancroft Whistle Man account loses its substantive body",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "Mrs. Bancroft was met at the backdoor by her children",
+          "physical_page": 66,
+          "account_ids": [
+            "bs-p2-0066-002-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O08: recover 2007 Enchanted Forest / Tofino humanoid account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "In 2007 there was another case reported of a dark colored humanoid",
+          "physical_page": 98,
+          "account_ids": [
+            "bs-p2-0098-003-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O09: recover Pocono Buck cabin narrative loses witness context",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "We thought we should tell someone about the unusual occurrences at our cabin property in the Poconos north of Hawley",
+          "physical_page": 98,
+          "account_ids": [
+            "bs-p2-0098-007-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O10: recover Mountain Fork River dog-killing account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "two hunters who saw a man-like beast kill their dog near the Mountain Fork River",
+          "physical_page": 102,
+          "account_ids": [
+            "bs-p2-0102-004-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O11: recover 1996 Tanana elder tracks near Nulato",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "One of the Tanana elders reported 19-inch tracks",
+          "physical_page": 158,
+          "account_ids": [
+            "bs-p2-0158-006-00000"
+          ]
+        },
+        {
+          "quote": "Attempts to get a bush pilot to follow the tracks failed",
+          "physical_page": 159,
+          "account_ids": [
+            "bs-p2-0158-006-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O12: recover Bob’s 2002 Connecticut vocalization report",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "Monroe-Shelton Line, Connecticut",
+          "physical_page": 163,
+          "account_ids": [
+            "bs-p2-0163-006-00000"
+          ]
+        },
+        {
+          "quote": "I never really saw anything because it was too dark",
+          "physical_page": 163,
+          "account_ids": [
+            "bs-p2-0163-006-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O13: recover Sleepy Cat Peak hunters’ vocalization account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "In August 1981 on the West side of Sleepy Cat Peak",
+          "physical_page": 169,
+          "account_ids": [
+            "bs-p2-0169-004-00000"
+          ]
+        },
+        {
+          "quote": "Both experienced men retired for the night",
+          "physical_page": 170,
+          "account_ids": [
+            "bs-p2-0169-004-00000"
+          ]
+        },
+        {
+          "quote": "Missy Jessie Rice",
+          "physical_page": 171,
+          "account_ids": [
+            "bs-p2-0169-004-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O14: recover Bill Meszaros Salmon River narrative loses the observation",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "saw a large manlike figure shadowing our canoe on the bank",
+          "physical_page": 196,
+          "account_ids": [
+            "bs-p2-0196-002-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O15: recover Tishomingo State Park college group report",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "A van load of spring break college girls",
+          "physical_page": 199,
+          "account_ids": [
+            "bs-p2-0199-005-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O16: recover May 2009 Notice Creek singing/chanting account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "reported up Notice Creek in May of 2009",
+          "physical_page": 226,
+          "account_ids": [
+            "bs-p2-0226-003-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O17: recover John Lewis inherited railroad-lineman story loses primary quotation",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "My Grandpa was working for Southern Pacific Railroad",
+          "physical_page": 268,
+          "account_ids": [
+            "bs-p2-0268-005-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O18: recover Cecelia L. / Duffy Schuler historical death account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "Cecelia L. shared a diary entry",
+          "physical_page": 278,
+          "account_ids": [
+            "bs-p2-0278-008-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O19: recover Portlock letter loses dates and source chain",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "published in 1935. In the Letters to the Editor section",
+          "physical_page": 309,
+          "account_ids": [
+            "bs-p2-0309-001-00000"
+          ]
+        },
+        {
+          "quote": "The year was 1905",
+          "physical_page": 309,
+          "account_ids": [
+            "bs-p2-0309-001-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O20: recover Black Mountains introductory report and source transition omitted",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "One man indicated he had been chased down the hiking trail",
+          "physical_page": 320,
+          "account_ids": [
+            "bs-p2-0320-001-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O21: recover Nine-Mile Canyon track account",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "a two-mile stretch of 17-inch tracks",
+          "physical_page": 344,
+          "account_ids": [
+            "bs-p2-0344-002-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O22: recover Hunter tent/blind account loses first page",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "With three weeks approaching the 2004 deer hunting season",
+          "physical_page": 361,
+          "account_ids": [
+            "bs-p2-0361-003-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "P2-O23: recover Garcia snowmobiler loses date, witness and forest context",
+      "passed": true,
+      "evidence": [
+        {
+          "quote": "The fellow's name was “Garcia,” he lived in Beaverton, Oregon",
+          "physical_page": 384,
+          "account_ids": [
+            "bs-p2-0384-005-00000"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "Kamchatka location and late-1980s uncertainty",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0009-002-00000"
+      ]
+    },
+    {
+      "check": "Fort Totten retellings linked; January 2001 not event date",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0068-001-00000",
+        "bs-p1-0083-001-00000"
+      ]
+    },
+    {
+      "check": "Numbered Paiute cases separated",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0066-002-00000",
+        "bs-p1-0066-003-00000",
+        "bs-p1-0066-004-00000"
+      ]
+    },
+    {
+      "check": "Bibliography and illustrator credits excluded from accounts",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "check": "Ron Tribble: February 27, 1966 separated from later military reports",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0103-001-00000"
+      ]
+    },
+    {
+      "check": "Tim Rivas: 1978 account joined across old chunk boundary",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0103-004-00000"
+      ]
+    },
+    {
+      "check": "Murf: November 1989 event rather than July 2007 report",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0104-002-00000"
+      ]
+    },
+    {
+      "check": "Godoy: 1978 rather than 1998 posting",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0115-001-00000"
+      ]
+    },
+    {
+      "check": "McCrady: 2009 rather than 2011 submission",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0126-002-00000"
+      ]
+    },
+    {
+      "check": "USAFA: summer 1991 rather than 1999 signature",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0126-005-00000"
+      ]
+    },
+    {
+      "check": "Neiss event placed in Oregon despite Washington affiliation heading",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0118-003-00000"
+      ]
+    },
+    {
+      "check": "Coppola follow-up not made a new Michigan or North Carolina encounter",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0105-002-00000"
+      ]
+    },
+    {
+      "check": "Horace winter 1950 rather than Desert Storm 1990",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0009-002-00000"
+      ]
+    },
+    {
+      "check": "Berry Creek not dated to Meriwether Lewis 1805",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0124-003-00000"
+      ]
+    },
+    {
+      "check": "Drue trail tape: 2011 observations rather than 2012 report",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0348-001-00000"
+      ]
+    },
+    {
+      "check": "Brian farmhouse: unknown event year, October, New York / Delaware County",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0363-002-00000"
+      ]
+    },
+    {
+      "check": "Sam's Old Bottom: June 1986, not forwarding in 2001",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0380-003-00000"
+      ]
+    },
+    {
+      "check": "Wooley: deer season 1981, not 2010 conference",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0380-005-00000"
+      ]
+    },
+    {
+      "check": "Garcia: approximate 1995 and forest, not later California residence",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0384-005-00000"
+      ]
+    },
+    {
+      "check": "Jedney: fall 1998 in British Columbia, not Alaska Highway as state",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0399-007-00000"
+      ]
+    },
+    {
+      "check": "Nevada image clipping transcribed and linked",
+      "passed": true,
+      "evidence": [
+        {
+          "unit": "p1-0152-img01",
+          "account_id": "bs-p1-0151-002-00000"
+        }
+      ]
+    },
+    {
+      "check": "Thornton image-only casts: January 29, 1992, separate from 2000 display photo",
+      "passed": true,
+      "evidence": [
+        "bs-p2-0143-img01-00000"
+      ]
+    },
+    {
+      "check": "Brusseau / Elliott 1944 fight retellings linked separately from Palmer Lake hearsay",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0056-003-00000",
+        "bs-p2-0320-005-00000"
+      ]
+    },
+    {
+      "check": "Boley novel excerpt labeled fictional; diary setting not a real event date",
+      "passed": true,
+      "evidence": [
+        "bs-p1-0147-006-00000"
+      ]
+    },
+    {
+      "check": "All 51 source image resources visually reviewed",
+      "passed": true,
+      "evidence": 51
+    },
+    {
+      "check": "All 563 pages and 3419 units accounted for",
+      "passed": true,
+      "evidence": {
+        "source_pages": 563,
+        "source_units": 3419,
+        "source_accounts": 1006,
+        "by_part": {
+          "part1": 272,
+          "part2": 734
+        },
+        "by_account_type": {
+          "evidence_only": 142,
+          "unspecified": 24,
+          "secondhand": 525,
+          "author_experience": 8,
+          "traditional": 60,
+          "historical": 88,
+          "disputed_example": 32,
+          "first_person": 126,
+          "fictional_example": 1
+        },
+        "by_incident_scope": {
+          "single": 806,
+          "multiple": 187,
+          "uncertain": 13
+        },
+        "account_groups": 969,
+        "groups_with_known_retellings": 33,
+        "date_precision": {
+          "season": 50,
+          "unknown": 527,
+          "decade": 22,
+          "month": 86,
+          "year": 133,
+          "relative": 71,
+          "century": 2,
+          "range": 14,
+          "approximate": 6,
+          "day": 53,
+          "month_range": 2,
+          "holiday": 5,
+          "month_day": 2,
+          "multiple": 2,
+          "circa": 12,
+          "day_range": 2,
+          "ambiguous": 1,
+          "alternative_years": 2,
+          "weekday": 1,
+          "approximate_year": 1,
+          "broad_range": 1,
+          "before": 2,
+          "month_without_year": 6,
+          "week": 1,
+          "uncertain": 1,
+          "day_without_year": 1
+        },
+        "accounts_with_event_year": 366,
+        "accounts_with_named_location": 808,
+        "context_fragments": 1441,
+        "image_resources": 51,
+        "narrative_fragment_methods": {
+          "ordinary_pdf_text_aligned_to_layout": 2354,
+          "layout_text": 3,
+          "manual_image_transcription": 1
+        },
+        "image_reviews": {
+          "visual": 51
+        },
+        "legacy_rows": 353,
+        "legacy_rows_with_account_text_overlap": 341,
+        "intentional_shared_source_intervals": 4,
+        "unclassified_units": 0
+      }
+    },
+    {
+      "check": "Original 353-row catalog unchanged",
+      "passed": true,
+      "evidence": {
+        "path": "data/Bobbie-Short-sightings-catalog.json",
+        "sha256": "3235c32639baddea4ac445e808f3ab5277a3d34cb3a8c032591c29f75eafc8cf",
+        "preserved": true
+      }
+    },
+    {
+      "check": "Legacy inferred metadata not copied",
+      "passed": true,
+      "evidence": "Legacy measurements, labels and coordinates absent; source narratives preserved"
+    }
+  ],
+  "passed": 53,
+  "failed": 0,
+  "scope": "Targeted regressions for documented omissions and metadata contamination; not independent validation of witness claims or a complete semantic proof."
+}

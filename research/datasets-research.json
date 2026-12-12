@@ -1,0 +1,475 @@
+{
+  "research_date": "2026-10-08",
+  "scope": "Report-level dataset and archive research only; no bulk downloads, accounts, purchases, or outreach performed.",
+  "completeness_definition": "Complete means all publicly accessible records in a dated source snapshot, not all reported or real-world encounters. None of these candidate inventories was fully enumerated in this research pass.",
+  "recommendation": "Start with NAWAC and the preserved John Green export; pilot OregonBigfoot and Kentucky archives. Use Mangani/BigfootMap primarily for provenance discovery and unique-source acquisition, not additive sighting totals. Add international archives separately.",
+  "source_count": 10,
+  "sources": [
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "nawac-encounter-reports",
+      "name": "North American Wood Ape Conservancy encounter reports",
+      "priority": "P1",
+      "source_type": "public_report_archive",
+      "url": "https://reports.woodape.org/data/",
+      "geography": "United States and Canada; regional origins in the southern US",
+      "format": "Public HTML index/table and case detail pages",
+      "coverage": "Historical through 2026 encounters observed; full date span and row count not counted",
+      "completeness": "A public archive, not all submitted reports or all encounters. A complete snapshot of the public table should be feasible; not downloaded or enumerated.",
+      "last_source_update": null,
+      "freshness_evidence": "Case 26080601 details an August 2026 occurrence; this is an event date, not publication date.",
+      "available_fields": [
+        "case ID",
+        "year",
+        "classification",
+        "state/province",
+        "county",
+        "vicinity",
+        "coordinates",
+        "witness narrative",
+        "time/conditions",
+        "witness count",
+        "investigator observations"
+      ],
+      "value": "Best next independent archive: report IDs and rich structured details support joins and evidence review.",
+      "overlap": "Confirmed BFRO overlap: case 26073001 narrative cites BFRO #81308. Preserve source records, link incident candidates.",
+      "access_and_rights": "Publicly readable. No bulk API or open redistribution license found in inspected pages; check site terms/robots before acquisition.",
+      "recommended_ingest": "Low-rate HTML index/detail acquisition with source hashes; weekly discovery, conditional rechecks; preserve local case classifications without converting them to BFRO classes.",
+      "citations": [
+        {
+          "url": "https://reports.woodape.org/data/",
+          "supports": "Public table, fields, classifications and BFRO cross-reference"
+        },
+        {
+          "url": "https://reports.woodape.org/data/?action=details&case=26080601",
+          "supports": "Verified detail page and August 2026 occurrence"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "john-green-preserved-export",
+      "name": "John Green database, preserved export by jameskbride",
+      "priority": "P1",
+      "source_type": "downloadable_historical_snapshot",
+      "url": "https://github.com/jameskbride/sasquatch-data-json",
+      "geography": "Historical North American Sasquatch reports; full geography requires import audit",
+      "format": "Access MDB/ZIP, CSV, JSON, relationship diagram",
+      "coverage": "Historical database; exact incident count and earliest/latest event dates not verified without acquisition",
+      "completeness": "Maintainer describes re-exporting Green's original Access database. Complete preservation claim is not independently verified. Original sasquatchdatabase.com did not load in this check.",
+      "last_source_update": null,
+      "freshness_evidence": "No reliable last-data-update date obtained; repository lists four commits. Search crawl time is not a dataset update.",
+      "available_fields": [
+        "incidents",
+        "creatures",
+        "footprints",
+        "witnesses",
+        "relationship tables"
+      ],
+      "value": "High-value structured historical complement, with relational information rarely exposed in web sighting lists.",
+      "overlap": "Likely overlap with Bobbie Short, BFRO and Mangani histories; quantify by original reference, date, place and narrative after acquisition.",
+      "access_and_rights": "Public repository. No LICENSE file visible in inspected root; public availability does not settle underlying reuse rights.",
+      "recommended_ingest": "Pin a commit and hash each original file; import to a separate source namespace; validate referential integrity and coordinate encoding before merging.",
+      "citations": [
+        {
+          "url": "https://github.com/jameskbride/sasquatch-data-json",
+          "supports": "Maintainer provenance statement and file list"
+        },
+        {
+          "url": "https://github.com/jameskbride/sasquatch-data-json/blob/master/sasquatch_incident.csv",
+          "supports": "Incident CSV artifact landing page"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "oregon-bigfoot",
+      "name": "OregonBigfoot.com sightings database",
+      "priority": "P1",
+      "source_type": "public_report_archive",
+      "url": "https://oregonbigfoot.com/database.php",
+      "geography": "Nationwide US, emphasizing Oregon and the Pacific Northwest",
+      "format": "HTML state/county lists and report pages",
+      "coverage": "Publisher currently displays 1,465 reports; count not independently enumerated",
+      "completeness": "Public database only. Member media archives are separate. The recent-reports page currently says it is being updated, so a reliable incremental feed is not verified.",
+      "last_source_update": null,
+      "freshness_evidence": "Homepage mentions member-media updates through 2020-11-24; not proof of report database freshness.",
+      "available_fields": [
+        "report",
+        "state",
+        "county",
+        "encounter description",
+        "date/location when supplied"
+      ],
+      "value": "Established regional collection that can add non-BFRO Pacific Northwest reports.",
+      "overlap": "Likely historical overlap with Mangani, BFRO and Bobbie Short; compare report references.",
+      "access_and_rights": "Public report index. Site footer reserves rights; some media require membership. Do not assume membership authorizes bulk republication.",
+      "recommended_ingest": "First enumerate public county/report URLs, then pilot structured extraction. Treat recent.php as unavailable and use weekly index hashes.",
+      "citations": [
+        {
+          "url": "https://oregonbigfoot.com/database.php",
+          "supports": "1,465 publisher count and geographic organization"
+        },
+        {
+          "url": "https://oregonbigfoot.com/recent.php",
+          "supports": "Recent-reports endpoint currently unavailable"
+        },
+        {
+          "url": "https://www.oregonbigfoot.com/county_results.php?county=jackson",
+          "supports": "Verified county report index"
+        },
+        {
+          "url": "https://oregonbigfoot.com/",
+          "supports": "Public/member distinction and dated media updates"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "mangani-geodata",
+      "name": "Mangani Comprehensive Mapping Project mirror",
+      "priority": "P2",
+      "source_type": "downloadable_historical_index_candidate",
+      "url": "https://sasquatchalberta.com/downloads/bigfoot-reports-comprehensive-mapping-project/",
+      "geography": "North America, multi-organization historical reports",
+      "format": "KML/KMZ/GML/XSD download advertised on mirror",
+      "coverage": "Page describes approximately 7,713 placemarks; not verified by inspecting binary payload",
+      "completeness": "Publisher explicitly says it is not complete. A geographical source index, not necessarily full report narratives. Some original source links are dead.",
+      "last_source_update": null,
+      "freshness_evidence": "Mirror article published 2018-01-25; embedded edit history reaches 2012-06-30. Actual payload revision unknown.",
+      "available_fields": [
+        "placemark",
+        "source URL",
+        "report type/source",
+        "approximate location",
+        "time tags",
+        "some error estimates"
+      ],
+      "value": "Can recover pointers to regional archives and now-unavailable historical sources; useful as a discovery/crosswalk layer.",
+      "overlap": "Very high: includes OregonBigfoot, BigfootEncounters, TBRC/NAWAC, Kentucky, Pennsylvania and Canadian archives.",
+      "access_and_rights": "Landing page accessible; download clicks failed in research tool. Verify file availability and provenance before treating as acquired. No open license established.",
+      "recommended_ingest": "One-time preservation candidate after link repair/validation; namespace original sources, retain uncertainty notes, do not append all placemarks as independent sightings.",
+      "citations": [
+        {
+          "url": "https://sasquatchalberta.com/downloads/bigfoot-reports-comprehensive-mapping-project/",
+          "supports": "Formats, count claim, dates, limitations, overlap and approximate coordinate warning"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "kentucky-bigfoot",
+      "name": "Kentucky Bigfoot Research Organization report archive",
+      "priority": "P1",
+      "source_type": "public_report_archive_and_video_stream",
+      "url": "https://www.kentuckybigfoot.com/new_reports.htm",
+      "geography": "Kentucky; some adjoining-state and other US reports",
+      "format": "HTML county/report pages; newer reports on YouTube",
+      "coverage": "Historical and recent report entries; archive index includes 2021 encounters. Full count not verified.",
+      "completeness": "Not complete: site's historical map tally includes confidential reports absent online, plus BFRO reports. New-report page directs all new reports to YouTube.",
+      "last_source_update": null,
+      "freshness_evidence": "2021 dates on recent archive items are encounter dates; no reliable newest publication date established.",
+      "available_fields": [
+        "estimated event date/time",
+        "city/county",
+        "witness account",
+        "investigation date",
+        "reporter source",
+        "follow-up/media"
+      ],
+      "value": "Independent interviews and investigator notes add regional reporting depth.",
+      "overlap": "Confirmed source mixing: older tally distinguishes KBRO and BFRO records. County HTML and YouTube may describe the same event.",
+      "access_and_rights": "Public HTML and public videos; website frames use as research/education but no open bulk redistribution license verified.",
+      "recommended_ingest": "Backfill public report pages once; use official YouTube uploads for discovery, retaining episode-to-incident links.",
+      "citations": [
+        {
+          "url": "https://www.kentuckybigfoot.com/new_reports.htm",
+          "supports": "New reports moved to YouTube and archive examples"
+        },
+        {
+          "url": "https://kentuckybigfoot.com/sightings_map.htm",
+          "supports": "Confidential/public gaps and BFRO inclusion; historical tally must not be treated as current"
+        },
+        {
+          "url": "https://www.kentuckybigfoot.com/counties/butler.htm",
+          "supports": "Detailed fields and investigation narrative"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "pennsylvania-bigfoot-society",
+      "name": "Pennsylvania Bigfoot Society archives",
+      "priority": "P2",
+      "source_type": "public_report_archive",
+      "url": "https://www.pabigfoot.com/archived-sightings.html",
+      "geography": "Pennsylvania",
+      "format": "HTML county-organized narratives, some DOCX investigation attachments",
+      "coverage": "Historical reports plus a section described as 2010-present; actual latest publication unverified",
+      "completeness": "Explicitly incomplete fields and uneven follow-up. Not all reports investigated. No full enumeration performed.",
+      "last_source_update": null,
+      "freshness_evidence": "No dependable latest report update obtained. Organization's relaunch in 2020 is not a dataset update.",
+      "available_fields": [
+        "county",
+        "event date",
+        "narrative",
+        "investigating organization/person",
+        "follow-up status",
+        "some attached reports"
+      ],
+      "value": "Original regional reports and corrections distinguish investigated, unconfirmed and possibly false submissions.",
+      "overlap": "Compilation names PBS, Stan Gordon, Paul Johnson and Pennsylvania Researchers Organization; retain those credits and link syndicated versions.",
+      "access_and_rights": "Search index exposed archive text; direct page fetch returned 403. Treat as access-check required, do not bypass. Site reserves rights.",
+      "recommended_ingest": "Contact/access validation before bulk work; snapshot public sections and attachments only when permitted; segment multiple reports per page.",
+      "citations": [
+        {
+          "url": "https://www.pabigfoot.com/archived-sightings.html",
+          "supports": "Archive scope, incomplete data and follow-up status"
+        },
+        {
+          "url": "https://www.pabigfoot.com/aboutus.html",
+          "supports": "Organization and 2020 relaunch"
+        },
+        {
+          "url": "https://www.pabigfoot.com/pennsylvaniabigfootsightingreports.html",
+          "supports": "Official report navigation and rights footer"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "alberta-sasquatch-originals",
+      "name": "Alberta Sasquatch Organization original reports",
+      "priority": "P2",
+      "source_type": "public_report_archive_and_blog",
+      "url": "https://sasquatchalberta.com/",
+      "geography": "Alberta, Canada",
+      "format": "HTML report posts with stable ASO numbers, separate syndicated reports",
+      "coverage": "Report #067 verified; number is an identifier, not a verified inventory count",
+      "completeness": "No completeness claim established. Original, syndicated and classic reports are separate categories and need separate provenance.",
+      "last_source_update": "2020-12-14",
+      "freshness_evidence": "Latest report section lists #064-067 published 2020-12-14; homepage announcement is dated 2026-02-20 but is not a sighting report update.",
+      "available_fields": [
+        "ASO report number",
+        "publication date",
+        "event date/time",
+        "encounter type",
+        "location",
+        "witness narrative"
+      ],
+      "value": "Canadian independent witness reports help reduce dependence on US-heavy BFRO coverage.",
+      "overlap": "Syndicated section explicitly republishes BFRO, GCBRO, Sasquatch Canada and BigfootEncounters items; prioritize ASO originals.",
+      "access_and_rights": "Public posts; copyright asserted, no open license verified. Names can be withheld.",
+      "recommended_ingest": "Backfill ASO-numbered originals; use category-filtered WordPress/RSS only after endpoint verification; poll monthly given observed pace.",
+      "citations": [
+        {
+          "url": "https://sasquatchalberta.com/",
+          "supports": "Latest report dates, organization and separate syndicated section"
+        },
+        {
+          "url": "https://sasquatchalberta.com/reports/aso-report-067-visual-encounter-west-of-pigeon-lake/",
+          "supports": "Report schema and publication/event-date distinction"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "australian-yowie-research",
+      "name": "Australian Yowie Research report database",
+      "priority": "P2",
+      "source_type": "public_report_archive_and_video_stream",
+      "url": "https://www.yowiehunters.com.au/",
+      "geography": "Australia, state-organized",
+      "format": "HTML state lists and individual reports; linked YouTube witness interviews",
+      "coverage": "Organization advertises files from late 1700s onward. NSW index and a 2021-2022 report verified; full record count and newest publication unknown.",
+      "completeness": "Public archive is not verified as complete; site says files continue to be uploaded.",
+      "last_source_update": null,
+      "freshness_evidence": "Sample Nightcap report covers December 2021 through 2022-03-22, not a verified publication timestamp. Copyright year is not freshness.",
+      "available_fields": [
+        "location",
+        "event type",
+        "date/range",
+        "time",
+        "witness narrative",
+        "images/video references"
+      ],
+      "value": "High-value international comparison collection if Yowie is kept as a separate reported phenomenon/geography.",
+      "overlap": "Website reports and AYR YouTube interviews may overlap; avoid conflating it with distinct yowiesightings.com.",
+      "access_and_rights": "Public HTML. AYR copyright and all-rights-reserved footer; obtain reuse clarity before publishing full narratives/media.",
+      "recommended_ingest": "Pilot one state index and report schema, preserve multi-event ranges; link video testimony to archive reports.",
+      "citations": [
+        {
+          "url": "https://www.yowiehunters.com.au/",
+          "supports": "Archive scope, ongoing uploads and official YouTube link"
+        },
+        {
+          "url": "https://www.yowiehunters.com.au/new-south-wales",
+          "supports": "Actual state report index"
+        },
+        {
+          "url": "https://www.yowiehunters.com.au/new-south-wales/2246-nightcap-np-new-south-wales-2022",
+          "supports": "Detailed sample report and event-date range"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "yowie-sightings-news",
+      "name": "YowieSightings.com state reports and news",
+      "priority": "P3",
+      "source_type": "partial_report_archive_and_blog",
+      "url": "https://yowiesightings.com/state-reports.html",
+      "geography": "Australia, mostly Queensland examples in sampled index",
+      "format": "HTML state index and blog/news reports",
+      "coverage": "Historical and directly submitted modern encounters; sampled titles include 1867 and 2022",
+      "completeness": "Publisher explicitly calls public database a small part of its larger database.",
+      "last_source_update": null,
+      "freshness_evidence": "No dependable latest publication date established; 2022 sample title describes occurrence year only.",
+      "available_fields": [
+        "state",
+        "location",
+        "event year/date",
+        "narrative",
+        "some media"
+      ],
+      "value": "Smaller source of direct witness submissions alongside historical accounts.",
+      "overlap": "Posts may appear in both news and state index; international archive overlap must be checked.",
+      "access_and_rights": "Public pages. No open license verified; witness names subject to publisher consent policy.",
+      "recommended_ingest": "Low-frequency index/blog discovery; record author and original source for historical retellings; no completeness claims.",
+      "citations": [
+        {
+          "url": "https://yowiesightings.com/state-reports.html",
+          "supports": "Explicit incompleteness, inputs and actual indexed report examples"
+        },
+        {
+          "url": "https://www.yowiesightings.com/",
+          "supports": "State reports and news-blog entry points"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "bigfoot-mapping-project",
+      "name": "Bigfoot Mapping Project / BigfootMap",
+      "priority": "P2",
+      "source_type": "aggregated_dataset_with_original_submissions",
+      "url": "https://www.bigfootmap.com/",
+      "geography": "Primarily North America",
+      "format": "Interactive application; developer advertises paid offline data export",
+      "coverage": "Developer advertises 16,000+ encounters from John Green, Mangani, Kilmury, Survey123 and crowdsourced submissions; not independently counted.",
+      "completeness": "Marketing count is not verified completeness or a count of unique events. Public API/export schema not verified.",
+      "last_source_update": null,
+      "freshness_evidence": "App release notes show May 17 without year; not used as a dataset-update date.",
+      "available_fields": [
+        "source",
+        "date/year",
+        "place",
+        "witness account",
+        "environmental context",
+        "coordinates (advertised)"
+      ],
+      "value": "Potential partnership/export route for original submissions and otherwise difficult historical sources.",
+      "overlap": "High by design: many constituent sources overlap existing BFRO and proposed historical imports.",
+      "access_and_rights": "Developer lists Pro export at $9.99/month; no purchase made. Confirm export terms and whether original submissions can be separated before subscription.",
+      "recommended_ingest": "Prefer authorized export/partnership with source IDs over scraping the map; pilot only unique original submissions and preserve constituent provenance.",
+      "citations": [
+        {
+          "url": "https://apps.apple.com/us/app/bigfootmap/id1580896621?platform=ipad",
+          "supports": "Developer-advertised coverage, constituent sources, export and price"
+        },
+        {
+          "url": "https://www.bigfootmap.com/",
+          "supports": "Official application landing page; dynamic content not text-readable in research tool"
+        }
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "gcbro",
+      "name": "Gulf Coast Bigfoot Research Organization",
+      "url": "https://www.gcbro.com/",
+      "status": "defer_access_and_provenance_validation",
+      "reason": "Main site returned no readable archive content. gcbro.net calls itself a backup and describes a maintained report database, but its current template-like page does not expose a verified report inventory. Do not treat as acquisition-ready.",
+      "citations": [
+        {
+          "url": "https://www.gcbro.com/",
+          "supports": "Main site check"
+        },
+        {
+          "url": "https://gcbro.net/",
+          "supports": "Self-described backup and database claim"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "sasquatch-data-project",
+      "name": "Sasquatch Data Project",
+      "url": "https://www.sasquatchdataproject.com/the-dataset",
+      "status": "defer_permission_and_availability",
+      "reason": "Advertises 170+ variables and 5,500+ BFRO/NAWAC records, but says full data unavailable for public use and snapshot partial. Also displays signup download language, creating ambiguity. Explicit AI/LLM-use restriction and licensing require resolution; use original BFRO/NAWAC instead.",
+      "last_source_update_raw": "11/8/2025",
+      "citations": [
+        {
+          "url": "https://www.sasquatchdataproject.com/the-dataset",
+          "supports": "Availability, partial snapshot, licensing and restriction"
+        }
+      ]
+    },
+    {
+      "last_checked_at": "2026-10-08",
+      "last_scraped_at": null,
+      "acquisition_status": "researched_not_acquired",
+      "public_api_verified": false,
+      "id": "sasquatch-information-society",
+      "name": "Sasquatch Information Society search",
+      "url": "https://bigfootinfo.org/search-sightings/",
+      "status": "exclude_pending_provenance",
+      "reason": "Sampled records use repeated generic summaries, city-center-like coordinates and consecutive dates. These observations are not proof of fabrication, but usable report provenance was not established. Do not ingest merely because a polished search interface exists.",
+      "citations": [
+        {
+          "url": "https://bigfootinfo.org/search-sightings/",
+          "supports": "Repeated generic report entries and fields observed"
+        }
+      ]
+    }
+  ]
+}

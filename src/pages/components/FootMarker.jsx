@@ -3,10 +3,11 @@ import { AdvancedMarker } from "@vis.gl/react-google-maps";
 import { SightingDetails } from "./SightingDetails";
 
 import '../../assets/sighting-marker.css';
+import defaultIcon from '../../assets/favicon.png';
 
-export default function FootMarker({ marker, isSelected, onSelect, onClose }) {
+export default function FootMarker({ marker, isSelected, onSelect, onClose, showBubble = true }) {
   const size = marker.iconSize ?? 28;
-  const iconUrl = marker.iconUrl ?? "/src/assets/favicon.png";
+  const iconUrl = marker.iconUrl ?? defaultIcon;
 
   return (
     <AdvancedMarker
@@ -34,7 +35,7 @@ export default function FootMarker({ marker, isSelected, onSelect, onClose }) {
       </div>
 
       {/* Details bubble (only when selected) */}
-      {isSelected && (
+      {isSelected && showBubble && (
         <div
           className="bf-bubble"
           onClick={(e) => e?.stopPropagation?.()} // keep clicks inside from closing

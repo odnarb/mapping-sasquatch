@@ -4,8 +4,15 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "data:build": "node scripts/check_bfro_update_geometry.mjs update-20261212 && python -B scripts/build_bfro_dataset.py && python -B scripts/analyze_bfro_coverage.py && python -B scripts/review_bfro_shared_points.py && python -B scripts/audit_bfro_corpus.py && python -B scripts/publish_bfro.py && node src/atlas/analysis/build-mentions.mjs",
+    "test:data": "node scripts/test_bfro_dataset.mjs",
+    "data:bobbie": "node scripts/build_bobbie_browser.mjs",
+    "test:bobbie": "node scripts/build_bobbie_browser.mjs --check",
+    "test:atlas": "node --test src/atlas/model.test.mjs src/atlas/map/indexer.test.mjs src/atlas/analysis/metrics.test.mjs src/atlas/local/reports.test.mjs src/atlas/local/media.test.mjs",
+    "test:reports": "node --test src/atlas/local/reports.test.mjs src/atlas/local/media.test.mjs",
     "dev": "vite",
     "build": "vite build",
+    "build:private": "vite build --mode private --outDir dist-private",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -26,6 +33,7 @@
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0",
     "react-router": "^7.4.1",
+    "supercluster": "8.0.1",
     "xml2js": "^0.6.2"
   },
   "devDependencies": {

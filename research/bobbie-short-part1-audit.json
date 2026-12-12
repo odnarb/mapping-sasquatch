@@ -1,0 +1,3923 @@
+{
+  "schema_version": 1,
+  "audited_on": "2026-10-08",
+  "source_pdf": "data/references/The-de-facto-Sasquatch-Behaviors-PART-1.pdf",
+  "source_sha256": "48b0e58bdfcf6d94ca66df2a95f34d91df0e2eb232d8f9ff3513386568a13b9b",
+  "page_count": 157,
+  "source_text_path": "data/analysis/bobbie-short-audit/source-text/part1-pages.json",
+  "catalog_path": "data/Bobbie-Short-sightings-catalog.json",
+  "catalog_sha256": "3235c32639baddea4ac445e808f3ab5277a3d34cb3a8c032591c29f75eafc8cf",
+  "catalog_part": "part1",
+  "catalog_rows_in_part": 103,
+  "coverage_metrics_path": "data/analysis/bobbie-short-audit/coverage.json",
+  "scope": "All157 physical pages screened through extracted page openings, middle/end samples and headings; selected complete pages/records and all machine missing-run candidates examined in context;12 rendered pages visually inspected. This is a page-level content and segmentation audit, not an exhaustive hand-enumerated incident census.",
+  "method": [
+    "Read the extracted text page by page for structural/content screening. Every page has a human classification and content note.",
+    "Compare all103 catalog row start/end excerpts and metadata with the page structure; fully inspect targeted example rows and page spans.",
+    "Review every parent-generated candidate missing run of at least25 normalized words for part1; distinct-string searches cover all353 catalog narratives for the confirmed omitted account.",
+    "Render and visually inspect physical3,4,7,15,26,32,65,66,92,96,152,157 using pypdfium2; inspect4and152 at larger size.",
+    "Validate all extracted-text evidence quotes against their stated physical page with whitespace normalization; image quotes are explicitly marked visual transcriptions.",
+    "Do not change source PDFs, the catalog or its metadata during this audit."
+  ],
+  "summary": {
+    "all_physical_pages_screened": true,
+    "fully_hand_enumerated_all_incidents": false,
+    "incident_completeness_status": "demonstrably_incomplete_and_not_incident_normalized",
+    "confirmed_wholly_omitted_numbered_accounts_minimum": 1,
+    "confirmed_missing_account_id": "P1-001",
+    "confirmed_non_incident_row_examples": [
+      "part1_0001",
+      "part1_0057",
+      "part1_0058",
+      "part1_0103"
+    ],
+    "normalized_5word_text_coverage_percent": 97.34,
+    "normalized_10word_text_coverage_percent": 97.282,
+    "text_coverage_is_event_recall": false,
+    "catalog_references_every_page_from7_to157": true,
+    "unreferenced_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "candidate_missing_run_count_reviewed": 13,
+    "finding_count": 16,
+    "classification_counts": {
+      "account_or_account_continuation": 14,
+      "bibliography_or_notes": 3,
+      "bibliography_with_report_image": 1,
+      "cultural_or_legend_material": 9,
+      "exposition_or_epigraph": 12,
+      "front_or_back_matter": 7,
+      "illustration_or_chapter_divider": 3,
+      "mixed_accounts_and_exposition": 42,
+      "multiple_account_candidates": 66
+    },
+    "key_conclusion": "103 is the number of extracted chunks, not a trustworthy number of sightings. High text coverage coexists with one confirmed wholly omitted historical track account, omitted details, image-only report text, merged distinct cases, split/repeated narratives, non-report rows and contaminated event fields."
+  },
+  "page_number_alignment": {
+    "reference_convention": "One-based physical PDF page numbers.",
+    "all_extracted_pages_begin_with_matching_number": true,
+    "sampled_printed_folios_match_physical": [
+      7,
+      15,
+      26,
+      32,
+      65,
+      66,
+      92,
+      96,
+      152,
+      157
+    ],
+    "offset_detected": false,
+    "qualification": "No global offset found. Broad/mid-sentence catalog page ranges identify text chunks, not event boundaries. Cover pages3–4 contain image text without an ordinary printed body folio."
+  },
+  "classification_definitions": {
+    "front_or_back_matter": "Dedication, editorial material, biography, cover blurb or credits.",
+    "illustration_or_chapter_divider": "Image-dominant cover or chapter divider; no blank-page inference from low extracted text.",
+    "exposition_or_epigraph": "General claims, interpretation, history or quotation; not one discrete encounter.",
+    "cultural_or_legend_material": "Tradition, terminology, ethnography or legend; preserve attribution, do not automatically convert to dated firsthand encounter.",
+    "account_or_account_continuation": "Predominantly an account or its continuation; truth and witness reliability not adjudicated.",
+    "mixed_accounts_and_exposition": "Account material interleaved with interpretation, cultural material, biography or other context.",
+    "multiple_account_candidates": "More than one apparent episode/account or a transition between separate accounts; not an exact event count.",
+    "bibliography_or_notes": "References/notes which should be linked to their narratives, not counted as new sightings.",
+    "bibliography_with_report_image": "References plus a report image requiring visual/OCR handling."
+  },
+  "findings": [
+    {
+      "id": "P1-001",
+      "category": "confirmed_omitted_account",
+      "title": "Entire numbered Owens Valley footprint account(2) omitted",
+      "catalog_ids": [
+        "part1_0029",
+        "part1_0030"
+      ],
+      "physical_pages": [
+        65,
+        66
+      ],
+      "evidence": [
+        {
+          "physical_page": 65,
+          "quote": "(2) “The setting is in the Owens Valley near Independence, California, in the middle 1800s.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 65,
+          "quote": "Large human tracks were seen one morning in some moist earth near the mill at San Carlos",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 66,
+          "quote": "of Chrysopolis; a settlement on the east bank of the Owens River",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 66,
+          "quote": "Cite: Indian Legends and Songs, by Guy Chaffee Earl, 1980. via Peter Guttilla, 1980 with permission.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0029 stops at the end of numbered account(1), while part1_0030 starts at account(3). The entirety of account(2), including its citation, is missing. San Carlos, Chrysopolis, Guy Chaffee Earl and the distinctive phrase eighteen inches long occur in no catalog narrative. This is a historical report of tracks, not an eyewitness sighting of a creature. The source describes repeated tracks at multiple nearby locations; no precise date or event count should be invented.",
+      "recommended_action": "Recover numbered account(2) with physical-page anchors, uncertain middle19th-century date and cited-source provenance; model repeated observations within one historical account before deciding event splits.",
+      "confidence": "high",
+      "omitted_account_count_minimum": 1,
+      "checked_narrative_scope": "All353 catalog narratives searched for distinctive strings; page-boundary comparison is part1.",
+      "source_event_date_text": "middle1800s; around the time of the Civil War in1860",
+      "source_publication_date_text": "1980 citation; distinct from event date"
+    },
+    {
+      "id": "P1-002",
+      "category": "confirmed_omitted_context",
+      "title": "MtHood/Seatco legend and commentary omitted between chunks",
+      "catalog_ids": [
+        "part1_0007",
+        "part1_0008"
+      ],
+      "physical_pages": [
+        26
+      ],
+      "evidence": [
+        {
+          "physical_page": 26,
+          "quote": "Referencing Oregon's Mt. Hood, author Ella E. Clark, in her 1988 book \"Indian Legends of the Pacific Northwest,\"",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 26,
+          "quote": "In those days the Indians were taller than they are now.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 26,
+          "quote": "This is the only reference I've been able to locate that suggests Native Americans or some of the ancient aboriginals at least, were at one time purported to be giants.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "The omitted block is real source text, not an OCR or spelling mismatch. The preceding chunk ends before it and the following chunk starts at Continuing on. It is a traditional origin/giant account plus author commentary, not a newly dated firsthand sighting. Excluding it from an incident table can be appropriate, but the catalog contains comparable legends without a consistent content-type distinction.",
+      "recommended_action": "Preserve the block in the document/text layer and explicitly classify it as tradition/commentary if retained in the research corpus.",
+      "confidence": "high"
+    },
+    {
+      "id": "P1-003",
+      "category": "confirmed_partial_account_omission",
+      "title": "Ruby Creek continuation and following cultural prose omitted",
+      "catalog_ids": [
+        "part1_0011",
+        "part1_0012",
+        "part1_0013"
+      ],
+      "physical_pages": [
+        31,
+        32
+      ],
+      "evidence": [
+        {
+          "physical_page": 31,
+          "quote": "they were able to follow the tracks of the Sasquatch from the cabin to the creek",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 32,
+          "quote": "Dunn was flabbergasted by its footprint. It was narrow at the heel and wide at the toes.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 32,
+          "quote": "The term, “Qaxdascidi” however, describes (in their original language) a malevolent entity",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 32,
+          "quote": "Much has been written about the existence of the quiet man in the grassy plains region.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0012 stops at creek on physical31. The catalog resumes part1_0013 much later on32 at the Pine Ridge discussion. Omitted material includes the already-present Ruby Creek account's track/fence continuation and citation, a cannibal-woman narrative, the Tanaina/Ahtna/Ingalik terminology section, and the Pine Ridge geographic introduction. This is not a wholly omitted Ruby Creek event. Some cannibal-woman terminology appears earlier in part1_0011; the full32 narrative is still absent.",
+      "recommended_action": "Restore missing Ruby Creek details/citation to its account. Keep cultural narrative and regional introduction as separately typed context; do not label every text-gap run a new sighting.",
+      "confidence": "high"
+    },
+    {
+      "id": "P1-004",
+      "category": "image_text_omission",
+      "title": "Nevada clipping has additional report details not extracted",
+      "catalog_ids": [
+        "part1_0102"
+      ],
+      "physical_pages": [
+        151,
+        152
+      ],
+      "evidence": [
+        {
+          "physical_page": 151,
+          "quote": "the article cites Department of Energy (DOE) at the time spokesman Dave Jackson",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 152,
+          "quote": "THE IDAHO STATESMAN, Boise, Wednesday, January 30, 1980",
+          "medium": "visually_transcribed_image"
+        },
+        {
+          "physical_page": 152,
+          "quote": "The creature was described as more than six feet tall, covered with hair and walking upright, taking long strides like a man.",
+          "medium": "visually_transcribed_image"
+        },
+        {
+          "physical_page": 152,
+          "quote": "security officials stationed in Mercury investigated, but were unable to find any footprints or other evidence.",
+          "medium": "visually_transcribed_image"
+        }
+      ],
+      "conclusion": "The image reports the same Nevada test-site event summarized on151. It adds the Jan30,1980 publication date, location65miles north of LasVegas, height/stride and negative investigation findings. The page text extraction contains only bibliography. Mercury and more than six feet tall are absent from all part1 narratives. Therefore this is a missing detail/source image, not evidence of another omitted event. Image quotations are manually transcribed; spacing may differ from print.",
+      "recommended_action": "OCR or manually transcribe this clipping; link it to the151 summary and preserve publication date separately from the event date.",
+      "confidence": "high",
+      "visual_artifact": "tmp/pdfs/bobbie-short-part1-review/page-152.png"
+    },
+    {
+      "id": "P1-005",
+      "category": "non_incident_row_and_field_contamination",
+      "title": "Aggregate preface stored as a1967 Arizona encounter",
+      "catalog_ids": [
+        "part1_0001"
+      ],
+      "physical_pages": [
+        7,
+        8
+      ],
+      "evidence": [
+        {
+          "physical_page": 7,
+          "quote": "9 inches cast by Roger Patterson in summer of 1967.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 7,
+          "quote": "The adult at an average height of 7 to 8 feet tall;",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 7,
+          "quote": "two cases that I have with blue eyes and one green-eyed red haired, bearded adult from Arizona.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "This row is general statistics/commentary. The1967 year comes from a reference to a cast; height8ft and weight800lb are aggregate ranges. The blue-eye attribute belongs to two unspecified cases, while the Arizona case is explicitly green-eyed. These cannot validly describe one Arizona1967 report.",
+      "recommended_action": "Remove from event counting and retain as author exposition. Do not repair this row by choosing one arbitrary date/place/measurement.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0001": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 7,
+            "page_end": 8
+          },
+          "date": {
+            "year": 1967
+          },
+          "location": {
+            "regions": [
+              "Arizona"
+            ],
+            "county": null,
+            "city_state": null
+          },
+          "physical_description": {
+            "height_ft": 8.0,
+            "weight_lb": 800,
+            "hair_colors": [
+              "black",
+              "brown",
+              "red",
+              "auburn",
+              "white",
+              "dark"
+            ],
+            "eye_color": "blue"
+          },
+          "evidence": {
+            "tracks_mentioned": true,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-006",
+      "category": "non_incident_rows",
+      "title": "Bibliography and credits counted as sightings",
+      "catalog_ids": [
+        "part1_0057",
+        "part1_0058",
+        "part1_0103"
+      ],
+      "physical_pages": [
+        92,
+        93,
+        153,
+        154,
+        155,
+        156,
+        157
+      ],
+      "evidence": [
+        {
+          "physical_page": 92,
+          "quote": "2. Minnesota News, \"Giant footprint signals a time to seek change.\" 23 July 1988",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 92,
+          "quote": "12. Report logged May 12, 2005",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 153,
+          "quote": "15. Fullerton, Jeffrey A SFC MIL USA TRADOC USAREC. August 19, 2008",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 156,
+          "quote": "COVER DESIGN AND CHAPTER ILLUSTRATIONS",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 156,
+          "quote": "Although he has never seen Bigfoot in the flesh, he has interviewed eyewitnesses",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0057 is reference entries1–11, part1_0058 reference entries12–13 plus the next section heading, and part1_0103 references14–50 plus an epigraph and illustrator biography/credits. Their dates and locations come from citations or publisher/biographical context. They are not three additional sighting incidents. Brown hair in part1_0103 comes from a genetics-article title, not a witnessed creature.",
+      "recommended_action": "Reclassify as bibliography/credits and attach citations to the relevant narrative accounts; exclude from incident totals.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0057": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 92,
+            "page_end": 92
+          },
+          "date": {
+            "year": 1988,
+            "month": "July",
+            "day": 23
+          },
+          "location": {
+            "regions": [
+              "British Columbia",
+              "California",
+              "Minnesota",
+              "Oklahoma"
+            ],
+            "county": null,
+            "city_state": null
+          },
+          "physical_description": {
+            "hair_colors": [
+              "black"
+            ]
+          },
+          "evidence": {
+            "tracks_mentioned": true,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        },
+        "part1_0058": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 92,
+            "page_end": 93
+          },
+          "date": {
+            "year": 2005,
+            "month": "May",
+            "day": 12
+          },
+          "location": {
+            "regions": [
+              "Manitoba",
+              "North Dakota"
+            ],
+            "county": null,
+            "city_state": null
+          },
+          "physical_description": {
+            "hair_colors": [
+              "red"
+            ]
+          },
+          "evidence": {
+            "tracks_mentioned": false,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        },
+        "part1_0103": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 153,
+            "page_end": 157
+          },
+          "date": {
+            "year": 2008,
+            "month": "August",
+            "day": 19
+          },
+          "location": {
+            "regions": [
+              "Maryland",
+              "Oregon",
+              "Texas",
+              "Virginia"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Arlington",
+              "state": "Texas"
+            }
+          },
+          "physical_description": {
+            "hair_colors": [
+              "brown"
+            ]
+          },
+          "evidence": {
+            "tracks_mentioned": false,
+            "audio_mentioned": false,
+            "photos_mentioned": true
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-007",
+      "category": "wrong_location_and_false_date_precision",
+      "title": "Kamchatka account inherits intermediary residence Idaho",
+      "catalog_ids": [
+        "part1_0002"
+      ],
+      "physical_pages": [
+        9
+      ],
+      "evidence": [
+        {
+          "physical_page": 9,
+          "quote": "a friend of his in Idaho related to him.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 9,
+          "quote": "occurred on the Kamchatka Peninsula in the late 1980’s.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "The catalog location is Idaho and year is1980. The text places the reported confrontation on the Kamchatka Peninsula in the late1980s; Idaho is the intermediary's residence. No exact1980 event year is supported.",
+      "recommended_action": "Use the reported Kamchatka event location and an approximate late1980s range, preserving the secondhand chain. Keep intermediary residence separate.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0002": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 9,
+            "page_end": 11
+          },
+          "date": {
+            "year": 1980
+          },
+          "location": {
+            "regions": [
+              "Idaho"
+            ],
+            "county": null,
+            "city_state": null
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-008",
+      "category": "merged_accounts_and_field_contamination",
+      "title": "Short's two encounters merged with cultural quotation",
+      "catalog_ids": [
+        "part1_0003",
+        "part1_0004"
+      ],
+      "physical_pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "evidence": [
+        {
+          "physical_page": 12,
+          "quote": "Bobbie: In 1985 I was a much younger nurse",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 12,
+          "quote": "She came from my right, passed within say 10-12",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 13,
+          "quote": "Bobbie’s second sighting:",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 13,
+          "quote": "The Arizona mountains above Prescott.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 16,
+          "quote": "(September 1991)",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0004 contains the1985 California encounter, the explicitly separate Arizona encounter, a chapter divider, and a Lucy Thompson quotation. Catalog date1991September is the quotation's citation, while height12ft is a distance-to-subject expression. Arizona is missing from the row's location. The first encounter is also presented in part1_0003, so counting these rows does not count unique events.",
+      "recommended_action": "Create separate1985 California and undated Prescott accounts, link the prose/interview versions of the first, and move the1991 citation out of event dates. Remove the12ft height inference.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0003": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 11,
+            "page_end": 12
+          },
+          "date": {
+            "year": 1985,
+            "month": "September"
+          },
+          "location": {
+            "regions": [
+              "California"
+            ],
+            "county": "Humboldt",
+            "city_state": {
+              "city": "Norte County",
+              "state": "California"
+            }
+          },
+          "physical_description": null,
+          "evidence": {
+            "tracks_mentioned": false,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        },
+        "part1_0004": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 12,
+            "page_end": 16
+          },
+          "date": {
+            "year": 1991,
+            "month": "September"
+          },
+          "location": {
+            "regions": [
+              "California"
+            ],
+            "county": null,
+            "city_state": null
+          },
+          "physical_description": {
+            "height_ft": 12.0
+          },
+          "evidence": {
+            "tracks_mentioned": false,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-009",
+      "category": "historical_context_date_as_event_date",
+      "title": "Washington statehood date assigned to legend",
+      "catalog_ids": [
+        "part1_0008"
+      ],
+      "physical_pages": [
+        26,
+        27,
+        28
+      ],
+      "evidence": [
+        {
+          "physical_page": 26,
+          "quote": "Then on November 11, 1889 the Washington Territories joined the United States, a year after Semple recorded the “Valley of the Peace” legend.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "The exact catalog date1889-11-11 is explicitly the date Washington joined the United States in the surrounding commentary, not the time of the legend or an encounter.",
+      "recommended_action": "Type the Valley of Peace material as tradition; preserve the cited recording date/context separately and leave event date unknown.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0008": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 26,
+            "page_end": 28
+          },
+          "date": {
+            "year": 1889,
+            "month": "November",
+            "day": 11
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-010",
+      "category": "multiple_numbered_accounts_merged",
+      "title": "Three numbered Paiute accounts stored under1933",
+      "catalog_ids": [
+        "part1_0030"
+      ],
+      "physical_pages": [
+        66
+      ],
+      "evidence": [
+        {
+          "physical_page": 66,
+          "quote": "3) An informant from Big Pine, California wrote to record her grandfather Brunner Bergmann was a miner in 1933.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 66,
+          "quote": "4) In 1958 the Princely Press reported Mrs. Otto Martinez became a widow",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 66,
+          "quote": "5) A murder was reported two years prior at Horseshoe Meadow.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "One catalog row contains explicitly separate numbered accounts(3),(4),(5), then general Pahi-zoho commentary. Catalog1933 and BigPine cannot be applied to all three. Source wording two years prior needs an anchored interpretation; do not silently manufacture a date.",
+      "recommended_action": "Split numbered accounts, retain their original citations and date uncertainty, and separate the general description.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0030": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 66,
+            "page_end": 66
+          },
+          "date": {
+            "year": 1933
+          },
+          "location": {
+            "regions": [
+              "California"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Big Pine",
+              "state": "California"
+            }
+          },
+          "physical_description": {
+            "hair_colors": [
+              "red"
+            ]
+          },
+          "evidence": {
+            "tracks_mentioned": false,
+            "audio_mentioned": false,
+            "photos_mentioned": false
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-011",
+      "category": "duplicate_account_and_report_date_confusion",
+      "title": "Silas Ironheart account appears twice",
+      "catalog_ids": [
+        "part1_0033",
+        "part1_0049"
+      ],
+      "physical_pages": [
+        68,
+        82,
+        83
+      ],
+      "evidence": [
+        {
+          "physical_page": 68,
+          "quote": "just before dawn in 1978, I took this one lady back home;",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 68,
+          "quote": "Signed, Silas Ironheart, January 2001",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 83,
+          "quote": "The woman began screaming in fear and raced back to my car;",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 83,
+          "quote": "(Silas Ironheart)",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "The same named account is retold on68 and83. part1_0033 uses January2001, the signature/report date, although the text says the event occurred in1978. The83 version is appended to the1990 Washington Portage Island account in part1_0049, causing a second event and state to inherit the other account's metadata.",
+      "recommended_action": "Link the two renditions as one1978 FortTotten account with January2001 report date; split it from Portage Island and preserve wording differences.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0033": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 68,
+            "page_end": 68
+          },
+          "date": {
+            "year": 2001,
+            "month": "January"
+          },
+          "location": {
+            "regions": [
+              "North Dakota",
+              "Ontario"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Totten",
+              "state": "North Dakota"
+            }
+          }
+        },
+        "part1_0049": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 82,
+            "page_end": 83
+          },
+          "date": {
+            "year": 1990
+          },
+          "location": {
+            "regions": [
+              "Washington"
+            ],
+            "county": "Territory \nWhatcom",
+            "city_state": {
+              "city": "Whatcom County",
+              "state": "Washington"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-012",
+      "category": "split_and_merged_accounts",
+      "title": "Ron Tribble, Tim Rivas and Murf boundaries do not align with rows",
+      "catalog_ids": [
+        "part1_0062",
+        "part1_0063"
+      ],
+      "physical_pages": [
+        103,
+        104,
+        105
+      ],
+      "evidence": [
+        {
+          "physical_page": 103,
+          "quote": "My sighting occurred February 27th 1966",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 103,
+          "quote": "Ft. Lewis Army Base, maneuvers Mt. Rainer, 1978",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 104,
+          "quote": "The incident with Bigfoot was in 1978.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 104,
+          "quote": "We were on a field exercise with the 864th engineer battalion in November of 1989",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 104,
+          "quote": "(Murf, Tuesday, July 03, 2007)",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0062 includes the complete RonTribble1966 account and beginning of TimRivas1978, cutting mid-sentence at Bigfoot. part1_0063 resumes had the reddest eyes, then includes Murf's1989 encounter and OldSarge follow-up. Its catalog date2007-07-03 is Murf's report date. These are coherent page ranges but incoherent incident boundaries.",
+      "recommended_action": "Reconstruct the1978 account across the chunk break; split1966,1978,1989 and follow-up claims, linking follow-up provenance rather than duplicating events.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0062": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 103,
+            "page_end": 103
+          },
+          "date": {
+            "year": 1966,
+            "month": "February",
+            "day": 27
+          },
+          "location": {
+            "regions": [
+              "Washington"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Fort  \n     Lewis",
+              "state": "Washington"
+            }
+          }
+        },
+        "part1_0063": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 104,
+            "page_end": 105
+          },
+          "date": {
+            "year": 2007,
+            "month": "July",
+            "day": 3
+          },
+          "location": {
+            "regions": [
+              "Washington"
+            ],
+            "county": "Base \n                  Pierce",
+            "city_state": {
+              "city": "Army Base",
+              "state": "Washington"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-013",
+      "category": "publication_dates_as_event_dates",
+      "title": "Military accounts use submission/publication dates",
+      "catalog_ids": [
+        "part1_0073",
+        "part1_0080",
+        "part1_0081"
+      ],
+      "physical_pages": [
+        115,
+        117,
+        126,
+        127
+      ],
+      "evidence": [
+        {
+          "physical_page": 115,
+          "quote": "In 1978, Edwin Godoy was an E-4 soldier",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 117,
+          "quote": "Posted to the IVBC 4 September 1998.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 126,
+          "quote": "Cumbee filed the incident with me in November of 2011",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 126,
+          "quote": "it happened in broad daylight in 2009 during a training exercise.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 126,
+          "quote": "once in 2007 and again in 2009.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 126,
+          "quote": "back in the summer of 1991.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 127,
+          "quote": "(ELP “Zoomie” June 4, 1999)",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "Godoy's1978 account is cataloged1998-09-04, the posting date. McCrady's2009 account and separate civilian2007/2009 episodes share catalog2011, the submission year. USAFA's summer1991 recollection is cataloged1999-06-04, the signature date. This is a recurrent field-extraction failure.",
+      "recommended_action": "Separate event, reported, published and citation dates and split independent episodes before extracting any event fields.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0073": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 115,
+            "page_end": 117
+          },
+          "date": {
+            "year": 1998,
+            "month": "September",
+            "day": 4
+          },
+          "location": {
+            "regions": [
+              "Washington"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Fort Lewis",
+              "state": "Washington"
+            }
+          }
+        },
+        "part1_0080": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 126,
+            "page_end": 126
+          },
+          "date": {
+            "year": 2011
+          },
+          "location": {
+            "regions": [],
+            "county": "Aiken",
+            "city_state": null
+          }
+        },
+        "part1_0081": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 126,
+            "page_end": 127
+          },
+          "date": {
+            "year": 1999,
+            "month": "June",
+            "day": 4
+          },
+          "location": {
+            "regions": [
+              "Colorado"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Colorado Springs",
+              "state": "Colorado"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-014",
+      "category": "merged_accounts_and_source_heading_conflict",
+      "title": "Oregon quarry and Virginia encounters share one row",
+      "catalog_ids": [
+        "part1_0077"
+      ],
+      "physical_pages": [
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "evidence": [
+        {
+          "physical_page": 118,
+          "quote": "Joint Base Lewis-McChord Washington 1993",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 118,
+          "quote": "our mission was to conduct training on private timberland near Saddle Mountain; just east of the coastal resort town of Seaside.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 120,
+          "quote": "U.S. Marine Corp Base Quantico, Virginia",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 120,
+          "quote": "I was once stationed at MCBQ Marine Corps Base, Quantico, Virginia.",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "The source itself heads ToddNeiss's account Washington although its event narrative explicitly says NorthwesternOregon nearSeaside. The same catalog row also contains a separate JamesR/Quantico narrative and other Quantico material on121–122. Catalog1993-04-03 and Oregon/Washington do not describe all these episodes; Virginia is absent.",
+      "recommended_action": "Use narrative-specific event locations, retain the contradictory source heading as a flagged source issue, and split the Quantico accounts from Neiss. Do not interpret a military affiliation or heading as encounter coordinates.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0077": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 118,
+            "page_end": 122
+          },
+          "date": {
+            "year": 1993,
+            "month": "April",
+            "day": 3
+          },
+          "location": {
+            "regions": [
+              "Oregon",
+              "Washington"
+            ],
+            "county": null,
+            "city_state": null
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-015",
+      "category": "merged_accounts_and_bibliography",
+      "title": "Final large narrative chunk spans countries and references",
+      "catalog_ids": [
+        "part1_0102"
+      ],
+      "physical_pages": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "evidence": [
+        {
+          "physical_page": 144,
+          "quote": "I found Paul Hulsey who was kind enough to reply to my questions in January 2012.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 145,
+          "quote": "Vietnam, Laos and Cambodia",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 151,
+          "quote": "Nevada’s Nuclear Test Range",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 152,
+          "quote": "Military Sources and Citations...",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "One row spans CampLejeune correspondence, numerous Vietnam/Laos/Cambodia accounts, genetics commentary, a Nevada test-site news summary and the first bibliography page. Catalog January25,2012/NorthCarolina cannot identify all constituent material. Its single row count substantially understates account candidates while including non-accounts.",
+      "recommended_action": "Re-segment using attributed narratives and headings, keep source/citation text separate, then derive event dates and places independently.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0102": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 144,
+            "page_end": 152
+          },
+          "date": {
+            "year": 2012,
+            "month": "January",
+            "day": 25
+          },
+          "location": {
+            "regions": [
+              "North Carolina"
+            ],
+            "county": null,
+            "city_state": null
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-016",
+      "category": "followup_as_separate_event_and_residence_location",
+      "title": "Coppola account split into new Michigan and NorthCarolina rows",
+      "catalog_ids": [
+        "part1_0064",
+        "part1_0065",
+        "part1_0066"
+      ],
+      "physical_pages": [
+        105,
+        106,
+        107
+      ],
+      "evidence": [
+        {
+          "physical_page": 105,
+          "quote": "This occurred in late spring, May 1984.",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 106,
+          "quote": "Back in 1993, I went to Caro, Michigan",
+          "medium": "extracted_text"
+        },
+        {
+          "physical_page": 107,
+          "quote": "(U.S. Army SSG Ret. Michael T. Coppola, North Carolina)",
+          "medium": "extracted_text"
+        }
+      ],
+      "conclusion": "part1_0064 contains the May1984 FortLewis account. part1_0065 is his1993 visit to an investigator to recount it and listen to a recording, cataloged as Michigan1993. part1_0066 is the same narrative's terrain commentary/signature, cataloged NorthCarolina1970 and city Coppola. A later interview location, home address and surname have become event fields.",
+      "recommended_action": "Join the account and follow-up provenance, keep residence/interview location separate, and exclude follow-up/commentary fragments as independent sightings.",
+      "confidence": "high",
+      "catalog_state": {
+        "part1_0064": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 105,
+            "page_end": 106
+          },
+          "date": {
+            "year": 1984,
+            "month": "May"
+          },
+          "location": {
+            "regions": [
+              "Washington"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Lewis",
+              "state": "Washington"
+            }
+          }
+        },
+        "part1_0065": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 106,
+            "page_end": 107
+          },
+          "date": {
+            "year": 1993
+          },
+          "location": {
+            "regions": [
+              "Michigan"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Caro",
+              "state": "Michigan"
+            }
+          }
+        },
+        "part1_0066": {
+          "source": {
+            "pdf": "part1",
+            "page_start": 107,
+            "page_end": 107
+          },
+          "date": {
+            "year": 1970
+          },
+          "location": {
+            "regions": [
+              "North Carolina"
+            ],
+            "county": null,
+            "city_state": {
+              "city": "Coppola",
+              "state": "North Carolina"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "missing_run_dispositions": [
+    {
+      "physical_page": 1,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 342,
+      "token_count": 342,
+      "classification": "non_report_front_matter",
+      "disposition": "Real omitted editorial/dedication/foreword text; not an omitted sighting account.",
+      "finding_ids": []
+    },
+    {
+      "physical_page": 2,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 135,
+      "token_count": 135,
+      "classification": "non_report_front_matter",
+      "disposition": "Real omitted editorial/dedication/foreword text; not an omitted sighting account.",
+      "finding_ids": []
+    },
+    {
+      "physical_page": 5,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 118,
+      "token_count": 118,
+      "classification": "non_report_front_matter",
+      "disposition": "Real omitted editorial/dedication/foreword text; not an omitted sighting account.",
+      "finding_ids": []
+    },
+    {
+      "physical_page": 6,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 305,
+      "token_count": 305,
+      "classification": "non_report_front_matter",
+      "disposition": "Real omitted editorial/dedication/foreword text; not an omitted sighting account.",
+      "finding_ids": []
+    },
+    {
+      "physical_page": 7,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 138,
+      "token_count": 138,
+      "classification": "non_report_introduction",
+      "disposition": "Real omitted definition, regional scope and introductory context before the retained aggregate-statistics block.",
+      "finding_ids": [
+        "P1-005"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "run_index": 1,
+      "token_start": 143,
+      "token_end_exclusive": 206,
+      "token_count": 63,
+      "classification": "non_report_introduction",
+      "disposition": "Real omitted definition, regional scope and introductory context before the retained aggregate-statistics block.",
+      "finding_ids": [
+        "P1-005"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "run_index": 0,
+      "token_start": 26,
+      "token_end_exclusive": 152,
+      "token_count": 126,
+      "classification": "cultural_legend_and_commentary",
+      "disposition": "Real omitted MtHood/Seatco legend/commentary block, not OCR artifacts or a dated firsthand encounter. All three machine runs fall inside this block.",
+      "finding_ids": [
+        "P1-002"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "run_index": 1,
+      "token_start": 157,
+      "token_end_exclusive": 184,
+      "token_count": 27,
+      "classification": "cultural_legend_and_commentary",
+      "disposition": "Real omitted MtHood/Seatco legend/commentary block, not OCR artifacts or a dated firsthand encounter. All three machine runs fall inside this block.",
+      "finding_ids": [
+        "P1-002"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "run_index": 2,
+      "token_start": 189,
+      "token_end_exclusive": 241,
+      "token_count": 52,
+      "classification": "cultural_legend_and_commentary",
+      "disposition": "Real omitted MtHood/Seatco legend/commentary block, not OCR artifacts or a dated firsthand encounter. All three machine runs fall inside this block.",
+      "finding_ids": [
+        "P1-002"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 194,
+      "token_count": 194,
+      "classification": "partial_account_plus_cultural_context",
+      "disposition": "Omitted RubyCreek track-route/toe details and citation, followed by cannibal-woman material. The core RubyCreek event is already present on31.",
+      "finding_ids": [
+        "P1-003"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "run_index": 1,
+      "token_start": 208,
+      "token_end_exclusive": 379,
+      "token_count": 171,
+      "classification": "cultural_and_geographic_context",
+      "disposition": "Omitted Tanaina/Ahtna/Ingalik terminology and PineRidge geographic introduction; no separately dated event demonstrated.",
+      "finding_ids": [
+        "P1-003"
+      ]
+    },
+    {
+      "physical_page": 65,
+      "run_index": 0,
+      "token_start": 432,
+      "token_end_exclusive": 550,
+      "token_count": 118,
+      "classification": "confirmed_whole_numbered_account_omission",
+      "disposition": "Beginning/end of the same missing numbered account(2). Do not count the two page runs as two missing accounts.",
+      "finding_ids": [
+        "P1-001"
+      ]
+    },
+    {
+      "physical_page": 66,
+      "run_index": 0,
+      "token_start": 0,
+      "token_end_exclusive": 130,
+      "token_count": 130,
+      "classification": "confirmed_whole_numbered_account_omission",
+      "disposition": "Beginning/end of the same missing numbered account(2). Do not count the two page runs as two missing accounts.",
+      "finding_ids": [
+        "P1-001"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "physical_page": 1,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Editor's dedication and explanation of posthumous publication.",
+      "catalog_record_ids": [],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2014,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 0.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 2,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Editor's advance apology, installment plan, and statement about validity.",
+      "catalog_record_ids": [],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 771,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 0.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 3,
+      "primary_classification": "illustration_or_chapter_divider",
+      "content_note": "Front cover illustration and title; image-only page confirmed visually.",
+      "catalog_record_ids": [],
+      "review_depth": "visual_and_page_screen",
+      "visual_reviewed": true,
+      "extracted_text_characters": 7,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": null,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 4,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Back cover, portrait and author/book blurb; image text confirmed visually, not blank.",
+      "catalog_record_ids": [],
+      "review_depth": "visual_and_page_screen",
+      "visual_reviewed": true,
+      "extracted_text_characters": 8,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": null,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 5,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Dedication, acknowledgments and in memoriam.",
+      "catalog_record_ids": [],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 778,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 0.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 6,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Foreword by Steve Summar about Short and her work.",
+      "catalog_record_ids": [],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1930,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 0.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 7,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Author introduction and aggregate physical statistics; not one encounter.",
+      "catalog_record_ids": [
+        "part1_0001"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 3522,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 66.283,
+      "finding_ids": [
+        "P1-005"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 8,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Author explains reported behaviors, research scope and interpretation.",
+      "catalog_record_ids": [
+        "part1_0001"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2368,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-005"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 9,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Secondhand Bill Lee/Frank account of a Kamchatka bear confrontation in the late1980s.",
+      "catalog_record_ids": [
+        "part1_0002"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2074,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-007"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 10,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Ivan Sanderson quotation about skepticism; not a sighting narrative.",
+      "catalog_record_ids": [
+        "part1_0002"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 524,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 11,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Editor's explanation of combining Short's account and interview; first personal encounter begins.",
+      "catalog_record_ids": [
+        "part1_0002",
+        "part1_0003"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2528,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 12,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Interview recounts Short's1985 Northern California encounter.",
+      "catalog_record_ids": [
+        "part1_0003",
+        "part1_0004"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2416,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 13,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "First encounter conclusion and explicitly headed second sighting above Prescott, Arizona.",
+      "catalog_record_ids": [
+        "part1_0004"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2583,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.606,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 14,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Continuation of Arizona encounter and note about Short's website.",
+      "catalog_record_ids": [
+        "part1_0004"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 269,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 15,
+      "primary_classification": "illustration_or_chapter_divider",
+      "content_note": "Illustrated First Nation and Native American Reservation Sightings chapter divider.",
+      "catalog_record_ids": [
+        "part1_0004"
+      ],
+      "review_depth": "visual_and_page_screen",
+      "visual_reviewed": true,
+      "extracted_text_characters": 106,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": null,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 16,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Lucy Thompson cultural quotation and general discussion of traditions.",
+      "catalog_record_ids": [
+        "part1_0004",
+        "part1_0005"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3152,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-008"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 17,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Glue-Keek legend, Harvest Moon camping experience and interpretation.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3641,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 18,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Historical/religious discussion and1784 hairy-man account introduction.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3180,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.626,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 19,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Interpretation of giants and1784 account;1790 South Fork Saluda letter introduced.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3102,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.622,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 20,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Historical1790 narrative and Modoc origin tradition.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3252,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 21,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Modoc legend, Witiko and other cultural/ritual accounts.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3164,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 22,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Yakama legends and discussion of dialect, fire and behavior.",
+      "catalog_record_ids": [
+        "part1_0005"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2856,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 23,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Chinook terminology and cultural/historical discussion.",
+      "catalog_record_ids": [
+        "part1_0005",
+        "part1_0006"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3152,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.625,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 24,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Historical descriptions of Indigenous clothing and enslavement; not a discrete Sasquatch encounter.",
+      "catalog_record_ids": [
+        "part1_0006",
+        "part1_0007"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3370,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 25,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Food caches, timber crosses and traditional accounts attributed to Otis Frank.",
+      "catalog_record_ids": [
+        "part1_0007"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2836,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 26,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "MtHood/Seatco giant legend and commentary; Valley of Peace legend begins.",
+      "catalog_record_ids": [
+        "part1_0007",
+        "part1_0008"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 2882,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 52.5,
+      "finding_ids": [
+        "P1-002",
+        "P1-009"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 27,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Valley of Peace legend and volcanic/spiritual interpretation.",
+      "catalog_record_ids": [
+        "part1_0008"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3113,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-009"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 28,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Ray Owen spiritual statement and Henry Moon guide profile/traditions.",
+      "catalog_record_ids": [
+        "part1_0008",
+        "part1_0009"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2960,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-009"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 29,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Henry Moon recollections, caves and food; secondhand logging-crew account introduced.",
+      "catalog_record_ids": [
+        "part1_0009",
+        "part1_0010"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3911,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.862,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 30,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Henry Moon Notice Creek story and general research interpretation.",
+      "catalog_record_ids": [
+        "part1_0010"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2830,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 31,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Duff's separate abduction/violence accounts and Ruby Creek Chapman narrative.",
+      "catalog_record_ids": [
+        "part1_0011",
+        "part1_0012"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3269,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-003"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 32,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Ruby Creek track follow-up, cannibal-woman story, cultural terminology and Pine Ridge rumor.",
+      "catalog_record_ids": [
+        "part1_0013"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 3208,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 32.532,
+      "finding_ids": [
+        "P1-003"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 33,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Pine Ridge/James Twiss reports, Sioux terminology and Slumach introduction.",
+      "catalog_record_ids": [
+        "part1_0013",
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3110,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 34,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Slumach gold-mine story, John Burns biography and cultural names.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3513,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.653,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 35,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Research commentary and Serephine Long abduction story introduction.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2694,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 36,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Serephine Long captivity narrative.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3220,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 37,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Serephine Long return, child and author interpretation.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2917,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 38,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Serephine discussion and separate1934 Harrison Mills newspaper story.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2831,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 39,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Fusch/Colville abduction account and Henry Moon odor discussion.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2965,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 40,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Henry Moon hunting recollection and Emma Paul account introduced.",
+      "catalog_record_ids": [
+        "part1_0014"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3032,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.63,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 41,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Emma Paul home/window events; expedition history and Chehalis Phillip introduction.",
+      "catalog_record_ids": [
+        "part1_0014",
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3023,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 42,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Chehalis Phillip rock/cave account and Henry Napoleon encounter.",
+      "catalog_record_ids": [
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3143,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 43,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Henry Napoleon account ends; interpretation and Peter Williams narrative begins.",
+      "catalog_record_ids": [
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3039,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 44,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Peter Williams narrative ends; Marie Denny/Adeline August encounter begins.",
+      "catalog_record_ids": [
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3193,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 45,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Marie Denny/Adeline August ending, Sammy Hallowell cave account and commentary.",
+      "catalog_record_ids": [
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3150,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 46,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Giants discussion, Conuma River kidnapping, Ostman reference and archaeological claims.",
+      "catalog_record_ids": [
+        "part1_0015"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3253,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 47,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Giant-remains and population/research discussion.",
+      "catalog_record_ids": [
+        "part1_0015",
+        "part1_0016"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3406,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.662,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 48,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Population/research commentary and Chief Flying Eagle's festival speech introduced.",
+      "catalog_record_ids": [
+        "part1_0016",
+        "part1_0017"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2910,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.575,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 49,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Chief Flying Eagle speech, Burns biography and Fusch cultural descriptions.",
+      "catalog_record_ids": [
+        "part1_0017",
+        "part1_0018",
+        "part1_0019"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3373,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.637,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 50,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Spokane cultural material and abduction tradition; Lucy Thompson discussion introduced.",
+      "catalog_record_ids": [
+        "part1_0019"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2997,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 51,
+      "primary_classification": "cultural_or_legend_material",
+      "content_note": "Lucy Thompson ethnographic quotation about abductions/customs.",
+      "catalog_record_ids": [
+        "part1_0019"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2969,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.602,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 52,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Interpretation, cross-references and Laidlaw captive-woman account introduction.",
+      "catalog_record_ids": [
+        "part1_0019"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3090,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 53,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Laidlaw captive-woman story and a separate house/fish-barrel episode.",
+      "catalog_record_ids": [
+        "part1_0019"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3077,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 54,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Laidlaw episode conclusion, Wendigo terminology and Tolowa recollections begin.",
+      "catalog_record_ids": [
+        "part1_0019",
+        "part1_0020",
+        "part1_0021"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3360,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.634,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 55,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Tolowa recollections include river, deer entrails, fighting and infant/hammock episodes.",
+      "catalog_record_ids": [
+        "part1_0021"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2893,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 56,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Tolowa recollections end and Brusseau grandfather's Nighthawk account.",
+      "catalog_record_ids": [
+        "part1_0021",
+        "part1_0022"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3400,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 57,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FtBerthold reports and Bobby Clarke/Manitoba footage introduction.",
+      "catalog_record_ids": [
+        "part1_0022",
+        "part1_0023",
+        "part1_0024"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3521,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.682,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 58,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Bobby Clarke discussion, language/fire interpretation and earlier captivity reference.",
+      "catalog_record_ids": [
+        "part1_0024"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3586,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 59,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Hupa Vision Rider recollections and Willie Baldy vocalization/track account.",
+      "catalog_record_ids": [
+        "part1_0024"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2887,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 60,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Willie Baldy conclusion, Zuni terms and Lillooet gift-giving material introduced.",
+      "catalog_record_ids": [
+        "part1_0024",
+        "part1_0025"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3093,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 61,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Lillooet gift-giving and road sighting; linguistic discussion and RV encounter starts.",
+      "catalog_record_ids": [
+        "part1_0025",
+        "part1_0026"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3180,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.62,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 62,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "RV road encounter near Dulce/Juanita and Blackfeet snow-track account introduction.",
+      "catalog_record_ids": [
+        "part1_0026"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3470,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 63,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Blackfeet tracks, Nehalem wildman narrative and further traditional accounts.",
+      "catalog_record_ids": [
+        "part1_0027",
+        "part1_0028"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3118,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 64,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Hare bushman tradition, Gwich'in family description and Chickasaw terminology.",
+      "catalog_record_ids": [
+        "part1_0028",
+        "part1_0029"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3261,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 65,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Chickasaw/deSoto historical material; Paiute account(1) and start of numbered account(2).",
+      "catalog_record_ids": [
+        "part1_0029"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 3242,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 78.545,
+      "finding_ids": [
+        "P1-001"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 66,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "End of missing numbered account(2), separate accounts(3)-(5), and Billy Ludlow encounter.",
+      "catalog_record_ids": [
+        "part1_0030",
+        "part1_0031"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 3333,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 78.114,
+      "finding_ids": [
+        "P1-001",
+        "P1-010"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 67,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Chief Little Soldier statements refer to multiple sightings and affidavit chronology.",
+      "catalog_record_ids": [
+        "part1_0031",
+        "part1_0032"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3599,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 68,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Silas Ironheart/FtTotten1978 account and Weemusk2001 track report.",
+      "catalog_record_ids": [
+        "part1_0032",
+        "part1_0033",
+        "part1_0034"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2464,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.771,
+      "finding_ids": [
+        "P1-011"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 69,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Weemusk inspection/earlier sightings and Peter Rubec correspondence introduced.",
+      "catalog_record_ids": [
+        "part1_0034",
+        "part1_0035"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2158,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.467,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 70,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "First Nation childhood track/camp recollection and Qu'Appelle family account starts.",
+      "catalog_record_ids": [
+        "part1_0035"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2074,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 71,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Qu'Appelle observation and ancestral winter-visitor tradition introduced.",
+      "catalog_record_ids": [
+        "part1_0035"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2263,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 72,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Nakota tradition and Beardy's/Okemasis track report starts.",
+      "catalog_record_ids": [
+        "part1_0035",
+        "part1_0036"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2577,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 73,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Gamble tracks, Ray Owen spiritual interpretations and Dogrib description.",
+      "catalog_record_ids": [
+        "part1_0036",
+        "part1_0037",
+        "part1_0038"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2839,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 74,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Dogrib cultural/historical material and Hoh investigation introduced.",
+      "catalog_record_ids": [
+        "part1_0038",
+        "part1_0039"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3445,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.657,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 75,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Hoh follow-up, Tess Greene Sherman/Lapwai and Kenneth Sam/Alturas accounts.",
+      "catalog_record_ids": [
+        "part1_0039",
+        "part1_0040",
+        "part1_0041",
+        "part1_0042"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3073,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 76,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Kenneth Sam conclusion, Gabrielino/Slavey terms and White Mountain Apache reports introduced.",
+      "catalog_record_ids": [
+        "part1_0042",
+        "part1_0043",
+        "part1_0044"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3011,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 77,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "White Mountain Apache sightings/tracks and Navajo sheep/gift traditions.",
+      "catalog_record_ids": [
+        "part1_0045"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3244,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 78,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Navajo traditions, Peter Mcilwrath encounter and Sanpoil window account introduced.",
+      "catalog_record_ids": [
+        "part1_0045",
+        "part1_0046"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3048,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 79,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Sanpoil conclusion, Kenneth Starr/Yakima material and ridge observation narrative starts.",
+      "catalog_record_ids": [
+        "part1_0047"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3030,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 80,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Ridge observation of adult and youngster; track measurements.",
+      "catalog_record_ids": [
+        "part1_0047"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3627,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 81,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Ridge narrative continues and David Mills/bear encounter begins.",
+      "catalog_record_ids": [
+        "part1_0047"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2934,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 82,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Mills account plus earlier experience; Portage Island/Lummi encounter.",
+      "catalog_record_ids": [
+        "part1_0047",
+        "part1_0048",
+        "part1_0049"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3008,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-011"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 83,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Repeated Silas Ironheart account, Ponca/Slave/Yupik terminology and traditions.",
+      "catalog_record_ids": [
+        "part1_0049",
+        "part1_0050",
+        "part1_0051"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3214,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.807,
+      "finding_ids": [
+        "P1-011"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 84,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Yupik tradition, spiritual interpretation and Minnesota anecdotes.",
+      "catalog_record_ids": [
+        "part1_0051",
+        "part1_0052"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3077,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 85,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Skeptical/research commentary, Ontario road encounter and polydactyl-foot discussion.",
+      "catalog_record_ids": [
+        "part1_0052"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2750,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 86,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Red Lake snow track, Cree Sunchild recollections and Nehalem/Tillamook terminology.",
+      "catalog_record_ids": [
+        "part1_0052"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2654,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 87,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Teslin Tlingit highway sighting and Little Eagle/Standing Rock report.",
+      "catalog_record_ids": [
+        "part1_0053",
+        "part1_0054"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2463,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 88,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Vuntut Gwitchin reported traditions/encounter and Osa First Nation hunting narrative.",
+      "catalog_record_ids": [
+        "part1_0054",
+        "part1_0055"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3488,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 89,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Blackfeet horseback hunting account and Chuska Mountains encounter starts.",
+      "catalog_record_ids": [
+        "part1_0055"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3224,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 90,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Chuska account ends; Shuswap/Jason Sampson hunting narrative starts.",
+      "catalog_record_ids": [
+        "part1_0055"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3803,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 91,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Shuswap account ends, another Weenusk news account and chapter notes heading.",
+      "catalog_record_ids": [
+        "part1_0055",
+        "part1_0056"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3246,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 92,
+      "primary_classification": "bibliography_or_notes",
+      "content_note": "Acknowledgments/references plus Nawang Gombu biographical note; not discrete sighting rows.",
+      "catalog_record_ids": [
+        "part1_0056",
+        "part1_0057",
+        "part1_0058"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 3174,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 93,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Tlingit/Prince of Wales inverted-tree investigation described from a television program.",
+      "catalog_record_ids": [
+        "part1_0058",
+        "part1_0059"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1103,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 98.883,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 94,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Inverted-tree photograph caption, hypothesis and interpretation.",
+      "catalog_record_ids": [
+        "part1_0059"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1641,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 95,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Inverted-tree tradition, interviews and author interpretation continue.",
+      "catalog_record_ids": [
+        "part1_0059"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 798,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 96,
+      "primary_classification": "illustration_or_chapter_divider",
+      "content_note": "Illustrated Sasquatch and Military Installations chapter divider.",
+      "catalog_record_ids": [
+        "part1_0059"
+      ],
+      "review_depth": "visual_and_page_screen",
+      "visual_reviewed": true,
+      "extracted_text_characters": 113,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": null,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 97,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Military chapter introduction and Russian barracks account.",
+      "catalog_record_ids": [
+        "part1_0059"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2189,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 98,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Military behavior/government discussion and environmental-atlas news quotation.",
+      "catalog_record_ids": [
+        "part1_0059",
+        "part1_0060"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2513,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 99,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Environmental-atlas publicity and government knowledge argument.",
+      "catalog_record_ids": [
+        "part1_0060"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2601,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 100,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Government argument concludes; Fort Leonard Wood1982 account introduced.",
+      "catalog_record_ids": [
+        "part1_0060"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 875,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 101,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Erik Youngdahl/Fort Leonard Wood narrative.",
+      "catalog_record_ids": [
+        "part1_0061"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2641,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 102,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Erik Youngdahl narrative continues and concludes.",
+      "catalog_record_ids": [
+        "part1_0061"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2962,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 103,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Ron Tribble1966 account and Tim Rivas1978 account begins.",
+      "catalog_record_ids": [
+        "part1_0061",
+        "part1_0062"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2580,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-012"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 104,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Tim Rivas conclusion, Murf's1989 account and Old Sarge follow-up begins.",
+      "catalog_record_ids": [
+        "part1_0063"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2935,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-012"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 105,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Old Sarge follow-up/dead-creature claim and Michael Coppola1984 narrative starts.",
+      "catalog_record_ids": [
+        "part1_0063",
+        "part1_0064"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2768,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-012",
+        "P1-016"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 106,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Michael Coppola1984 narrative and1993 retelling/investigator visit.",
+      "catalog_record_ids": [
+        "part1_0064",
+        "part1_0065"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2920,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-016"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 107,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Coppola commentary ends; several vicinity-of-FortLewis reports.",
+      "catalog_record_ids": [
+        "part1_0065",
+        "part1_0066",
+        "part1_0067"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2744,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.588,
+      "finding_ids": [
+        "P1-016"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 108,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Billie-Jo Miller ending, Sierra Depot radio story and Fred Bradshaw outing.",
+      "catalog_record_ids": [
+        "part1_0067",
+        "part1_0068"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3090,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 109,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Bradshaw outing conclusion and additional base accounts/recollections.",
+      "catalog_record_ids": [
+        "part1_0068"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3343,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 110,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Bradshaw correspondence recounts additional ranger/base events.",
+      "catalog_record_ids": [
+        "part1_0068",
+        "part1_0069"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2883,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 111,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Bradshaw/Karras commentary and November2004 guard-shack account introduced.",
+      "catalog_record_ids": [
+        "part1_0069",
+        "part1_0070",
+        "part1_0071"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3431,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 112,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Guard-shack account ends; Jeffrey Fullerton multi-episode recollections begin.",
+      "catalog_record_ids": [
+        "part1_0071",
+        "part1_0072"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3291,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 113,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Fullerton recollections include missing weapon, apple throwing and lake visit.",
+      "catalog_record_ids": [
+        "part1_0072"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3426,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 114,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Fullerton tree/scat observations and separate camping vocalizations.",
+      "catalog_record_ids": [
+        "part1_0072"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3783,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.727,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 115,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Edwin Godoy1978 FortLewis shooting narrative begins.",
+      "catalog_record_ids": [
+        "part1_0072",
+        "part1_0073"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3369,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.683,
+      "finding_ids": [
+        "P1-013"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 116,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Godoy examination/debriefing narrative continues.",
+      "catalog_record_ids": [
+        "part1_0073"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3737,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 117,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Godoy conclusion, Bennett secondhand letter and Ranger/Nisqually story begins.",
+      "catalog_record_ids": [
+        "part1_0073",
+        "part1_0074",
+        "part1_0075"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3324,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-013"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 118,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Ranger/Nisqually ending, another ranger story and Todd Neiss Oregon narrative begins.",
+      "catalog_record_ids": [
+        "part1_0075",
+        "part1_0076",
+        "part1_0077"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3427,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.667,
+      "finding_ids": [
+        "P1-014"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 119,
+      "primary_classification": "account_or_account_continuation",
+      "content_note": "Todd Neiss1993 Oregon quarry observation continues.",
+      "catalog_record_ids": [
+        "part1_0077"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3730,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-014"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 120,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Todd Neiss conclusion and separate JamesR/Quantico patrol account begins.",
+      "catalog_record_ids": [
+        "part1_0077"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3576,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-014"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 121,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "JamesR conclusion and ASA/Quantico newspaper account/comments.",
+      "catalog_record_ids": [
+        "part1_0077"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2606,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-014"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 122,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Quantico recollections and additional reports; Dan's1990 narrative starts.",
+      "catalog_record_ids": [
+        "part1_0077",
+        "part1_0078"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2608,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-014"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 123,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Dan/Quantico account ends and Young/MonoLake training account begins.",
+      "catalog_record_ids": [
+        "part1_0078"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3031,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 124,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Young/MonoLake account ends; Harewood Park and Aberdeen allegations introduced.",
+      "catalog_record_ids": [
+        "part1_0078",
+        "part1_0079"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3266,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 125,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Aberdeen captive-creature allegation and author's speculation/research.",
+      "catalog_record_ids": [
+        "part1_0079"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2761,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.567,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 126,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Aberdeen conclusion, Cumbee2009 and civilian2007/2009 McCrady accounts, USAFA1991 begins.",
+      "catalog_record_ids": [
+        "part1_0079",
+        "part1_0080",
+        "part1_0081"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3434,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-013"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 127,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "USAFA account ends; Doug Trapp's multi-witness Edwards AFB compilation starts.",
+      "catalog_record_ids": [
+        "part1_0081",
+        "part1_0082"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3535,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-013"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 128,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Edwards AFB compilation with separate officer/security recollections.",
+      "catalog_record_ids": [
+        "part1_0082"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3622,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 129,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Edwards compilation continues, multiple observations and interpretation.",
+      "catalog_record_ids": [
+        "part1_0082"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3660,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 130,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Edwards conclusion and source commentary; R.Luna/GeorgeAFB letter starts.",
+      "catalog_record_ids": [
+        "part1_0083",
+        "part1_0084"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3101,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 131,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "R.Luna relates multiple GeorgeAFB incidents; additional Edwards correspondence heading.",
+      "catalog_record_ids": [
+        "part1_0084",
+        "part1_0085"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3385,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 132,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "J.Brooks/Edwards recollections and Keith's Indiana road sighting starts.",
+      "catalog_record_ids": [
+        "part1_0086"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3105,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 133,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Indiana tracks/sighting follow-up and Twenty-Nine Palms1971 account begins.",
+      "catalog_record_ids": [
+        "part1_0086",
+        "part1_0087"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2943,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.617,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 134,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Twenty-Nine Palms account, additional local claims and Jack/Mojave story introduced.",
+      "catalog_record_ids": [
+        "part1_0087",
+        "part1_0088"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2718,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 135,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Jack/Mojave account, Pawnee anecdote and FortMeade correspondence introduced.",
+      "catalog_record_ids": [
+        "part1_0089",
+        "part1_0090"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2917,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 136,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FortMeade observations, other Maryland accounts and WhiteSands story introduced.",
+      "catalog_record_ids": [
+        "part1_0090",
+        "part1_0091",
+        "part1_0092"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3126,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 137,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "WhiteSands worker story and FortBragg training encounter starts.",
+      "catalog_record_ids": [
+        "part1_0092"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2688,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.56,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 138,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FortBragg training encounter concludes; additional road/base/running reports.",
+      "catalog_record_ids": [
+        "part1_0092",
+        "part1_0093"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2972,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 139,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Running account conclusion, military-discharge explanation and ammunition-theft speculation.",
+      "catalog_record_ids": [
+        "part1_0093",
+        "part1_0094"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2923,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.598,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 140,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FortBragg speculation ends; two FortDrum reports/recollections.",
+      "catalog_record_ids": [
+        "part1_0094",
+        "part1_0095",
+        "part1_0096"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2607,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 141,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FortDrum ending, CampShelby, Dobbins/March and Huachuca report begins.",
+      "catalog_record_ids": [
+        "part1_0096",
+        "part1_0097",
+        "part1_0098"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2652,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 142,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Huachuca report ends, Bergstrom, CampPendleton and FortKnox report begins.",
+      "catalog_record_ids": [
+        "part1_0099",
+        "part1_0100"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3225,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 143,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "FortKnox report ends; CampLejeune introduction with geography and aircraft-crash history.",
+      "catalog_record_ids": [
+        "part1_0100",
+        "part1_0101"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3424,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 144,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "CampLejeune correspondence about multiple reports and author interpretation.",
+      "catalog_record_ids": [
+        "part1_0101",
+        "part1_0102"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2938,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 145,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Vietnam/rock-apes chapter discussion and American soldier accounts introduced.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2756,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 146,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Powell's ape account, KheSanh narrative and additional soldier/biologist allegations.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3081,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 147,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Thomas Jacobs, additional testimony and Patrick Seamus Flaherty journal excerpt introduced.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2685,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 148,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Flaherty excerpt, Castillo flare incident and Linderer patrol encounter.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 2777,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 149,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Linderer conclusion, primate/human interpretation and Nguyen/Vo accounts introduced.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3196,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.278,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 150,
+      "primary_classification": "multiple_account_candidates",
+      "content_note": "Nguyen/Vo accounts, pilot and villager recollections; genetics article introduced.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "page_screen",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3564,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 99.678,
+      "finding_ids": [
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 151,
+      "primary_classification": "mixed_accounts_and_exposition",
+      "content_note": "Genetics quotation, Nevada nuclear-test-site newspaper summary and author conclusion.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1838,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-004",
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 152,
+      "primary_classification": "bibliography_with_report_image",
+      "content_note": "Military bibliography with embedded1980 Nevada news clipping; image text absent from extraction.",
+      "catalog_record_ids": [
+        "part1_0102"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 1516,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-004",
+        "P1-015"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 153,
+      "primary_classification": "bibliography_or_notes",
+      "content_note": "Military bibliography/references; not an independent encounter narrative.",
+      "catalog_record_ids": [
+        "part1_0103"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 3009,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 98.687,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 154,
+      "primary_classification": "bibliography_or_notes",
+      "content_note": "Military bibliography/references continue.",
+      "catalog_record_ids": [
+        "part1_0103"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1424,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 155,
+      "primary_classification": "exposition_or_epigraph",
+      "content_note": "Melba Ketchum television quotation; no discrete sighting.",
+      "catalog_record_ids": [
+        "part1_0103"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 287,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 156,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Illustrator RobRoy Menzies biography, credits and contact details.",
+      "catalog_record_ids": [
+        "part1_0103"
+      ],
+      "review_depth": "targeted_passage_review",
+      "visual_reviewed": false,
+      "extracted_text_characters": 1346,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    },
+    {
+      "physical_page": 157,
+      "primary_classification": "front_or_back_matter",
+      "content_note": "Illustrator biography/credits/contact continuation.",
+      "catalog_record_ids": [
+        "part1_0103"
+      ],
+      "review_depth": "targeted_passage_review_and_visual",
+      "visual_reviewed": true,
+      "extracted_text_characters": 516,
+      "source_text_starts_with_matching_folio": true,
+      "normalized_5word_text_coverage_percent": 100.0,
+      "finding_ids": [
+        "P1-006"
+      ],
+      "interpretation_limit": "Page content screening, not validation of every claimed event or witness."
+    }
+  ],
+  "visual_review_artifacts": [
+    "tmp/pdfs/bobbie-short-part1-review/contact-sheet.png",
+    "tmp/pdfs/bobbie-short-part1-review/page-4.png",
+    "tmp/pdfs/bobbie-short-part1-review/page-152.png"
+  ],
+  "limitations": [
+    "No exact total of unique incidents or incident recall percentage is established. Account, retelling, repeated observation and event must be modeled separately before counting.",
+    "All pages were screened, but not every line of every page was manually reread. Complete narratives and metadata were inspected only for the cited examples; further errors may remain.",
+    "Only12 pages were visually reviewed. Images elsewhere may carry additional information absent from text extraction; text metrics do not include such content.",
+    "Cultural traditions and legends are retained as attributed source material without judging community beliefs; classification distinguishes their evidentiary form from a dated individual sighting.",
+    "This audit identifies document/catalog discrepancies, not whether extraordinary claims are true. No external corroboration or source-authenticity review was performed.",
+    "Repeated RubyCreek/Laidlaw and Weemusk narratives elsewhere are further duplicate candidates; only the clear SilasIronheart repetition is documented here as a confirmed duplicate example.",
+    "Missing text does not always mean a missing incident. Front matter and cultural exposition omissions are separated from confirmed account omission.",
+    "Source chronology and headings sometimes conflict internally; original wording should be preserved and uncertainty flagged rather than silently corrected."
+  ],
+  "suggested_next_step": "Treat the current JSON as a searchable document-chunk index. Build a separate account/event layer with explicit boundaries, narrative type, witnesses, event/report/publication dates, place provenance, citations and duplicate links. Recover the confirmed omitted account and clipping details before claiming complete extraction."
+}
