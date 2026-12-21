@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:">
+<title>Listening session</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:20px;max-width:960px;background:#f1f2ed;color:#14323a;font:15px/1.45 system-ui,sans-serif}
+header,nav,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,nav{justify-content:space-between}
+h1{font:normal 30px Georgia,serif;margin:0}
+h2{font-size:15px;margin:0}
+small,p{color:#43626b;font-size:14px}
+p{margin:8px 0 14px}
+main{padding:18px;background:white;border:1px solid #d1d9d9;border-radius:14px;margin:16px 0}
+button,select,.button{padding:8px 12px;background:white;cursor:pointer;border:1px solid #bfd0cf;color:inherit;font:inherit;border-radius:7px}
+button:hover,.button:hover,select:hover{border-color:#1a6b69}
+button:disabled{cursor:default;opacity:.5}
+button.primary,.primary{background:#135852;color:white;border-color:#135852}
+.chart{background:#0c1b24;color:#b7dadd;border-radius:8px;padding:12px 12px 8px 10px;margin:14px 0 10px}
+.scale{display:flex;gap:10px}
+.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right;width:36px}
+.axis,.ticks,output{font:13px/1.25 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.ticks{display:flex;justify-content:space-between;margin:7px 0 0 46px}
+#plot{position:relative;flex:1;cursor:crosshair;touch-action:none;height:clamp(150px,24vh,260px);overflow:hidden}
+img{position:absolute;width:100%;height:100%;pointer-events:none}
+#cursor,#region{position:absolute;inset:0 auto 0 0;pointer-events:none}
+#cursor{border-left:2px solid #ffac72}
+#region{background:#d0fff52e;border:1px solid #ccf6e4}
+#spans button{font-size:13px;padding:5px 8px}
+#spans:not(:empty){margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 0}
+.grid select{display:block;width:100%;margin-top:5px}
+label{font-weight:600}
+select{font-weight:400}
+hr{border:0;border-top:1px solid #d1d9d9;margin:16px 0}
+output{margin-left:auto}
+#status{margin-right:auto}
+@media(max-width:680px){.grid{grid-template-columns:1fr}body{padding:12px}main{padding:12px}.bar{gap:7px}}
+</style>
+<header>
+  <h1>Listening session</h1>
+  <div class="bar"><small id="progress"></small><select id="trials" aria-label="Choose trial"></select></div>
+</header>
+<p>Listen once at normal speed before marking. Describe only what you hear. Leave words and source guesses out.</p>
+<main>
+  <div class="bar">
+    <button class="primary" id="play">Play</button>
+    <button id="restart">From start</button>
+    <select id="rate" aria-label="Playback speed"><option value="1">1× speed</option><option value="0.75">0.75× speed</option><option value="0.5">0.5× speed</option></select>
+    <output id="time"></output>
+  </div>
+  <audio id="player" preload="auto"></audio>
+  <div class="chart">
+    <div class="scale">
+      <div class="axis"><span>8kHz</span><span>6</span><span>4</span><span>2</span><span>0</span></div>
+      <div id="plot"><img id="spectrum" alt="Spectrogram showing original time and frequency"><div id="region" hidden></div><div id="cursor"></div></div>
+    </div>
+    <div class="ticks" id="ticks"></div>
+  </div>
+  <small id="caption">Brighter areas are louder. Slowing playback lowers pitch. The plot and times stay at original speed.</small>
+  <hr>
+  <h2>Mark sound units <small>Optional</small></h2>
+  <p>Click to seek or drag to select. Give similar sounds the same letter within this trial. Use ? for uncertain boundaries.</p>
+  <div class="bar">
+    <button id="in">Mark in</button><button id="out">Mark out</button>
+    <button id="listen" disabled>Play range</button>
+    <select id="letter" aria-label="Unit label"><option>A</option><option>B</option><option>C</option><option>D</option><option>?</option></select>
+    <button id="add" disabled>Save mark</button><output id="range">No selection</output>
+  </div>
+  <div id="spans" class="bar"></div>
+  <hr>
+  <div class="grid">
+    <label>Voice-like sound?
+      <select id="voice"><option value="">Choose…</option><option>Yes</option><option>No</option><option>Unsure</option></select>
+    </label>
+    <label>Best description
+      <select id="kind"><option value="">Choose…</option><option>Clear human speech</option><option>Speech-like</option><option>Possible mimicry</option><option>Wildlife-like</option><option>Rhythmic</option><option>Whistle</option><option>Sustained call</option><option>Other</option><option>Unsure</option></select>
+    </label>
+    <label>Repeated unit?
+      <select id="repeat"><option value="">Choose…</option><option>Yes</option><option>No</option><option>Unsure</option></select>
+    </label>
+  </div>
+</main>
+<nav>
+  <button id="back">Previous</button><small role="status" id="status"></small>
+  <button id="next" class="primary">Next trial</button>
+</nav>
+<hr>
+<div class="bar">
+  <button id="save">Export JSON</button>
+  <button id="restore">Load JSON</button><input id="file" type="file" accept=".json" hidden>
+  <small>Private session __SESSION__</small>
+</div>
+<p>Export before closing. Local browser storage can be temporary. Use a separate browser profile for each listener. The export contains judgments and clip-relative times in seconds. Keep this page private because it contains audio.</p>
+<script id="media" type="application/json">__CLIPS__</script>
+<script>
+'use strict';
+const by = id => document.getElementById(id);
+const clips = JSON.parse(by('media').textContent);
+const player = by('player'), plot = by('plot'), session = '__SESSION__';
+const fields = ['voice','kind','repeat'];
+const answers = clips.map((c,i) => ({trial:i+1,voice:'',kind:'',repeat:'',marks:[],rates:[]}));
+let idx=0, start=null, end=null, anchor=null, stopAt=null, frame=0;
+const seconds = () => clips[idx].seconds;
+const complete = r => fields.every(k=>r[k]);
+const shape = () => JSON.stringify({session,answers},null,2);
+const feedback = message => by('status').textContent = message;
+
+function load(text) {
+  const data = JSON.parse(text);
+  if (data.session !== session || data.answers?.length !== clips.length) throw Error();
+  for (const [i,r] of data.answers.entries()) {
+    if (r.trial !== i+1 || !Array.isArray(r.rates) || !Array.isArray(r.marks) ||
+        !fields.every(k => Array.from(by(k).options).some(o => o.value===r[k]))) throw Error();
+    for (const m of r.marks) {
+      if (!(Number.isFinite(m.start_s) && Number.isFinite(m.end_s) && m.start_s >= 0 &&
+            m.end_s > m.start_s && m.end_s <= clips[i].seconds && ['A','B','C','D','?'].includes(m.unit))) throw Error();
+    }
+  }
+  answers.splice(0, answers.length, ...data.answers);
+}
+function progress() {
+  by('progress').textContent = answers.filter(complete).length+' / '+clips.length+' labeled';
+  answers.forEach((r,i) => by('trials').options[i].text = 'Trial '+(i+1)+(complete(r)?' ✓':''));
+}
+function persist() {
+  progress();
+  try { localStorage.setItem('review-'+session,shape()); feedback('Saved in this browser'); }
+  catch { feedback('Browser storage unavailable. Export JSON to save.'); }
+}
+function paint() {
+  cancelAnimationFrame(frame);
+  const t = player.currentTime;
+  by('cursor').style.left = 100*t/seconds()+'%';
+  by('time').textContent = t.toFixed(2)+' / '+seconds().toFixed(2)+' s';
+  if (stopAt!==null && t >= stopAt) { player.pause(); stopAt=null; }
+  if (!player.paused) frame = requestAnimationFrame(paint);
+}
+function seek(t) { player.pause(); stopAt=null; player.currentTime=t; paint(); }
+function speed() {
+  player.preservesPitch=false;
+  player.playbackRate=Number(by('rate').value);
+  if (!player.paused && !answers[idx].rates.includes(player.playbackRate)) {
+    answers[idx].rates.push(player.playbackRate);
+    persist();
+  }
+}
+function play(t,until=null) {
+  player.currentTime=t;
+  stopAt=until;
+  speed();
+  player.play().catch(error=>{if(error.name!=='AbortError') feedback('Playback unavailable in this browser');});
+}
+player.onplay=()=>{by('play').textContent='Pause'; speed(); paint();};
+player.onpause=()=>{by('play').textContent='Play'; paint();};
+player.onseeked=paint;
+by('rate').onchange=speed;
+by('play').onclick=()=>player.paused?play(player.ended?0:player.currentTime):player.pause();
+by('restart').onclick=()=>play(0);
+by('listen').onclick=()=>play(start,end);
+if (!('preservesPitch' in player)) by('rate').disabled=true;
+function select(a,b) {
+  start=a; end=b;
+  const ok = a!==null && b!==null && b>a;
+  by('region').hidden = !ok;
+  by('listen').disabled = by('add').disabled = !ok;
+  by('range').textContent=ok ? a.toFixed(2)+' – '+b.toFixed(2)+' s' : a===null?'No selection':'In at '+a.toFixed(2)+' s';
+  by('region').style.left=100*a/seconds()+'%';
+  by('region').style.width=ok ? 100*(b-a)/seconds()+'%' : '0';
+}
+const position = e => Math.max(0,Math.min(1,(e.clientX-plot.getBoundingClientRect().left)/plot.clientWidth))*seconds();
+plot.onpointerdown=e=>{
+  anchor=position(e); plot.setPointerCapture(e.pointerId); seek(anchor); select(anchor,null);
+};
+plot.onpointermove=e=>{
+  if(anchor===null) return;
+  const t=position(e); select(Math.min(t,anchor),Math.max(t,anchor));
+};
+plot.onlostpointercapture=()=>{anchor=null;};
+by('in').onclick=()=>select(player.currentTime,null);
+by('out').onclick=()=>select(start??0,player.currentTime);
+function renderMarks() {
+  by('spans').replaceChildren();
+  answers[idx].marks.forEach((m,j)=>{
+    const b=document.createElement('button');
+    b.textContent=m.unit+' · '+m.start_s.toFixed(2)+'–'+m.end_s.toFixed(2)+' s ×';
+    b.title='Remove this mark';
+    b.onclick=()=>{answers[idx].marks.splice(j,1);renderMarks();persist();};
+    by('spans').append(b);
+  });
+}
+by('add').onclick=()=>{
+  answers[idx].marks.push({unit:by('letter').value,start_s:start,end_s:end});
+  renderMarks(); persist(); select(null,null);
+};
+function show(i) {
+  player.pause(); stopAt=null; idx=i;
+  by('rate').value='1'; by('letter').value='A';
+  player.src='data:audio/wav;base64,'+clips[i].sound;
+  by('spectrum').src='data:image/png;base64,'+clips[i].plot;
+  by('ticks').replaceChildren(...Array.from({length:5},(_,j)=>{
+    const el=document.createElement('span'); el.textContent=(j*seconds()/4).toFixed(2)+'s'; return el;
+  }));
+  by('trials').selectedIndex=i; by('back').disabled=i===0;
+  by('next').textContent=i===clips.length-1?'First unlabeled':'Next trial';
+  fields.forEach(k=>by(k).value=answers[i][k]);
+  select(null,null); renderMarks(); paint(); progress();
+}
+by('back').onclick=()=>show(idx-1);
+by('next').onclick=()=>{
+  const i=idx+1<clips.length?idx+1:answers.findIndex(r=>!complete(r));
+  if(i<0) feedback('All trials labeled. Export JSON now.');
+  else show(i);
+};
+by('save').onclick=()=>{
+  const a=document.createElement('a');
+  a.download='labels-'+session+'.json'; a.href=URL.createObjectURL(new Blob([shape()],{type:'application/json'}));
+  a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+};
+by('restore').onclick=()=>by('file').click();
+by('file').onchange=async e=>{
+  const file=e.target.files[0]; e.target.value='';
+  if(!file || !confirm('Replace the judgments in this browser with the saved session?')) return;
+  try{load(await file.text());persist();show(Math.max(0,answers.findIndex(r=>!complete(r))));}
+  catch{feedback('Invalid file or different session.');}
+};
+fields.forEach(k=>by(k).onchange=()=>{answers[idx][k]=by(k).value;persist();});
+clips.forEach(()=>by('trials').add(new Option()));
+try{const text=localStorage.getItem('review-'+session);if(text)load(text);}
+catch{feedback('Export JSON to save.');}
+show(Math.max(0,answers.findIndex(r=>!complete(r))));
+</script>
+</html>
