@@ -15,7 +15,7 @@ function prepare(clip) {
   return {id:clip.id,all,query:all.slice(first,last),a:clip.a,b:clip.b};
 }
 
-function locate(x,y) {
+function profile(x,y) {
   const n=x.length,m=y.length;
   if (!n || !m || n>2*m) throw Error("No possible path");
   const dim=x[0].length;
@@ -48,10 +48,14 @@ function locate(x,y) {
     [spp,sp,sc]=[sp,sc,spp];
     [before,cost]=[cost,before];
   }
-  let end=1;
-  for(let j=2;j<=m;j++) if(prev[j]<prev[end]) end=j;
-  if (!Number.isFinite(prev[end])) throw Error("Invalid features or alignment");
-  return {a:sp[end]/100,b:(end-1)/100+.025,loss:prev[end]/n};
+  return {start:sp.subarray(1),loss:prev.subarray(1).map(v=>v/n)};
+}
+function locate(x,y) {
+  const {start,loss}=profile(x,y);
+  let end=0;
+  for(let j=1;j<loss.length;j++) if(loss[j]<loss[end]) end=j;
+  if (!Number.isFinite(loss[end])) throw Error("Invalid features or alignment");
+  return {a:start[end]/100,b:end/100+.025,loss:loss[end]};
 }
 
 function fits(hit,truth,ms=80) {
@@ -105,7 +109,7 @@ function run(refs,other) {
   const held=trials(refs,other);
   return {dev:report(dev,cut),test:report(held,cut),byTarget:byTarget(held,cut)};
 }
-module.exports={prepare,locate,fits,trials,gate,report,byTarget,run};
+module.exports={prepare,profile,locate,fits,trials,gate,report,byTarget,run};
 if (require.main===module) {
   const fs=require("node:fs"), path=require("node:path");
   if (process.argv.length!==3) throw Error("Pass the aligned LibriSpeech directory");
