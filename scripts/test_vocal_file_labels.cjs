@@ -55,6 +55,23 @@ for(let k=1;k<=5;k++) {
   check(hist.every((x,j)=>x===fast.hist[j]),"direct flip enumeration");
   const score=w.evaluate(profiles,truth,width);
   check(score.summary[0].hit80===fast.observed,"consistent timing");
+  const held=refs.map((_,i)=>i>>1);
+  const joint=w.flips(profiles,truth,width,4,held);
+  const counts=Array(truth.length+1).fill(0);
+  for(let code=0;code<16;code++) {
+    const changed=profiles.map(p=>p.map(t=>
+      code & (1<<t.index) ? {index:t.index,a:t.b,b:t.a,contrast:t.contrast.map(v=>-v)} : t));
+    const hits=changed.filter((p,i)=>{
+      const item=w.search(p,width);
+      const which=(i%2)^((code>>held[i])&1);
+      return spot.fits(item.contrast[which],truth[i]);
+    });
+    counts[hits.length]++;
+  }
+  check(joint.observed===fast.observed,"identical unpermuted score");
+  check(counts.every((x,i)=>x===joint.hist[i] && x%2===0),"both roles change together");
+  check(raises(()=>w.flips(profiles,truth,width,4,[1])),"incomplete map");
+  check(raises(()=>w.flips(profiles,truth,width,4,held.map(h=>3-h))),"reader leakage");
 }
 check(w.best([1,2,2],true)===1,"earliest tie");
 console.log(n+" checks passed");

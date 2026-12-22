@@ -84,15 +84,21 @@ function evaluate(profiles,truth,width) {
     method,hit50:count(method,50,0),hit80:count(method,80,0),
     hit120:count(method,120,0),foil:count(method,80,1)}))};
 }
-// Enumerate every training-reader label swap. Targets stay fixed, including
-// in a leave-one-out diagnostic. Gray code updates one contrast at a time.
-function flips(profiles,truth,width,count) {
+// Enumerate reader-level swaps. A disjoint target keeps its label. For a
+// reader who also occurs among references, swap both roles together.
+// Gray code updates one contrast at a time.
+function flips(profiles,truth,width,count,targetReader=null) {
   if(!Number.isInteger(count) || count<2 || count>18) throw Error("Too many or few readers");
+  if (profiles.length!==truth.length || (targetReader!==null && targetReader.length!==truth.length))
+    throw Error("One reader index per target required");
   const totals=new Int32Array(2**count);
   profiles.forEach((p,i)=>{
     const by=new Map(p.map(t=>[t.index,t.contrast]));
     if (by.size!==p.length || p.some(t=>t.index<0 || t.index>=count))
       throw Error("Invalid template index");
+    const who=targetReader===null?-1:targetReader[i];
+    if(!Number.isInteger(who) || who< -1 || who>=count || by.has(who))
+      throw Error("Invalid held reader identity");
     const s=new Float64Array(p[0].contrast.length);
     for (const q of p) for (let j=0;j<s.length;j++) s[j]+=q.contrast[j];
     const match=Array.from(s,(_,j)=>+spot.fits(span(j,width),truth[i]));
@@ -104,7 +110,8 @@ function flips(profiles,truth,width,count) {
         const factor=code & flag ? -2 : 2;
         if (v) for(let j=0;j<s.length;j++) s[j]+=factor*v[j];
       }
-      totals[code]+=match[best(s,i%2===0)];
+      const invert=who>=0 && !!(code & (1<<who));
+      totals[code]+=match[best(s,(i%2===0)!==invert)];
     }
   });
   const hist=Array(truth.length+1).fill(0);
@@ -117,7 +124,12 @@ function run(refs,targets,width) {
   const train=refs.map(asFeatures);
   const held=refs===targets ? train : targets.map(asFeatures);
   const data=held.map(t=>build(train,t,width));
-  return {results:evaluate(data,targets,width),flips:flips(data,targets,width,train.length/2)};
+  const reader=held.map(t=>train.findIndex(r=>r.who===t.who));
+  const map=reader.map(i=>i<0?-1:Math.floor(i/2));
+  const out={results:evaluate(data,targets,width),flips:flips(data,targets,width,train.length/2,map)};
+  if(map.some(i=>i>=0))
+    out.referenceOnly=flips(data,targets,width,train.length/2);
+  return out;
 }
 module.exports={compact,nearest,build,best,span,search,evaluate,flips,run};
 if(require.main===module) {
