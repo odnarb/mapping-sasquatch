@@ -54,6 +54,23 @@ check(raises(()=>g.verify(x,x.slice(),{...opts,masksA:[[3,2]]})),"negative inter
 check(raises(()=>g.verify(x,x,{...opts,same:false})),"cannot ignore shared buffer");
 check(raises(()=>g.verify(x,x.subarray(1),opts)),"ambiguous view origins");
 check(raises(()=>g.verify(x,x.slice(),{...opts,ratio:2})),"bad ratio");
+const valid=g.verify(x,x.slice(),opts);
+for(const [side,idx] of [["left",0],["right",1]]) {
+  for(const r of [...valid.fits,...valid.scores]) {
+    for(const location of [r[side][0],r[side][1]-1]) {
+      for(const v of [NaN,Infinity,-Infinity]) {
+        const inputs=[x.slice(),x.slice()];
+        inputs[idx][location]=v;
+        check(g.verify(inputs[0],inputs[1],opts).status==="excluded","invalid raw support");
+      }
+    }
+  }
+}
+const bad=x.slice();
+bad[919]=NaN;
+check(g.verify(x,bad,opts).reason==="invalid registration samples","invalid rival lag");
+bad[919]=x[919]; bad[0]=NaN;
+check(g.verify(x,bad,opts).status==="supported","irrelevant sample");
 const base=noise(16000);
 const z=controls.trials([base,noise(16000)],["periodic","toneCopy","aligned","adjacent"]);
 check(z.periodic.ambiguous===4 && z.toneCopy.ambiguous===4,"periodic ambiguity");

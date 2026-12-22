@@ -21,9 +21,14 @@ function correlation(x,y,difference=false) {
   xx-=sx*sx/n; yy-=sy*sy/n;
   return Math.min(xx,yy)<n*1e-10 ? 0 : (xy-sx*sy/n)/Math.sqrt(xx*yy);
 }
+function finite(x,range) {
+  for(let i=range[0];i<range[1];i++) if(!Number.isFinite(x[i])) return false;
+  return true;
+}
 function lag(x,y,q,pad,sr) {
   const n=x.length, size=2*pad+1;
   if(q-pad<0 || q+pad+n>y.length) throw Error("Registration out of bounds");
+  if(!finite(x,[0,n]) || !finite(y,[q-pad,q+pad+n])) return null;
   let xx=0, mean=0;
   for(const v of x) mean+=v/n;
   const z=x.map(v=>v-mean);
@@ -38,6 +43,7 @@ function lag(x,y,q,pad,sr) {
     for(let i=0;i<n;i++) xy+=z[i]*y[start+i];
     const yy=ss-s*s/n;
     a[j]=yy<n*1e-10 ? 0 : Math.abs(xy/Math.sqrt(xx*yy));
+    if(!Number.isFinite(a[j])) return null;
     if(a[j]>a[k]) k=j;
     if(j<size-1) {
       const u=y[start+n],v=y[start];
@@ -51,6 +57,7 @@ function lag(x,y,q,pad,sr) {
     const curve=a[k-1]-2*a[k]+a[k+1];
     if(curve<0) delta=.5*(a[k-1]-a[k+1])/curve;
   }
+  if(!Number.isFinite(delta) || !Number.isFinite(a[k]-next)) return null;
   return {offset:k-pad+delta,best:a[k],margin:a[k]-next,edge:k===0||k===size-1};
 }
 function fit(rows) {
@@ -64,7 +71,7 @@ function fit(rows) {
   return {slope:1+drift,intercept:level-drift*mid};
 }
 function verify(x,y,{sr=8000,a,b,ratio=1,count=5,masksA=[],masksB=[],same=x.buffer===y.buffer}={}) {
-  if (!Number.isInteger(sr) || sr<8000 || sr>96000 || !(ratio>=.975 && ratio<=1.025) ||
+  if (!Number.isInteger(sr) || sr<8000 || sr>96000 || !Number.isFinite(ratio) || !(ratio>=.975 && ratio<=1.025) ||
       !Number.isInteger(a) || !Number.isInteger(b) || !Number.isInteger(count) || count<2 ||
       count>100 || !(x instanceof Float64Array) || !(y instanceof Float64Array))
     throw Error("Check PCM arrays, integer origins, rate or count");
@@ -87,6 +94,7 @@ function verify(x,y,{sr=8000,a,b,ratio=1,count=5,masksA=[],masksB=[],same=x.buff
     const left=[Math.floor(a+t/ratio),Math.floor(a+(t+size-1)/ratio)+2];
     const right=[b+t-pad,b+t+pad+size];
     if(blocked("a",left)||blocked("b",right)) return skip("registration bounds or mask");
+    if(!finite(x,left) || !finite(y,right)) return skip("invalid registration samples");
     fits.push({t,left,right});
   }
   for(const f of fits) {
@@ -96,7 +104,7 @@ function verify(x,y,{sr=8000,a,b,ratio=1,count=5,masksA=[],masksB=[],same=x.buff
     Object.assign(f,r,{center:f.t+(size-1)/2});
   }
   const model=fit(fits);
-  if(!(model.slope>0)) return skip("invalid fit");
+  if(!Number.isFinite(model.intercept) || !Number.isFinite(model.slope) || !(model.slope>0)) return skip("invalid fit");
   const pos=t=>a+(t-model.intercept)/(ratio*model.slope);
   for(const f of fits) {
     const t=f.t+hold;
@@ -107,6 +115,7 @@ function verify(x,y,{sr=8000,a,b,ratio=1,count=5,masksA=[],masksB=[],same=x.buff
         (same&&(overlap(q.right,left)||overlap(q.left,right))))) return skip("shared fit support");
     if(same && (overlap(left,right)||scores.some(q=>overlap(q.left,right)||overlap(q.right,left))))
       return skip("shared score support");
+    if(!finite(x,left) || !finite(y,right)) return skip("invalid score samples");
     scores.push({t,left,right});
   }
   for(const s of scores) {
