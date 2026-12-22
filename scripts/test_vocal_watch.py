@@ -51,6 +51,34 @@ class VocalWatchTests(unittest.TestCase):
                 self.assertEqual(watch.classify({"title": title})[0], category)
         self.assertIsNone(watch.classify({"title": "Yellowstone tracks and yellow eyes https://a.com/chatter"}))
 
+    def test_archive_is_a_lead_and_derivatives_stay_separate(self):
+        for title, expected in [
+            ("Unreleased Sierra Sounds", "archive_lead"),
+            ("Two independent recorders caught whispers", "archive_lead"),
+            ("First-generation cassette of chatter", "archive_lead"),
+            ("No recording of whispers on the second recorder", "speech_report"),
+            ("Playback on two recorders, voices and whistles", "check_reuse"),
+            ("Reupload of original tape, voices in the dark", "check_reuse"),
+            ("Chatter " + "x"*180 + " master tape", "speech_report"),
+            ("Voices but couldn’t capture audio", "speech_report"),
+        ]:
+            with self.subTest(title=title):
+                self.assertEqual(watch.classify({"title":title})[0],expected)
+        self.assertIsNone(watch.classify({"title":"Two microphones at a busy junction"}))
+
+    def test_language_variants_and_negation(self):
+        for title in ("Grabación de voces en el bosque", "Enregistrement de voix",
+                      "Gravação de sussurros", "Запись разговора в лесу",
+                      "Rekaman percakapan dari hutan", "野人说话声录音", "山の話し声を録音"):
+            with self.subTest(title=title):
+                self.assertEqual(watch.classify({"title":title})[0],"speech_recording")
+        for title in ("Voces sin grabación", "Voix sans enregistrement", "Нет записи разговора",
+                      "Percakapan tanpa rekaman", "山の話し声、録音なし", "说话声没有录音"):
+            with self.subTest(title=title):
+                self.assertEqual(watch.classify({"title":title})[0],"speech_report")
+        self.assertEqual(watch.classify({"title":"录音 模仿说话声"})[0],"check_reuse")
+        self.assertIsNone(watch.classify({"title":"Forest https://example.net/说话声录音"}))
+
     def test_expired_and_wrong_identity_are_never_used(self):
         folder = self.data / "ingest/audio"
         rows = feeds.read_feed(atom([("a", "Woods chatter recorded")]), CID)

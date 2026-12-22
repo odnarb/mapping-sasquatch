@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from datetime import timedelta
 from itertools import islice
 
@@ -32,25 +33,71 @@ NEGATIVE = re.compile(r"\b(?:(?:no|without|never|failed to|couldn['â€™]t|no
                       r"|(?:captured|recorded) nothing|(?:wasn['â€™]t|not) recorded)\b")
 REUSE = re.compile(r"\b(?:sierra (?:sounds?|recordings?|tapes?)|ron morehead|alan berry|play[ -]?back|"
                    r"broadcast(?:ing)? calls?|replay\w*|repost\w*|compilation|re-?enact\w*|imitations?)\b")
-ORDER = ("speech_recording", "speech_report", "check_reuse", "call_recording", "unspecified_recording", "call_report")
+ORDER = ("speech_recording", "archive_lead", "speech_report", "check_reuse", "call_recording",
+         "unspecified_recording", "call_report")
+
+# Metadata heuristics only. Anonymous accounts, derivatives and denials must
+# not be treated as independent recordings. These lists are not exhaustive.
+EXTRA_SPEECH = re.compile(
+    r"\b(?:whispers?|whispering|talk[- ]like|conversation[- ]like|chattering|"
+    r"conversaci[oó]n|voces|susurros?|balbuceos?|habla|conversa|sussurros?|vozes|"
+    r"bavardage|voix|chuchotements?|murmures?|paroles|"
+    r"бормотани[ея]|разговор[а-я]*|голос(?:а|ов)?|речь|ш[её]пот|"
+    r"percakapan|bisikan|berbicara)\b|说话声|說話聲|对话声|對話聲|喃喃自语|話し声|ささやき声")
+EXTRA_MEDIA = re.compile(
+    r"\b(?:grabaci[oó]n|grabaciones|grabad[ao]s?|gravaç(?:ão|ões)|gravado|enregistr(?:é[es]*|ements?)|"
+    r"аудиозапис[а-яь]*|запис(?:ь|и|ал[аи]?|ано)|рекордер|rekaman|direkam)\b|录音|錄音|録音")
+EXTRA_NO = re.compile(
+    r"\b(?:(?:no|never|did not|didn['’]t|couldn['’]t|wasn['’]t|cannot|unable to)\s+"
+    r"(?:(?:get|capture|find|make|have)\s+)?(?:a |any |the )?(?:record\w*|capture\w*|audio|tape\w*)|"
+    r"recording failed|recorder (?:was off|failed)|sin (?:audio|grabaci[oó]n)|no (?:se )?grab\w*|"
+    r"sem (?:áudio|gravação)|sans (?:audio|enregistrement)|pas d['’]enregistrement|"
+    r"нет записи|не запис\w*|tanpa rekaman|tidak direkam)\b|没有录音|沒有錄音|録音なし")
+ARCHIVE = re.compile(
+    r"\b(?:(?:unreleased|unpublished|un(?:cut|edited)|original|master|first[- ]generation|"
+    r"previously unheard|never[- ]before[- ]heard) (?:field |sierra |bigfoot |sasquatch )?"
+    r"(?:tapes?|recordings?|reels?|cassettes?|audio|sounds?)|"
+    r"(?:two|both|second|multiple|separate) (?:independent )?(?:recorders?|microphones?)|"
+    r"cinta original|bande originale|оригинал записи)\b|原始录音|原始錄音|原音テープ")
+DERIVATIVE = re.compile(r"\b(?:reupload|recopilaci[oó]n|imitaci[oó]n|montage|imitateur|"
+                        r"перезалив|имитация|компиляция|kompilasi)\b|模仿|转载|轉載")
+
+
+def nearby(text, cue):
+    return text[max(0,cue.start()-110):cue.end()+110]
+
+
+def denied(snippet):
+    return NEGATIVE.search(snippet) or EXTRA_NO.search(snippet)
 
 
 def classify(row):
     """Look for nearby recording cues. Do not promote a distant plug for an audiobook."""
-    text = re.sub(r"https?://\S+", " ", (row["title"] + "\n" + row.get("description", "")).casefold())
-    sound = SPEECH.search(text) or CALL.search(text) or VOCAL.search(text)
-    reuse = sorted(set(REUSE.findall(text)))
-    if not sound and not any(term.startswith("sierra ") for term in reuse):
+    text = unicodedata.normalize("NFKC", row["title"] + "\n" + row.get("description", "")).casefold()
+    text = re.sub(r"\s+", " ", re.sub(r"https?://\S+", " ", text))
+    speech = SPEECH.search(text) or EXTRA_SPEECH.search(text)
+    sound = speech or CALL.search(text) or VOCAL.search(text)
+    reuse = sorted(set(REUSE.findall(text)+DERIVATIVE.findall(text)))
+    sierra = any(term.startswith("sierra ") for term in reuse)
+    if not sound and not sierra:
         return None
+    archive = ARCHIVE.search(text)
+    window = nearby(text,archive) if archive else ""
+    if archive and (SPEECH.search(window) or EXTRA_SPEECH.search(window)
+                    or sierra and "sierra " in window) and not denied(window):
+        if not (DERIVATIVE.search(text) or any(x.startswith(("replay","repost","compilation",
+                "imitation","playback","play back","play-back","re-enact","reenact")) for x in reuse)):
+            return "archive_lead", ([sound[0]] if sound else []) + [archive[0]] + reuse
     if reuse:
         return "check_reuse", ([sound[0]] if sound else []) + reuse
-    for kind, pattern in (("speech", SPEECH), ("call", CALL), ("unspecified", VOCAL)):
-        for cue in pattern.finditer(text):
-            nearby = text[max(0, cue.start() - 110):cue.end() + 110]
-            recording = MEDIA.search(nearby)
-            if recording and not NEGATIVE.search(nearby):
-                return kind + "_recording", [cue[0], recording[0]]
-        if kind == "speech" and SPEECH.search(text):
+    for kind, patterns in (("speech", (SPEECH, EXTRA_SPEECH)), ("call", (CALL,)), ("unspecified", (VOCAL,))):
+        for pattern in patterns:
+            for cue in pattern.finditer(text):
+                snippet = nearby(text, cue)
+                recording = MEDIA.search(snippet) or EXTRA_MEDIA.search(snippet)
+                if recording and not denied(snippet):
+                    return kind + "_recording", [cue[0], recording[0]]
+        if kind == "speech" and speech:
             return "speech_report", [sound[0]]
     if CALL.search(text):
         return "call_report", [sound[0]]
