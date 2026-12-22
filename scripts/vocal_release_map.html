@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'unsafe-inline'; media-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Release comparison | Mapping Sasquatch</title>
+<style>
+:root{color-scheme:light;--ink:#162f32;--quiet:#425e61;--rule:#c9d6d0;--dark:#0b3032;--teal:#116c62;--orange:#934311}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:34px clamp(14px,4vw,55px);max-width:1210px;color:var(--ink);background:#f7f7f1;font:16px/1.5 system-ui,sans-serif}
+header,.row,.facts,.clock,.bar,.wide{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.brand,.cap{font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+.brand{color:var(--teal)}
+h1{font:normal clamp(2.2rem,5vw,3.6rem)/1.01 Georgia,serif;letter-spacing:-.04em;margin:.55em 0 .23em}
+h2{font-size:1.13rem;margin:.45em 0}
+p{margin:.45em 0 .85em}p,summary,.muted{color:var(--quiet)}
+button,select,input{font:inherit;max-width:100%}
+button,select,::file-selector-button{border-radius:6px;border:1px solid #aabeb8;background:white;padding:9px 13px;color:var(--ink);cursor:pointer}
+button:hover:not(:disabled),::file-selector-button:hover{background:#eaf3ee}
+button:disabled,input:disabled{opacity:.55;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ed9237;outline-offset:3px}
+section{margin:22px 0}.warning{border-left:4px solid #c76c2e;padding:8px 15px;background:#fff1da;color:#68350e}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+.load,.facts,.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.load label,.choices label,.audio label{font-size:14px;font-weight:650;display:block}
+.load input,.choices select,.audio input{width:100%;display:block;margin-top:5px;font-weight:400}
+small{font-size:13px;line-height:1.4}
+.load input,.audio input{font-size:13px}
+#status{display:block;margin-top:13px;font-size:14px;font-weight:600;color:var(--teal)}
+#status.bad{color:#a53619}
+#panel{background:var(--dark);color:#f3f7f3;padding:22px clamp(15px,3vw,34px);border-radius:13px;box-shadow:0 10px 24px #0d353316}
+#panel p,#panel small{color:#bfd6d4}
+#panel .cap{color:#a6ddcf}
+#mode{background:#fce3b7;color:#653515;padding:4px 10px;border-radius:4px;font-size:13px;font-weight:650}
+#mode.real{background:#cff2e3;color:#155747}
+.choices{grid-template-columns:minmax(150px,1fr) minmax(190px,1.3fr) minmax(210px,1.8fr);margin-bottom:16px}
+#panel select{font-size:14px;background:#133e40;color:#fff;border-color:#507677;text-overflow:ellipsis}
+#panel select option{background:#113b3b}
+.clock{margin:22px 0 5px;gap:8px}.clock strong{font-size:17px;overflow-wrap:anywhere}
+.clock output,.number,.value{font-family:ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.clock output{font-size:1.27rem;font-weight:650;color:#ffdb95}
+.track{height:25px;position:relative;overflow:hidden;border-radius:3px;background:repeating-linear-gradient(90deg,#446467 0 1px,transparent 1px 10%),#1c4648}
+.band,.pointer{position:absolute;top:0;bottom:0}
+.route{background:#71adae}.core{background:#71f2c5}.pointer{background:#ffbf5b;width:3px;box-shadow:0 0 0 1px #142b2a;transform:translateX(-50%)}
+#time{width:100%;margin:10px 0;padding:0;accent-color:#ffbe63}
+#panel .row{gap:9px}.key{display:inline-flex;align-items:center;gap:7px;font-size:13px}.key i{width:12px;height:10px}
+.value{display:block;font-size:1.27rem;overflow-wrap:anywhere;color:#f3f7f3}
+.facts{padding-top:14px;border-top:1px solid #466969;font-size:13px;color:#bdd6d1}
+.bar{font-size:13px;margin-top:4px;color:#d3e0dd}
+#diag{margin-top:14px;color:#d3e0dd;font-size:14px}
+.audio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;align-items:end;gap:15px}
+.audio button{margin-top:10px;min-width:110px}
+#stop{background:#f7f7f1;border-color:#56736b}
+details{border-top:1px solid var(--rule);padding:15px 0;margin-top:18px}
+summary{cursor:pointer;font-weight:600}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:750px){.load,.choices,.audio,.facts{grid-template-columns:1fr;gap:11px}header{gap:5px}body{padding-top:18px}.facts>div{display:flex;justify-content:space-between;align-items:center;gap:15px}.value{font-size:16px}.row{gap:6px}.clock output{font-size:1.09rem}}
+</style>
+<script src="vocal_release_map.js" defer></script>
+</head>
+<body>
+<header><span class="brand">Mapping Sasquatch &nbsp; / &nbsp; Audio research</span><small>Local files only &middot; No network requests</small></header>
+<main>
+<h1>Release comparison</h1>
+<p>Follow a candidate passage between two release clocks. The bands show where recorded material may recur.</p>
+<div class="warning"><strong>Unblinded tool.</strong> Keep this page separate from listening trials. A shared passage may be a copy of one event.</div>
+<section aria-label="Local files">
+<div class="load">
+<label>1 &nbsp; Release graph<input id="graph" type="file" accept=".json"><small>edit_graph.json</small></label>
+<label>2 &nbsp; Channel checks &middot; optional<input id="checks" type="file" accept=".json" disabled><small>edit_verification.json</small></label>
+<label>3 &nbsp; Playback index &middot; optional<input id="index" type="file" accept=".csv" disabled><small>inventory.csv</small></label>
+</div>
+<output id="status" role="status" aria-live="polite">Open a release graph to view your own data. The example below uses invented clocks.</output>
+</section>
+<section id="panel" aria-label="Release clocks">
+<div class="row"><span id="mode">Example &middot; synthetic</span><span class="cap" id="count"></span></div>
+<h2 id="headline">Compare a passage</h2>
+<div class="choices">
+<label>Show<select id="filter"><option value="all">All routes</option><option value="cross">Different files</option><option value="self">Within one file</option><option value="core">Has strong blocks</option><option value="check" disabled>Alternate channel run</option></select></label>
+<label>Source clock<select id="source"></select></label>
+<label>Candidate route<select id="route"></select></label>
+</div>
+<p id="empty" hidden>No routes match this filter. Select another group.</p>
+<div id="detail">
+<div class="row"><span class="key"><i class="route"></i>Candidate span</span><span class="key"><i class="core"></i>Strong blocks</span><span class="key"><i style="background:#ffbf5b"></i>Mapped time</span></div>
+<div class="clock"><strong id="nameA"></strong><output id="timeA"></output></div>
+<div class="track" id="trackA" aria-hidden="true"></div>
+<div class="bar"><span>0 s</span><span id="lengthA"></span></div>
+<div class="clock"><strong id="nameB"></strong><output id="timeB"></output></div>
+<div class="track" id="trackB" aria-hidden="true"></div>
+<div class="bar"><span>0 s</span><span id="lengthB"></span></div>
+<div class="clock"><label for="time" class="cap">Position inside candidate</label><span id="state"></span></div>
+<input id="time" type="range" min="0" max="1000" value="0" step="1">
+<div class="row"><small id="bounds"></small><button id="jump" type="button">Next strong block</button></div>
+<p id="diag"></p>
+<div class="facts">
+<div>Source span<span class="value" id="span"></span></div>
+<div>Clock ratio B / A<span class="value" id="rate"></span></div>
+<div>Median |r| &middot; displaced<span class="value" id="correlation"></span></div>
+</div>
+</div></section>
+<section id="listen">
+<div class="wide"><h2>Check the same point by ear</h2><button id="reset" type="button">Clear local selections</button></div>
+<p>Choose the matching inventory and original recordings to enable playback. Each button plays up to 1.2 seconds from its cursor at original speed. Browser seeking is approximate.</p>
+<div class="audio">
+<div><label>Source file A<input type="file" id="fileA" accept="audio/*" disabled></label><button id="playA" disabled type="button">Play A</button></div>
+<div><label>Comparison file B<input type="file" id="fileB" accept="audio/*" disabled></label><button id="playB" disabled type="button">Play B</button></div>
+<button id="stop" type="button">Stop</button>
+</div>
+</section>
+<details><summary>Reading the clocks and running locally</summary>
+<p>Keep this HTML file beside <code>vocal_release_map.js</code>. Open the page directly. Choose files from <code>data/analysis/vocal</code>. It does not save selections. Reload or clear to release the files.</p>
+<p>Each route maps source time to comparison time by multiplying by the clock ratio and adding a fitted offset. The tracks show whole files. The slider moves within the overlap only. Strong blocks are consecutive waveform checks on the source projected to both clocks. They do not certify the direction of copying. Do not sum overlapping paths.</p>
+<p>The optional channel report comes from the earlier sensitivity check. Its fit and test samples can overlap. A shifted match can land on another copy. Neither is independent validation. The index checks file identity by SHA-256 before playback. The graph itself contains no recording digests, so use results from the same run.</p>
+</details>
+<noscript>Local JavaScript must be enabled for this tool.</noscript>
+</main>
+</body>
+</html>
