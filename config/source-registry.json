@@ -121,28 +121,28 @@
     },
     {
       "path": "data/ingest/web_rmso/state.json",
-      "bytes": 1822,
-      "sha256": "d5851591a6f3a605ab75c44b36c23d26176aba588b4da2016810d2c661686240"
+      "bytes": 2053,
+      "sha256": "a31e5721e41667ec9ccac812cc2861064c1461d549af96526a90c99a4e610fe5"
     },
     {
       "path": "data/ingest/youtube_base_camp_chris/state.json",
-      "bytes": 1443,
-      "sha256": "1df4f474c0f132364fa23169342635d69dc91d3f75070b85e8b2e581af8400ef"
+      "bytes": 1504,
+      "sha256": "7fd8b7f20db056c5e3ef04feb6824e2baa8a27daebb701d82b6e72c110ebe4d2"
     },
     {
       "path": "data/ingest/youtube_cabin_in_the_woods/state.json",
-      "bytes": 1451,
-      "sha256": "4f74670ff5c0bdd89746ff37fc3876e53b9354b4d156b6174312f567231ae1ce"
+      "bytes": 1819,
+      "sha256": "9af861c3b8fe9ffff111f3498989d944187e18138a60612189f38e06255694c4"
     },
     {
       "path": "data/ingest/youtube_rmso/state.json",
-      "bytes": 1430,
-      "sha256": "ad3fa3e9ad09e06e236da7790f0e25fab7e338424e8e7f38b856b6b68866b52f"
+      "bytes": 1591,
+      "sha256": "7202a9db26e1123dcf0cd5f09f02c24c92298544f9fcc5eb13fb0f7640d2f10e"
     },
     {
       "path": "data/ingest/youtube_subarctic_alaska_sasquatch/state.json",
-      "bytes": 1465,
-      "sha256": "a05d8e27686c82df90332e22800b2041c2363df9da513bbfd7db9b9d79a7a3dd"
+      "bytes": 1466,
+      "sha256": "545c4f69a19f706607ae24459dd483f6a031f340ec7c783e116ddda3eebabb27"
     },
     {
       "path": "data/references/source-inventory.json",
@@ -2488,9 +2488,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-12T14:10:44.415401Z",
-      "last_attempt_at": "2026-12-12T14:10:44.415401Z",
-      "last_scraped_at": "2026-12-12T14:10:44.415401Z",
+      "last_successful_fetch_at": "2026-12-28T17:44:45.458423Z",
+      "last_attempt_at": "2026-12-28T17:44:45.458423Z",
+      "last_scraped_at": "2026-12-28T17:44:45.458423Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -2581,8 +2581,8 @@
         "pages_fetched": 1,
         "items_observed": 25,
         "possible_gap": false,
-        "baseline": true,
-        "newest_publication": "2026-12-11T15:36:19.370000Z",
+        "baseline": false,
+        "newest_publication": "2026-12-28T14:32:59.483000Z",
         "scan_capped": false,
         "pagination_remaining": false
       },
@@ -3213,9 +3213,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-12T14:07:39.020627Z",
-      "last_attempt_at": "2026-12-12T14:07:39.020627Z",
-      "last_scraped_at": "2026-12-12T14:07:39.020627Z",
+      "last_successful_fetch_at": "2026-12-28T17:44:40.258072Z",
+      "last_attempt_at": "2026-12-28T17:44:40.258072Z",
+      "last_scraped_at": "2026-12-28T17:44:40.258072Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3284,8 +3284,8 @@
         "pages_fetched": 1,
         "items_observed": 15,
         "possible_gap": false,
-        "baseline": true,
-        "newest_publication": "2026-12-06T19:12:06Z",
+        "baseline": false,
+        "newest_publication": "2026-12-27T15:00:17Z",
         "scan_capped": false,
         "pagination_remaining": false
       },
@@ -3367,9 +3367,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-12T14:07:38.190213Z",
-      "last_attempt_at": "2026-12-12T14:07:38.190213Z",
-      "last_scraped_at": "2026-12-12T14:07:38.190213Z",
+      "last_successful_fetch_at": "2026-12-28T17:44:38.854501Z",
+      "last_attempt_at": "2026-12-28T17:44:38.854501Z",
+      "last_scraped_at": "2026-12-28T17:44:38.854501Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3444,8 +3444,8 @@
         "pages_fetched": 1,
         "items_observed": 15,
         "possible_gap": false,
-        "baseline": true,
-        "newest_publication": "2026-12-11T15:02:32Z",
+        "baseline": false,
+        "newest_publication": "2026-12-28T15:01:25Z",
         "scan_capped": false,
         "pagination_remaining": false
       },
@@ -3527,9 +3527,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-12T14:07:37.912799Z",
-      "last_attempt_at": "2026-12-12T14:07:37.912799Z",
-      "last_scraped_at": "2026-12-12T14:07:37.912799Z",
+      "last_successful_fetch_at": "2026-12-28T17:44:38.675964Z",
+      "last_attempt_at": "2026-12-28T17:44:38.675964Z",
+      "last_scraped_at": "2026-12-28T17:44:38.675964Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3622,8 +3622,8 @@
         "pages_fetched": 1,
         "items_observed": 15,
         "possible_gap": false,
-        "baseline": true,
-        "newest_publication": "2026-12-11T23:36:06Z",
+        "baseline": false,
+        "newest_publication": "2026-12-27T15:00:07Z",
         "scan_capped": false,
         "pagination_remaining": false
       },
@@ -3769,9 +3769,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-12T14:07:40.167028Z",
-      "last_attempt_at": "2026-12-12T14:07:40.167028Z",
-      "last_scraped_at": "2026-12-12T14:07:40.167028Z",
+      "last_successful_fetch_at": "2026-12-28T17:44:40.930771Z",
+      "last_attempt_at": "2026-12-28T17:44:40.930771Z",
+      "last_scraped_at": "2026-12-28T17:44:40.930771Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3852,7 +3852,7 @@
         "pages_fetched": 1,
         "items_observed": 15,
         "possible_gap": false,
-        "baseline": true,
+        "baseline": false,
         "newest_publication": "2026-12-04T19:16:57Z",
         "scan_capped": false,
         "pagination_remaining": false

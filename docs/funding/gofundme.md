@@ -1,5 +1,7 @@
 # Help bring Mapping Sasquatch online for everyone
 
+**Working draft, December 17, 2026.** The [launch plan](launch-plan.md) covers the proposed budget, image order and social posts. Check the [public campaign](https://www.gofundme.com/f/help-bring-mapping-sasquatch-online-for-everyone) for the published details. The story and update below can be used separately.
+
 ## Campaign story
 
 In [one account in the atlas](https://www.bfro.net/GDB/show_report.asp?id=84879), the coordinates marked where three hikers parked. They’d already walked about a mile when they heard a stick break on the hillside above them.
@@ -36,4 +38,4 @@ If you have a friend who keeps field notes, I’d appreciate you sharing this up
 
 I’m building Mapping Sasquatch so you can explore a place and read the witness accounts behind the map. Help me bring this free, open-source atlas online. Please contribute or share the fundraiser.
 
-[Paste the published fundraiser link here]
+[Support Mapping Sasquatch on GoFundMe](https://www.gofundme.com/f/help-bring-mapping-sasquatch-online-for-everyone)

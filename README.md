@@ -1,24 +1,13 @@
 # Mapping Sasquatch
 
-An open-source, crowd-sourced map and research tool for cataloging Sasquatch encounters with a focus on **behavioral patterns**, not just sightings.
+Mapping Sasquatch is an open-source community project for exploring witness accounts, checking their sources and comparing reported behavior. Search the Atlas for a place you know, select a report and follow the link to the original account.
 
-This project is early-stage and research-oriented.
+[Explore the code](src/atlas/AtlasApp.jsx) · [Suggest a correction](https://github.com/odnarb/mapping-sasquatch/issues/new) · [Support public hosting](https://www.gofundme.com/f/help-bring-mapping-sasquatch-online-for-everyone)
 
----
+The Atlas uses reviewed BFRO records. The Bobbie Short catalog keeps its own source references and links between retellings. Personal reports stay in the browser where you save them. Each collection counts its own records. Several records can describe the same event, and the precision of reported locations varies.
 
-## What this is
-- An interactive map of reported encounters
-- A behavior-focused data model (vocalizations, structures, avoidance, etc.)
-- A foundation for future pattern analysis and visualization
+## Explore the map and collections
 
-## What this is NOT
-- A claim of proof
-- A monetized product
-- A replacement for established databases (e.g. BFRO)
-
----
-
-## Current Features
 - **Atlas** opens the national map. Select a group to zoom to its first split. Reports that share a point fan out around the recorded position. Use Back to retrace a split or choose the menu for Olympic Peninsula, Ozette Lake and a shared location.
 - **Patterns** charts the filtered archive by month, season, decade, time and terrain. Select a bar to narrow the results, compare regions or download a CSV. Time and terrain count matching words in the source descriptions. Several tags can match one record.
 - **Field notes** pairs illustrated introductions with original accounts, investigator follow-ups, source links and related reports. Three reports have individually composed covers. Other reports share regional artwork. All illustrations are AI-generated.
@@ -30,64 +19,57 @@ Atlas, Patterns and Field notes share filters, selection and the map camera with
 
 The initial map centers on the contiguous US. Fit reports includes all matching points, including outlying locations. A cluster narrows the Atlas list while keeping nearby pins visible. Charts use the full filtered set. Density shows relative concentration at the current zoom. Counts represent published reports and can include multiple accounts of one event.
 
-## Roadmap (high level)
+## Help the community
+
+- **Check a source.** If a date, location or attribution looks wrong, [open an issue](https://github.com/odnarb/mapping-sasquatch/issues/new) with the public report link, the discrepancy and a source for the correction.
+- **Improve the map.** Tell us where markers are difficult to select or suggest a filter that would help you compare accounts. Small pull requests are welcome.
+- **Protect witnesses.** GitHub issues are public. Leave out private accounts, contact details and sensitive locations.
+
+### Optional hosting support
+
+[Help bring Mapping Sasquatch online for everyone](https://www.gofundme.com/f/help-bring-mapping-sasquatch-online-for-everyone). Contributions help cover hosting and map services so people can explore the collection without installing the software. You can run the project locally, check sources and contribute without donating.
+
+## Roadmap
+
 - Behavior profiles & visualizations
-- Region-based behavior analysis
+- Compare behavior across regions while accounting for differences in collection coverage
 - Optional cloud backend (later)
 
-## Installation Requires node.js
-I suggest you look to nvm for installing node: https://github.com/nvm-sh/nvm
+## Local setup
 
----
+Use Git and a recent Node.js LTS release with npm. A version manager such as [nvm](https://github.com/nvm-sh/nvm) is optional.
 
-## Google Maps Setup
-
-Google Maps provides the detailed road, terrain and satellite views and selected source boundaries.
-With no API key, the app uses generalized Natural Earth outlines. Add `?map=outline` to the initial URL to skip Google Maps during local testing. Both modes require the [reviewed BFRO snapshot](#reviewed-bfro-snapshot).
-
-### 1) Create a Google Maps API key
-1. Go to https://console.cloud.google.com/
-2. Create or select a Google Cloud project
-3. Navigate to **APIs & Services → Library**
-4. Enable:
-   - **Maps JavaScript API**
-5. Go to **APIs & Services → Credentials**
-6. Create an **API key**
-
-> Optional but recommended:
-> - Restrict the key to **HTTP referrers** (e.g. `http://localhost:*`)
-> - Restrict usage to **Maps JavaScript API**
-
----
-
-### 2) Configure environment variables
-Create a file named **`.env.local`** in the project root with the api key:
-
-```env
-VITE_GOOGLE_MAPS_API_KEY=YOUR_API_KEY_HERE
-```
-
-⚠️ Do not commit .env.local to the repository.
-It is already included in .gitignore.
-
-## Common issues
-
-Blank map or gray grid → API key missing or invalid
-
-Billing-related errors → Billing must be enabled on the Google Cloud project (required by Google, even for free-tier usage)
-
-process.env is undefined → Make sure the variable name is prefixed with VITE_
-
-## Running locally
 ```bash
 git clone https://github.com/odnarb/mapping-sasquatch
 cd mapping-sasquatch
+```
+
+If the checkout still has the original state map, run `git switch codex/atlas-reports-and-source-watch` to use the [Atlas branch in PR #6](https://github.com/odnarb/mapping-sasquatch/pull/6). Once you have `src/atlas/AtlasApp.jsx`, install dependencies and start the app.
+
+```bash
 npm install
 npm run dev
 ```
 
 Open the URL Vite prints, usually http://localhost:5173. The two catalog indexes
-are in Git. No extraction or data build is required to browse them.
+are in Git. No extraction, data build or Google Maps key is required to browse them.
+
+### Optional Google Maps setup
+
+The Atlas uses Natural Earth outlines by default. Google Maps adds detailed road, terrain and satellite views and selected source boundaries. Both modes use the [reviewed BFRO snapshot](#reviewed-bfro-snapshot).
+
+1. Choose a project in the [Google Cloud console](https://console.cloud.google.com/) and check that billing is enabled.
+2. Enable the **Maps JavaScript API** under **APIs & Services → Library**.
+3. Create a browser key under **Credentials**. Restrict it to the Maps JavaScript API and the sites you use, such as `http://localhost:5173/*`.
+4. Add the key to `.env.local` in the project root and restart Vite.
+
+```env
+VITE_GOOGLE_MAPS_API_KEY=YOUR_API_KEY_HERE
+```
+
+Keep `.env.local` out of Git. Vite includes browser keys in the client build, so keep the key restrictions in place. If the map is blank, check the API, billing and allowed origin, including the port Vite printed. Add `?map=outline` to the initial URL to test without Google Maps.
+
+### Builds and the fundraiser link
 
 `npm run build` includes the public indexes and links to original accounts.
 Local development also reads individual BFRO report files if present.
@@ -95,9 +77,14 @@ Local development also reads individual BFRO report files if present.
 for private testing. Keep it offline. Avoid exposing the development server to
 others since it also serves local research files.
 
-The [fundraiser draft](docs/funding/gofundme.md) includes a campaign story,
-update and share post. After publication, set `VITE_GOFUNDME_URL` to the full
-GoFundMe campaign link in `.env.local` and restart Vite or rebuild the site.
+The [launch plan](docs/funding/launch-plan.md) includes the Atlas demo, draft posts
+and a first-month schedule. The [fundraiser draft](docs/funding/gofundme.md)
+covers the campaign story, update and share post. To enable the support button,
+add the campaign URL to `.env.local` and restart Vite or rebuild the site.
+
+```env
+VITE_GOFUNDME_URL=https://www.gofundme.com/f/help-bring-mapping-sasquatch-online-for-everyone
+```
 
 ## Data
 
@@ -209,14 +196,13 @@ a count of unique verified sightings. The original 353 chunks remain preserved.
 
 ## Contributing
 
-Issues, ideas, and PRs welcome.
-This is a research and tooling project, not a belief system.
+For a map change, include the region, filters and steps needed to reproduce the issue, along with the result you expected. Run `npm run test:atlas`, `npm run lint` and `npm run build` before submitting a pull request.
 
-## Disclaimer
+## Sources and license
 
-This project documents reports and patterns.
-Interpretation is left to the reader.
+The [GPL-3.0 license](LICENSE) covers the project code. Consult the original collections for attribution and reuse terms for their reports. The accounts remain unverified and interpretation is left to the reader.
 
 ## Credits
-BFRO, KMZ data
-Bobbie Short (reviewed research catalog; not yet included in the map)
+
+- Bigfoot Field Researchers Organization (BFRO) reports and KMZ data
+- Bobbie Short, *The de facto Sasquatch* (separate research catalog)

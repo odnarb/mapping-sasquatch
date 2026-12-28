@@ -33,6 +33,15 @@ The production site links out to publishers and omits this local cache.
 The six-hour device schedule is separate from the repository. A new checkout
 requires running the commands above or configuring a separate schedule.
 
+### Review after a missed check
+
+1. Run the three commands above. Keep the two watch results until you have reviewed the returned IDs. Each subsequent poll replaces the previous result.
+2. For each source, check success, `previous_newest_seen`, `possible_gap` and `scan_capped`. If the last known item is missing, record the uncertain interval and check the publisher's public listing for intervening links. A later successful fetch alone cannot close a gap.
+3. Compare new items with earlier links and the [publisher review](data-sources.md#publisher-review). Record a short decision and canonical link for leads worth following. Keep the expiring cache, original descriptions and any private notes out of Git.
+4. To update the documentation snapshot, run `python -B scripts/update_source_registry.py` and then the same command with `--check`. Inspect the changes in `docs/source-activity.md` and `config/source-registry.json`. The scheduled watch only updates local caches.
+
+The device watch also checks publicly indexed X results and the Subarctic Alaska Sasquatch website daily. Search coverage is partial. Verify current ownership through the publisher before attributing any post. The public checks require no paid X access. The historical RMSO handle remains unconfirmed.
+
 ### Interpreting a poll
 
 - `--watch-youtube` selects enabled YouTube Atom sources only. `--watch-publishers` checks the pinned RMSO blog feed only. Add `--source youtube_rmso` to the first command to limit it to one channel. Plain `python -B scripts/ingest_sources.py` shows the plan without network or storage access.

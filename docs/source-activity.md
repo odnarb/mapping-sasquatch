@@ -59,7 +59,7 @@ The [live KMZ](<../data/analysis/bfro-refresh/update-20261212/AllReports-live.km
 | [Bigfoot Society episode pages and blog](<https://www.bigfootsocietypodcast.com/>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [My Bigfoot Sighting public podcast](<https://www.spreaker.com/podcast/my-bigfoot-sighting--5101987>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [PNW Bigfoot Search reports and field updates](<https://www.pnwbigfootsearch.com/reports>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/>) | 2026-12-12 | Unknown | 2026-12-12 14:10 UTC | Recent feed (25 items) |
+| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (25 items) |
 | [Sasquatch Chronicles listener reports and public episodes](<https://sasquatchchronicles.com/>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Subarctic Alaska Sasquatch reports](<https://subarcticalaskasasquatch.com/>) | 2026-12-12 | Unknown | Not collected | Not collected |
 | [YowieSightings.com state reports and news](<https://yowiesightings.com/state-reports.html>) | 2026-10-08 | Unknown | Not collected | Not collected |
@@ -69,14 +69,14 @@ The [live KMZ](<../data/analysis/bfro-refresh/update-20261212/AllReports-live.km
 | [Rocky Mountain Sasquatch / RMSO (X)](<https://x.com/RMSOBigfoot>) | 2026-12-12 | Unknown | Not collected | Historical link only |
 | [Sasquatch Chronicles (X)](<https://x.com/sasquatchchron>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Thomas Marcum / The Crypto Crew (X)](<https://x.com/ThomasMarcumTCC>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Base Camp Chris (YouTube)](<https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-12 | Unknown | 2026-12-12 14:07 UTC | Recent feed (15 items) |
+| [Base Camp Chris (YouTube)](<https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
 | [Bigfoot Society (YouTube)](<https://www.youtube.com/@BigfootSociety>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Cabin in the Woods (YouTube)](<https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-12 | Unknown | 2026-12-12 14:07 UTC | Recent feed (15 items) |
+| [Cabin in the Woods (YouTube)](<https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
 | [My Bigfoot Sighting (YouTube)](<https://www.youtube.com/@MyBigfootSighting>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Rocky Mountain Sasquatch (YouTube)](<https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-12 | Unknown | 2026-12-12 14:07 UTC | Recent feed (15 items) |
+| [Rocky Mountain Sasquatch (YouTube)](<https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
 | [Sasquatch Chronicles official channel (YouTube)](<https://www.youtube.com/channel/UCKaj8rccZ9n6d0dPgHsZmBg>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [SASQUATCH THEORY (YouTube)](<https://www.youtube.com/@SASQUATCHTHEORY>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Subarctic Alaska Sasquatch (YouTube)](<https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-12 | Unknown | 2026-12-12 14:07 UTC | Recent feed (15 items) |
+| [Subarctic Alaska Sasquatch (YouTube)](<https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
 | [Yowiehunters Witness Reports (YouTube)](<https://www.youtube.com/channel/UCJc4xuqi8BHCOm_PxIhP66Q>) | 2026-10-08 | Unknown | Not collected | Not collected |
 
 ### Recent feed windows
@@ -85,10 +85,10 @@ These counts describe publication metadata and links. One report can appear in s
 
 | Feed | Newest publication observed |
 | --- | --- |
-| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/feeds/posts/default>) | 2026-12-11 15:36 UTC |
-| [Base Camp Chris](<https://www.youtube.com/feeds/videos.xml?channel_id=UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-06 19:12 UTC |
-| [Cabin in the Woods](<https://www.youtube.com/feeds/videos.xml?channel_id=UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-11 15:02 UTC |
-| [Rocky Mountain Sasquatch](<https://www.youtube.com/feeds/videos.xml?channel_id=UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-11 23:36 UTC |
+| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/feeds/posts/default>) | 2026-12-28 14:32 UTC |
+| [Base Camp Chris](<https://www.youtube.com/feeds/videos.xml?channel_id=UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-27 15:00 UTC |
+| [Cabin in the Woods](<https://www.youtube.com/feeds/videos.xml?channel_id=UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-28 15:01 UTC |
+| [Rocky Mountain Sasquatch](<https://www.youtube.com/feeds/videos.xml?channel_id=UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-27 15:00 UTC |
 | [Subarctic Alaska Sasquatch](<https://www.youtube.com/feeds/videos.xml?channel_id=UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-04 19:16 UTC |
 
 ## Deferred sources
