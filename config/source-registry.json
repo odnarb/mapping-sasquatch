@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "research_checked_at": "2026-12-12",
+  "research_checked_at": "2026-12-29",
   "generated_by": "python scripts/update_source_registry.py",
   "definitions": {
     "research_checked_at": "Research verification date; never a scrape date.",
@@ -12,10 +12,10 @@
     "null": "Unknown or never collected; consult acquisition_status and provenance."
   },
   "counts": {
-    "total": 95,
+    "total": 99,
     "by_group": {
       "acquired": 11,
-      "candidate": 36,
+      "candidate": 40,
       "deferred": 3,
       "reference_files": 45
     },
@@ -23,9 +23,9 @@
       "file": 7,
       "google_drive": 46,
       "reddit": 2,
-      "web": 25,
-      "x": 6,
-      "youtube": 9
+      "web": 26,
+      "x": 7,
+      "youtube": 11
     }
   },
   "input_files": [
@@ -121,28 +121,38 @@
     },
     {
       "path": "data/ingest/web_rmso/state.json",
-      "bytes": 2053,
-      "sha256": "a31e5721e41667ec9ccac812cc2861064c1461d549af96526a90c99a4e610fe5"
+      "bytes": 2018,
+      "sha256": "a3a8e9c69e86d59c6796dc72389471414edd9a71f885196ad5945e19c5a70003"
     },
     {
       "path": "data/ingest/youtube_base_camp_chris/state.json",
       "bytes": 1504,
-      "sha256": "7fd8b7f20db056c5e3ef04feb6824e2baa8a27daebb701d82b6e72c110ebe4d2"
+      "sha256": "7da245c4c9659a1618c7b7b9eafe282784a4f2b99616c9777ee6da93c5326666"
     },
     {
       "path": "data/ingest/youtube_cabin_in_the_woods/state.json",
-      "bytes": 1819,
-      "sha256": "9af861c3b8fe9ffff111f3498989d944187e18138a60612189f38e06255694c4"
+      "bytes": 1792,
+      "sha256": "7597e8a64aed0bd9e488077d68dae547732b5b1e22b35c2cc5ce5b2aa67b3d48"
     },
     {
       "path": "data/ingest/youtube_rmso/state.json",
       "bytes": 1591,
-      "sha256": "7202a9db26e1123dcf0cd5f09f02c24c92298544f9fcc5eb13fb0f7640d2f10e"
+      "sha256": "7299d44f895a7819eb256052db1889c5707692abf97ba09279ee357bb23c97f1"
     },
     {
       "path": "data/ingest/youtube_subarctic_alaska_sasquatch/state.json",
       "bytes": 1466,
-      "sha256": "545c4f69a19f706607ae24459dd483f6a031f340ec7c783e116ddda3eebabb27"
+      "sha256": "8afe24d506b95c4a3b46bcb9578c66f3acf8b2146deb4a036e3ac4603012425f"
+    },
+    {
+      "path": "data/ingest/youtube_the_whoop_project/state.json",
+      "bytes": 1447,
+      "sha256": "fd069dd160c696a2f327e57ff56929a1218ac9fdeca11321c028ad78b1dde098"
+    },
+    {
+      "path": "data/ingest/youtube_thinkerthunker/state.json",
+      "bytes": 1443,
+      "sha256": "45c5d324378208dc9a7776a5f6036bb6159b541243c8358475d32c11cf153bda"
     },
     {
       "path": "data/references/source-inventory.json",
@@ -186,13 +196,13 @@
     },
     {
       "path": "research/social-research.json",
-      "bytes": 17674,
-      "sha256": "2155d9eeb971339d95582abd6aae9f258164a6fdd5113b9b752464a2f8170b2e"
+      "bytes": 18378,
+      "sha256": "bf7ec0a0d691c3f471c90d9334cff3d36fd6261b85daf81d4ecab86884a591b7"
     },
     {
       "path": "research/youtube-web-research.json",
-      "bytes": 34899,
-      "sha256": "a2694c1353e54732d72cd9b7ec36fb1308423e0a281398a91b3e87fe861ee05c"
+      "bytes": 38793,
+      "sha256": "10a46da5e0a5cd1710d83b1504b941dfb45ee9608c90fb73b4d9aab0b48eb89c"
     }
   ],
   "unregistered_runtime_states": [],
@@ -208,7 +218,7 @@
       "reviewed_at": "2026-10-08",
       "scope": "X account discovery, report-focused Reddit sources, and official API access requirements. No API credentials used, bulk ingestion, or account access performed.",
       "conclusion": "Prefer publisher reports and episode pages as the durable source. X can alert to new reports, but is usually a mirror and often mixed with promotion. Reddit can add otherwise unpublished witness accounts, but production research ingestion needs platform approval and deletion-aware storage.",
-      "verification_limit": "X profile and status URLs returned empty pages or fetch errors in this browsing environment. Publisher-owned pages verify five account handles, not their present timeline activity. No X account is production-enabled by this research alone. Resolve numeric account IDs and inspect a bounded authenticated sample before activation. A historical publisher link for the sixth account, RMSO, leaves current ownership unverified.",
+      "verification_limit": "X profile and status URLs returned empty pages or fetch errors in this browsing environment. Publisher-owned pages link six handles. Current activity is unverified. The historical RMSO link leaves current ownership unconfirmed. No X API access is enabled.",
       "api_notes": {
         "x": {
           "recommended_auth": "Owner-created developer app and app-only OAuth 2 bearer token, stored server-side. No account password or browser session automation is needed for public timelines.",
@@ -2488,9 +2498,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-28T17:44:45.458423Z",
-      "last_attempt_at": "2026-12-28T17:44:45.458423Z",
-      "last_scraped_at": "2026-12-28T17:44:45.458423Z",
+      "last_successful_fetch_at": "2026-12-28T23:48:50.106300Z",
+      "last_attempt_at": "2026-12-28T23:48:50.106300Z",
+      "last_scraped_at": "2026-12-28T23:48:50.106300Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -2721,6 +2731,62 @@
       ],
       "related_urls": [
         "https://subarcticalaskasasquatch.com/map"
+      ]
+    },
+    {
+      "id": "web_thinkerthunker",
+      "name": "ThinkerThunker's Proof of Bigfoot",
+      "category": "candidate",
+      "group": "candidate",
+      "platform": "web",
+      "url": "https://thethinkerthunker.substack.com/archive",
+      "publisher_group": "thinkerthunker",
+      "acquisition_status": "researched_not_acquired",
+      "research_checked_at": "2026-12-29",
+      "last_source_update_at": null,
+      "last_successful_fetch_at": null,
+      "last_attempt_at": null,
+      "last_scraped_at": null,
+      "local_artifacts": [],
+      "coverage": {
+        "description": null
+      },
+      "citations": [
+        "https://linktr.ee/thinkerthunker",
+        "https://thinkerthunker.com/",
+        "https://thethinkerthunker.substack.com/archive"
+      ],
+      "priority": "secondary_discovery",
+      "source_update_basis": null,
+      "publication_observed": null,
+      "completeness": "Only publicly listed items are visible. Match the newsletter to both channels before counting leads.",
+      "research_file": "research/youtube-web-research.json",
+      "research_files": [
+        "research/youtube-web-research.json"
+      ],
+      "research_observations": [
+        {
+          "research_file": "research/youtube-web-research.json",
+          "section": "sources",
+          "details": {
+            "id": "web_thinkerthunker",
+            "name": "ThinkerThunker's Proof of Bigfoot",
+            "type": "website_newsletter",
+            "url": "https://thethinkerthunker.substack.com/archive",
+            "publisher_group": "thinkerthunker",
+            "priority": "secondary_discovery",
+            "content": "Public newsletter listing. Check for corrections or sources missing from the YouTube descriptions.",
+            "ingestion": "Daily public listing check by the device monitor. No account or subscriber content.",
+            "completeness": "Only publicly listed items are visible. Match the newsletter to both channels before counting leads.",
+            "last_checked": "2026-12-29",
+            "last_scraped": null,
+            "citations": [
+              "https://linktr.ee/thinkerthunker",
+              "https://thinkerthunker.com/",
+              "https://thethinkerthunker.substack.com/archive"
+            ]
+          }
+        }
       ]
     },
     {
@@ -3139,6 +3205,65 @@
       "identity_status": "publisher_verified_handle"
     },
     {
+      "id": "x-thinkerthunker",
+      "name": "ThinkerThunker",
+      "category": "candidate",
+      "group": "candidate",
+      "platform": "x",
+      "url": "https://x.com/ThinkerThunker",
+      "publisher_group": "thinkerthunker",
+      "acquisition_status": "researched_not_ingested",
+      "research_checked_at": "2026-12-29",
+      "last_source_update_at": null,
+      "last_successful_fetch_at": null,
+      "last_attempt_at": null,
+      "last_scraped_at": null,
+      "local_artifacts": [],
+      "coverage": {
+        "description": null
+      },
+      "citations": [
+        {
+          "url": "https://www.youtube.com/@ThinkerThunker",
+          "supports": "identity_evidence"
+        }
+      ],
+      "priority": "secondary_discovery",
+      "source_update_basis": null,
+      "publication_observed": null,
+      "completeness": "Search results are partial. No X timeline or API reads.",
+      "research_file": "research/social-research.json",
+      "research_files": [
+        "research/social-research.json"
+      ],
+      "research_observations": [
+        {
+          "research_file": "research/social-research.json",
+          "section": "sources",
+          "details": {
+            "id": "x-thinkerthunker",
+            "name": "ThinkerThunker",
+            "kind": "x_account",
+            "handle": "ThinkerThunker",
+            "url": "https://x.com/ThinkerThunker",
+            "publisher_group": "thinkerthunker",
+            "priority": "secondary_discovery",
+            "acquisition_status": "researched_not_ingested",
+            "last_checked": "2026-12-29",
+            "last_scraped": null,
+            "latest_x_post_verified": null,
+            "identity_status": "publisher_linked_handle",
+            "identity_evidence": "https://www.youtube.com/@ThinkerThunker",
+            "identity_note": "The channel's public social links include https://twitter.com/ThinkerThunker.",
+            "usefulness": "Check public search results for original leads, analysis updates and corrections. Verify attribution before reporting.",
+            "completeness": "Search results are partial. No X timeline or API reads."
+          }
+        }
+      ],
+      "handle": "ThinkerThunker",
+      "identity_status": "publisher_linked_handle"
+    },
+    {
       "id": "x-thomas-marcum",
       "name": "Thomas Marcum / The Crypto Crew",
       "category": "candidate",
@@ -3213,9 +3338,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-28T17:44:40.258072Z",
-      "last_attempt_at": "2026-12-28T17:44:40.258072Z",
-      "last_scraped_at": "2026-12-28T17:44:40.258072Z",
+      "last_successful_fetch_at": "2026-12-29T00:47:12.821024Z",
+      "last_attempt_at": "2026-12-29T00:47:12.821024Z",
+      "last_scraped_at": "2026-12-29T00:47:12.821024Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3367,9 +3492,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-28T17:44:38.854501Z",
-      "last_attempt_at": "2026-12-28T17:44:38.854501Z",
-      "last_scraped_at": "2026-12-28T17:44:38.854501Z",
+      "last_successful_fetch_at": "2026-12-29T00:47:12.640183Z",
+      "last_attempt_at": "2026-12-29T00:47:12.640183Z",
+      "last_scraped_at": "2026-12-29T00:47:12.640183Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3527,9 +3652,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-28T17:44:38.675964Z",
-      "last_attempt_at": "2026-12-28T17:44:38.675964Z",
-      "last_scraped_at": "2026-12-28T17:44:38.675964Z",
+      "last_successful_fetch_at": "2026-12-29T00:47:11.697308Z",
+      "last_attempt_at": "2026-12-29T00:47:11.697308Z",
+      "last_scraped_at": "2026-12-29T00:47:11.697308Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3769,9 +3894,9 @@
       "acquisition_status": "partial_feed_ingestion",
       "research_checked_at": "2026-12-12",
       "last_source_update_at": null,
-      "last_successful_fetch_at": "2026-12-28T17:44:40.930771Z",
-      "last_attempt_at": "2026-12-28T17:44:40.930771Z",
-      "last_scraped_at": "2026-12-28T17:44:40.930771Z",
+      "last_successful_fetch_at": "2026-12-29T00:47:14.600619Z",
+      "last_attempt_at": "2026-12-29T00:47:14.600619Z",
+      "last_scraped_at": "2026-12-29T00:47:14.600619Z",
       "local_artifacts": [],
       "coverage": {
         "description": null
@@ -3858,6 +3983,174 @@
         "pagination_remaining": false
       },
       "runtime_state_file": "data/ingest/youtube_subarctic_alaska_sasquatch/state.json",
+      "runtime_status": "success"
+    },
+    {
+      "id": "youtube_the_whoop_project",
+      "name": "The Whoop Project",
+      "category": "candidate",
+      "group": "candidate",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UC_2IwGWNLONpSnRWOrQXteg",
+      "publisher_group": "thinkerthunker",
+      "acquisition_status": "partial_feed_ingestion",
+      "research_checked_at": "2026-12-29",
+      "last_source_update_at": null,
+      "last_successful_fetch_at": "2026-12-29T00:47:16.681969Z",
+      "last_attempt_at": "2026-12-29T00:47:16.681969Z",
+      "last_scraped_at": "2026-12-29T00:47:16.681969Z",
+      "local_artifacts": [],
+      "coverage": {
+        "description": null
+      },
+      "citations": [
+        "https://linktr.ee/thinkerthunker",
+        "https://www.youtube.com/@TheWhoopProject",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UC_2IwGWNLONpSnRWOrQXteg",
+        "https://www.youtube.com/watch?v=m7PpAWiuw80"
+      ],
+      "priority": "medium",
+      "source_update_basis": null,
+      "publication_observed": "2026-12-19",
+      "completeness": "Recent uploads only. Compare reused material with the main channel and original sources.",
+      "research_file": "research/youtube-web-research.json",
+      "research_files": [
+        "research/youtube-web-research.json"
+      ],
+      "research_observations": [
+        {
+          "research_file": "research/youtube-web-research.json",
+          "section": "sources",
+          "details": {
+            "id": "youtube_the_whoop_project",
+            "name": "The Whoop Project",
+            "type": "youtube",
+            "priority": "medium",
+            "url": "https://www.youtube.com/channel/UC_2IwGWNLONpSnRWOrQXteg",
+            "handle": "TheWhoopProject",
+            "channel_id": "UC_2IwGWNLONpSnRWOrQXteg",
+            "channel_id_resolution": "ThinkerThunker's link page points to @TheWhoopProject. The channel metadata and Atom feed agree on its ID.",
+            "publisher_group": "thinkerthunker",
+            "transport": "atom",
+            "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_2IwGWNLONpSnRWOrQXteg",
+            "content": "Submitted recordings and commentary about unidentified sounds. Keep descriptions, claimed causes and source recordings separate.",
+            "example_url": "https://www.youtube.com/watch?v=m7PpAWiuw80",
+            "example_summary": "Reported howls at a Pennsylvania state park",
+            "publication_observed": "2026-12-19",
+            "publication_basis": "Sample YouTube publication in the initial Atom window.",
+            "ingestion": "Public metadata and permalinks only. No recordings collected.",
+            "completeness": "Recent uploads only. Compare reused material with the main channel and original sources.",
+            "last_checked": "2026-12-29",
+            "last_scraped": null,
+            "citations": [
+              "https://linktr.ee/thinkerthunker",
+              "https://www.youtube.com/@TheWhoopProject",
+              "https://www.youtube.com/feeds/videos.xml?channel_id=UC_2IwGWNLONpSnRWOrQXteg",
+              "https://www.youtube.com/watch?v=m7PpAWiuw80"
+            ]
+          }
+        }
+      ],
+      "channel_id": "UC_2IwGWNLONpSnRWOrQXteg",
+      "handle": "TheWhoopProject",
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_2IwGWNLONpSnRWOrQXteg",
+      "runtime_coverage": {
+        "mode": "youtube_atom",
+        "archive_complete": false,
+        "pages_fetched": 1,
+        "items_observed": 15,
+        "possible_gap": false,
+        "baseline": true,
+        "newest_publication": "2026-12-19T05:08:50Z",
+        "scan_capped": false,
+        "pagination_remaining": false
+      },
+      "runtime_state_file": "data/ingest/youtube_the_whoop_project/state.json",
+      "runtime_status": "success"
+    },
+    {
+      "id": "youtube_thinkerthunker",
+      "name": "ThinkerThunker",
+      "category": "candidate",
+      "group": "candidate",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/channel/UCO1tABYyf7OHwv5hNIyckzQ",
+      "publisher_group": "thinkerthunker",
+      "acquisition_status": "partial_feed_ingestion",
+      "research_checked_at": "2026-12-29",
+      "last_source_update_at": null,
+      "last_successful_fetch_at": "2026-12-29T00:47:15.740357Z",
+      "last_attempt_at": "2026-12-29T00:47:15.740357Z",
+      "last_scraped_at": "2026-12-29T00:47:15.740357Z",
+      "local_artifacts": [],
+      "coverage": {
+        "description": null
+      },
+      "citations": [
+        "https://linktr.ee/thinkerthunker",
+        "https://www.youtube.com/@ThinkerThunker",
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCO1tABYyf7OHwv5hNIyckzQ",
+        "https://www.youtube.com/watch?v=9_KeZkU73ZM"
+      ],
+      "priority": "medium",
+      "source_update_basis": null,
+      "publication_observed": "2026-08-15",
+      "completeness": "Recent uploads only. Analysis, corrections and newsletter posts may repeat older accounts.",
+      "research_file": "research/youtube-web-research.json",
+      "research_files": [
+        "research/youtube-web-research.json"
+      ],
+      "research_observations": [
+        {
+          "research_file": "research/youtube-web-research.json",
+          "section": "sources",
+          "details": {
+            "id": "youtube_thinkerthunker",
+            "name": "ThinkerThunker",
+            "type": "youtube",
+            "priority": "medium",
+            "url": "https://www.youtube.com/channel/UCO1tABYyf7OHwv5hNIyckzQ",
+            "handle": "ThinkerThunker",
+            "channel_id": "UCO1tABYyf7OHwv5hNIyckzQ",
+            "channel_id_resolution": "The publisher's link page, YouTube channel metadata and Atom feed identify the same channel.",
+            "publisher_group": "thinkerthunker",
+            "transport": "atom",
+            "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO1tABYyf7OHwv5hNIyckzQ",
+            "content": "Video and sound analysis. Trace evidence and corrections back to the original recording or account.",
+            "example_url": "https://www.youtube.com/watch?v=9_KeZkU73ZM",
+            "example_summary": "A follow-up on the Mission, BC footage",
+            "publication_observed": "2026-08-15",
+            "publication_basis": "Sample YouTube publication in the initial Atom window.",
+            "ingestion": "Public metadata and permalinks only.",
+            "completeness": "Recent uploads only. Analysis, corrections and newsletter posts may repeat older accounts.",
+            "last_checked": "2026-12-29",
+            "last_scraped": null,
+            "citations": [
+              "https://linktr.ee/thinkerthunker",
+              "https://www.youtube.com/@ThinkerThunker",
+              "https://www.youtube.com/feeds/videos.xml?channel_id=UCO1tABYyf7OHwv5hNIyckzQ",
+              "https://www.youtube.com/watch?v=9_KeZkU73ZM"
+            ]
+          }
+        }
+      ],
+      "channel_id": "UCO1tABYyf7OHwv5hNIyckzQ",
+      "handle": "ThinkerThunker",
+      "transport": "atom",
+      "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO1tABYyf7OHwv5hNIyckzQ",
+      "runtime_coverage": {
+        "mode": "youtube_atom",
+        "archive_complete": false,
+        "pages_fetched": 1,
+        "items_observed": 15,
+        "possible_gap": false,
+        "baseline": true,
+        "newest_publication": "2026-12-11T21:38:43Z",
+        "scan_capped": false,
+        "pagination_remaining": false
+      },
+      "runtime_state_file": "data/ingest/youtube_thinkerthunker/state.json",
       "runtime_status": "success"
     },
     {

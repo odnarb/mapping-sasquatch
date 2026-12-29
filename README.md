@@ -167,8 +167,9 @@ archives, witness-interview publishers, YouTube channels, X accounts and Reddit
 communities. The [source activity document](docs/source-activity.md) tracks
 acquisition dates separately from research checks and publisher timestamps.
 
-The [ingestion guide](docs/ingestion.md) covers four public YouTube feeds and
-the RMSO blog. Run the watch commands to refresh recent publication links in
+The [ingestion guide](docs/ingestion.md) covers six public YouTube feeds,
+including ThinkerThunker and The Whoop Project, plus the RMSO blog.
+Run the watch commands to refresh recent publication links in
 the **Publisher watch** section of `/sources` on localhost. Review each lead
 before treating it as a report. The optional API adapters remain disabled.
 Keep credentials in `.env.ingest.local` without the frontend `VITE_` prefix.

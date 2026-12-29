@@ -152,6 +152,37 @@ class IngestTests(unittest.TestCase):
             self.assertEqual(state["recent_video_ids"][0], "d" * 11)
             self.assertEqual(ingest.load_json(folder / "records.json", None), [])
 
+    def test_public_watch_covers_configured_channels_without_api_credentials(self):
+        feeds = [s for s in ingest.load_sources(ingest.ROOT / "config/source-streams.json")
+                 if s["enabled"] and s["platform"] == "youtube" and ingest.is_feed(s)]
+        self.assertEqual({s["channel_id"] for s in feeds if s.get("publisher_group") == "thinkerthunker"},
+                         {"UCO1tABYyf7OHwv5hNIyckzQ", "UC_2IwGWNLONpSnRWOrQXteg"})
+        with tempfile.TemporaryDirectory(dir=ingest.ROOT / "data") as directory:
+            args = ["--watch-youtube", "--data-dir", directory]
+            responses = [io.BytesIO(feed([("a", 1)], s["channel_id"])) for s in feeds]
+            with patch.object(ingest, "load_env", side_effect=AssertionError("No credentials")), \
+                    patch("urllib.request.OpenerDirector.open", side_effect=responses) as request, \
+                    patch.object(ingest.time, "sleep"), contextlib.redirect_stdout(io.StringIO()) as output:
+                with contextlib.redirect_stderr(io.StringIO()):
+                    self.assertEqual(ingest.main(args + ["--request-budget", "4"]), 1)
+                request.assert_not_called()
+                self.assertEqual(ingest.main(args), 0)
+            results = json.loads(output.getvalue())
+            self.assertEqual(request.call_count, len(feeds))
+            self.assertEqual([r["source_id"] for r in results], [s["id"] for s in feeds])
+            for result in results:
+                self.assertTrue(result["coverage"]["baseline"])
+                self.assertEqual(result["coverage"]["new_video_ids"], [])
+
+    def test_watch_rejects_more_than_thirty_feeds_before_fetch(self):
+        sources = [atom(channel=f"UC{i:022}", id=f"yt-{i}") for i in range(31)]
+        with patch.object(ingest, "load_sources", return_value=sources), \
+                patch("urllib.request.OpenerDirector.open") as request, \
+                contextlib.redirect_stderr(io.StringIO()) as error:
+            self.assertEqual(ingest.main(["--watch-youtube"]), 1)
+            self.assertIn("budget", error.getvalue())
+            request.assert_not_called()
+
     def test_watch_only_polls_enabled_atom_sources_and_stops_on_rate_limit(self):
         sources = [source("x"), atom(id="yt-one"), source(), atom(id="yt-off", enabled=False),
                    atom(channel="UC" + "b" * 22, id="yt-two"), atom(channel="UC" + "c" * 22, id="yt-three")]
@@ -414,6 +445,7 @@ class IngestTests(unittest.TestCase):
         self.assertEqual(client.calls, 1)
 
     def test_request_budget_is_hard_stop(self):
+        self.assertEqual(ingest.Client(ingest.parser().parse_args([]).request_budget).budget, 4)
         client = ingest.Client(budget=0)
         with patch("urllib.request.OpenerDirector.open", side_effect=AssertionError("Network forbidden")):
             with self.assertRaisesRegex(ingest.IngestError, "budget"):

@@ -4,7 +4,7 @@ Acquisition dates and known source updates for the sightings source register. Re
 
 [Source assessment and ingestion plan](data-sources.md) · [Machine-readable register](../config/source-registry.json)
 
-Most recent research check was **2026-12-12**. Refresh from local provenance with `python scripts/update_source_registry.py`. Use `--check` to verify generated files without writing.
+Most recent research check was **2026-12-29**. Refresh from local provenance with `python scripts/update_source_registry.py`. Use `--check` to verify generated files without writing.
 
 Timestamps are shown to minute precision in UTC; full values remain in the register. Day-only dates indicate the precision recorded by the source. **Unknown** means no reliable update date. **Not collected** means no successful ingestion is recorded. Upstream checked records the research check, not the local inventory audit. Derived outputs are not separate acquisitions.
 
@@ -59,24 +59,28 @@ The [live KMZ](<../data/analysis/bfro-refresh/update-20261212/AllReports-live.km
 | [Bigfoot Society episode pages and blog](<https://www.bigfootsocietypodcast.com/>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [My Bigfoot Sighting public podcast](<https://www.spreaker.com/podcast/my-bigfoot-sighting--5101987>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [PNW Bigfoot Search reports and field updates](<https://www.pnwbigfootsearch.com/reports>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (25 items) |
+| [Rocky Mountain Sasquatch Organization blog](<https://rmsobigfoot.blogspot.com/>) | 2026-12-12 | Unknown | 2026-12-28 23:48 UTC | Recent feed (25 items) |
 | [Sasquatch Chronicles listener reports and public episodes](<https://sasquatchchronicles.com/>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Subarctic Alaska Sasquatch reports](<https://subarcticalaskasasquatch.com/>) | 2026-12-12 | Unknown | Not collected | Not collected |
+| [ThinkerThunker's Proof of Bigfoot](<https://thethinkerthunker.substack.com/archive>) | 2026-12-29 | Unknown | Not collected | Not collected |
 | [YowieSightings.com state reports and news](<https://yowiesightings.com/state-reports.html>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [BFRO Updates (X)](<https://x.com/BFRO_Updates>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Bigfoot Society (X)](<https://x.com/bigfoot_society>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Matt Moneymaker (X)](<https://x.com/MattMoneymaker1>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [Rocky Mountain Sasquatch / RMSO (X)](<https://x.com/RMSOBigfoot>) | 2026-12-12 | Unknown | Not collected | Historical link only |
 | [Sasquatch Chronicles (X)](<https://x.com/sasquatchchron>) | 2026-10-08 | Unknown | Not collected | Not collected |
+| [ThinkerThunker (X)](<https://x.com/ThinkerThunker>) | 2026-12-29 | Unknown | Not collected | Not collected |
 | [Thomas Marcum / The Crypto Crew (X)](<https://x.com/ThomasMarcumTCC>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Base Camp Chris (YouTube)](<https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
+| [Base Camp Chris (YouTube)](<https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g>) | 2026-12-12 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
 | [Bigfoot Society (YouTube)](<https://www.youtube.com/@BigfootSociety>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Cabin in the Woods (YouTube)](<https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
+| [Cabin in the Woods (YouTube)](<https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-12 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
 | [My Bigfoot Sighting (YouTube)](<https://www.youtube.com/@MyBigfootSighting>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Rocky Mountain Sasquatch (YouTube)](<https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
+| [Rocky Mountain Sasquatch (YouTube)](<https://www.youtube.com/channel/UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-12 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
 | [Sasquatch Chronicles official channel (YouTube)](<https://www.youtube.com/channel/UCKaj8rccZ9n6d0dPgHsZmBg>) | 2026-10-08 | Unknown | Not collected | Not collected |
 | [SASQUATCH THEORY (YouTube)](<https://www.youtube.com/@SASQUATCHTHEORY>) | 2026-10-08 | Unknown | Not collected | Not collected |
-| [Subarctic Alaska Sasquatch (YouTube)](<https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-12 | Unknown | 2026-12-28 17:44 UTC | Recent feed (15 items) |
+| [Subarctic Alaska Sasquatch (YouTube)](<https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-12 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
+| [The Whoop Project (YouTube)](<https://www.youtube.com/channel/UC_2IwGWNLONpSnRWOrQXteg>) | 2026-12-29 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
+| [ThinkerThunker (YouTube)](<https://www.youtube.com/channel/UCO1tABYyf7OHwv5hNIyckzQ>) | 2026-12-29 | Unknown | 2026-12-29 00:47 UTC | Recent feed (15 items) |
 | [Yowiehunters Witness Reports (YouTube)](<https://www.youtube.com/channel/UCJc4xuqi8BHCOm_PxIhP66Q>) | 2026-10-08 | Unknown | Not collected | Not collected |
 
 ### Recent feed windows
@@ -90,6 +94,8 @@ These counts describe publication metadata and links. One report can appear in s
 | [Cabin in the Woods](<https://www.youtube.com/feeds/videos.xml?channel_id=UCEHibL-s83HaKEwrCvljTrw>) | 2026-12-28 15:01 UTC |
 | [Rocky Mountain Sasquatch](<https://www.youtube.com/feeds/videos.xml?channel_id=UCb2B7zBcor24wwAIhEFAUpQ>) | 2026-12-27 15:00 UTC |
 | [Subarctic Alaska Sasquatch](<https://www.youtube.com/feeds/videos.xml?channel_id=UCcCU9zeM05A1pLz3DxQPIWw>) | 2026-12-04 19:16 UTC |
+| [The Whoop Project](<https://www.youtube.com/feeds/videos.xml?channel_id=UC_2IwGWNLONpSnRWOrQXteg>) | 2026-12-19 05:08 UTC |
+| [ThinkerThunker](<https://www.youtube.com/feeds/videos.xml?channel_id=UCO1tABYyf7OHwv5hNIyckzQ>) | 2026-12-11 21:38 UTC |
 
 ## Deferred sources
 

@@ -80,7 +80,7 @@ A feed typically covers only recent publications. Check date range, paging and u
 
 ## YouTube channels for witness-report discovery
 
-Four public Atom feeds are enabled for recent links. The December 12 baseline returned 15 items from each feed, or 60 video links to review. No channel archive, video or transcript was downloaded. Publication timestamps describe uploads. Encounter dates must come from the account itself. The other five channels remain disabled.
+Six public Atom feeds are enabled for recent links. The December 12 baseline covered four channels. On December 29 UTC, [ThinkerThunker and The Whoop Project](ingestion.md#thinkerthunker) added 15 links each. No channel archive, video or transcript was downloaded. Publication timestamps describe uploads. Encounter dates must come from the account itself. The other five channels remain disabled.
 
 | Channel | Why include it | Identity and coverage |
 | --- | --- | --- |
@@ -93,12 +93,14 @@ Four public Atom feeds are enabled for recent links. The December 12 baseline re
 | **[Cabin in the Woods](https://www.youtube.com/channel/UCEHibL-s83HaKEwrCvljTrw)** | Robert Maxwell discusses [unusual lights and infrasound](https://www.youtube.com/watch?v=5JVBcYwTdUY). Distinguish witness descriptions from interpretations by a host. | `@cabininthewoods517` - Atom enabled. Separate interviews from discussion, trips and [appearances on other channels](https://www.youtube.com/watch?v=Q9mprgsbMiw). |
 | **[Base Camp Chris](https://www.youtube.com/channel/UC9d3IC4jpy9NmdISrwjIX0g)** | [Minnesota account](https://www.youtube.com/watch?v=AEkgWqiOEf0) narrates a June 2012 event. El Dorado National Forest is the filming location. | `@basecampchris` - Atom enabled. Filter unrelated campfire stories and preserve secondhand attribution. |
 | **[Subarctic Alaska Sasquatch](https://www.youtube.com/channel/UCcCU9zeM05A1pLz3DxQPIWw)** | Fred Roehl presents Alaska accounts. [Report 320](https://www.youtube.com/watch?v=i9CAbMr2dyk) was published November 30, 2026 and has a matching publisher summary. | `@subarcticalaskasasquatch` - Atom enabled. Link matching report numbers across the site and channel before counting encounters. |
+| **[ThinkerThunker](https://www.youtube.com/@ThinkerThunker)** | Compare [footage updates](https://www.youtube.com/watch?v=9_KeZkU73ZM) with original accounts and corrections. | Atom enabled. Check the [newsletter archive](https://thethinkerthunker.substack.com/archive) for overlap. |
+| **[The Whoop Project](https://www.youtube.com/@TheWhoopProject)** | [Reported howls in Pennsylvania](https://www.youtube.com/watch?v=m7PpAWiuw80) illustrate the sound submissions. A recording’s source remains an open question. | Atom enabled. [ThinkerThunker links both channels](https://linktr.ee/thinkerthunker). Trace repeated audio to its original source. |
 
 The review did not establish independent report websites for Cabin in the Woods or Base Camp Chris. Kentucky Bigfoot's [new reports page](https://www.kentuckybigfoot.com/new_reports.htm) is another channel lead pending identity verification.
 
 ## Publisher review
 
-**December 17, 2026 at 17:40 UTC.** All five [feeds](ingestion.md#watch-the-four-publishers) returned their previous newest ID. That poll surfaced one new blog post and no new videos. The windows cover 15 recent uploads per channel and 25 blog posts. Older items, edits and deletions can escape detection. See [source activity](source-activity.md) for the latest fetch times.
+**December 17, 2026 at 17:40 UTC.** All five [feeds active at the time](ingestion.md#watch-the-publishers) returned their previous newest ID. That poll surfaced one new blog post and no new videos. The windows cover 15 recent uploads per channel and 25 blog posts. Older items, edits and deletions can escape detection. See [source activity](source-activity.md) for the latest fetch times.
 
 These are review decisions since the December 12 baseline. Dates below are **publication dates**. Only the written Chico article was read in detail. The other publisher leads rely on public metadata, with comparisons to local accounts. No dates, coordinates or new sightings have been added to the collections.
 
@@ -117,7 +119,7 @@ These are review decisions since the December 12 baseline. Dates below are **pub
 
 ## X accounts and Reddit communities
 
-**X and Reddit ingestion remain disabled.** The first five X handles have publisher links. The sixth has a historical link. Current ownership, posting activity and report yield need verification before any paid reads. No publisher-linked X account was verified for Cabin in the Woods, Base Camp Chris or Subarctic Alaska Sasquatch.
+**X and Reddit API ingestion remain disabled.** Six X handles have publisher links. RMSO has a historical link. Current ownership, posting activity and report yield need verification before any paid reads. No publisher-linked X account was verified for Cabin in the Woods, Base Camp Chris or Subarctic Alaska Sasquatch.
 
 | Source | Recommended use | Evidence and limitations |
 | --- | --- | --- |
@@ -126,6 +128,7 @@ These are review decisions since the December 12 baseline. Dates below are **pub
 | [@sasquatchchron](https://x.com/sasquatchchron) | New listener letters and interview alerts. | [Publisher identity link](https://sasquatchchronicles.com/about/). Canonical report belongs to the website or episode. |
 | [@bigfoot_society](https://x.com/bigfoot_society) | Witness episode alerts. | [Publisher identity link](https://www.bigfootsocietypodcast.com/we-found-sasquatch-on-sauvie-island/). Podcast, X and YouTube versions may all describe one account. |
 | [@ThomasMarcumTCC](https://x.com/ThomasMarcumTCC) | Lower-priority investigation watchlist. | [Official team page](https://www.thecryptocrew.com/p/tcc-team.html?m=0) verifies handle. Mixed paranormal content; current report yield unverified. |
+| [@ThinkerThunker](https://x.com/ThinkerThunker) | Public search for updates, corrections and original links. | The [main channel](https://www.youtube.com/@ThinkerThunker) links the handle. Timeline activity remains unverified. Check both channels for repeats. |
 | [@RMSOBigfoot](https://x.com/RMSOBigfoot) | Provisional. Prefer the publisher blog. | An [April 2018 publisher post](https://rmsobigfoot.blogspot.com/2018/04/) linked this handle and its YouTube channel. That historical link and a [secondary embedded post](https://anomalien.com/strange-bipedal-humanoid-photographed-in-canyon-on-navajo-nation/) leave current ownership unconfirmed. |
 | [r/bigfoot](https://www.reddit.com/r/bigfoot/) | Firsthand submissions and witness follow-up after access approval. | [July 12, 2026 first-person account](https://www.reddit.com/r/bigfoot/comments/1uu92xl/as_it_happened/). Mixed art, discussion and reposts; no complete historical catalog. |
 | [r/bigfootsightings](https://www.reddit.com/r/bigfootsightings/) | Secondary report and correction queue after access approval. | [August 20, 2026 post](https://www.reddit.com/r/bigfootsightings/comments/1vtlls0/i_made_a_video_about_a_bfro_report_from_1997/) disputes BFRO #8429's state assignment. It is a review lead, not an accepted correction or new encounter. |
@@ -142,7 +145,7 @@ Detailed identity evidence, report examples and API sources: [social research](.
 
 ## Long-term ingestion approach
 
-The four YouTube feeds and the RMSO blog use public Atom endpoints with no credentials. For API access, keep keys and OAuth tokens server-side and out of the map application. A Reddit login alone does not establish approved research access.
+The six YouTube feeds and the RMSO blog use public Atom endpoints with no credentials. For API access, keep keys and OAuth tokens server-side and out of the map application. A Reddit login alone does not establish approved research access.
 
 | Platform | Access and practical route | Limits affecting this project |
 | --- | --- | --- |
@@ -168,7 +171,7 @@ Do not assign coordinates from a video title, witness's home, account location o
 1. **Use the repaired coverage.** Filter account types and retellings in the rebuilt Bobbie Short catalog. Check for shared accounts across sources before pooling any records with the updated BFRO collection.
 2. **Acquire independent archives:** pilot NAWAC and John Green, then OregonBigfoot/Kentucky. Record advertised counts versus enumerated and successfully parsed counts.
 3. **Pilot ongoing witness reports:** Bigfoot Society publisher text, Sasquatch Chronicles letters, PNW and RMSO direct submissions. Measure how many genuinely new, usable reports each adds.
-4. **Assess recent feeds.** Review the four enabled YouTube channels and RMSO blog. Measure the fraction of new, traceable reports and the frequency of repeats. Use X only for additional alerts or corrections and Reddit only after approval.
+4. **Assess recent feeds.** Review the enabled YouTube channels and RMSO blog. Measure the fraction of new, traceable reports and the frequency of repeats. Use X only for additional alerts or corrections and Reddit only after approval.
 5. **Expand geography:** ASO originals and AYR with separate provenance and terminology. Use aggregate maps for source recovery and overlap checks.
 
 For every archive, record the oldest/newest covered item, expected/discovered/fetched/failed counts, exclusions, pagination coverage, duplicate candidates and missing fields. “All public items in this dated snapshot” is a testable completeness claim; “all sightings” is not.

@@ -144,8 +144,8 @@ def gate(source, env, allow_paid_x=False):
 
 
 class Client:
-    def __init__(self, budget=4, interval=1.0):
-        self.budget = budget
+    def __init__(self, budget=None, interval=1.0):
+        self.budget = 4 if budget is None else budget
         self.calls = 0
         self.interval = max(1.0, interval)
         self.last_call = None
@@ -600,7 +600,8 @@ def parser():
     value.add_argument("--allow-paid-x", action="store_true")
     value.add_argument("--max-pages", type=int, default=1)
     value.add_argument("--max-items", type=int, default=None)
-    value.add_argument("--request-budget", type=int, default=4)
+    value.add_argument("--request-budget", type=int,
+                       help="Maximum HTTP requests (1-30). Defaults to one per selected public feed, or four for API runs.")
     value.add_argument("--interval", type=float, default=1.0)
     value.add_argument("--retention-hours", type=float, default=24)
     return value
@@ -609,7 +610,7 @@ def parser():
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
-        if not 1 <= args.max_pages <= 10 or not 1 <= args.request_budget <= 30:
+        if not 1 <= args.max_pages <= 10 or (args.request_budget is not None and not 1 <= args.request_budget <= 30):
             raise IngestError("Use max-pages 1-10 and request-budget 1-30.")
         if not math.isfinite(args.interval) or not math.isfinite(args.retention_hours) or args.interval < 1 or not 0 < args.retention_hours <= 24:
             raise IngestError("Use interval >=1 second and retention-hours >0 and <=24.")
@@ -625,7 +626,8 @@ def main(argv=None):
             platform = "youtube" if args.watch_youtube else "web"
             feeds = [source for source in chosen if source["platform"] == platform and
                      is_feed(source) and source.get("enabled") is True]
-            if not feeds or len(feeds) > args.request_budget:
+            budget = args.request_budget if args.request_budget is not None else min(len(feeds), 30)
+            if not feeds or len(feeds) > budget:
                 raise IngestError("No matching enabled feeds or request budget too small for all selected feeds.")
             for source in feeds:
                 gate(source, {})
@@ -633,7 +635,7 @@ def main(argv=None):
             if len({s[identity_key] for s in feeds}) != len(feeds):
                 raise IngestError("Duplicate publisher ID in enabled feeds.")
             args.max_items = args.max_items or 50
-            client = Client(args.request_budget, args.interval)
+            client = Client(budget, args.interval)
             results = []
             for source in feeds:
                 if client.throttled:

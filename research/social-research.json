@@ -2,7 +2,7 @@
   "reviewed_at": "2026-10-08",
   "scope": "X account discovery, report-focused Reddit sources, and official API access requirements. No API credentials used, bulk ingestion, or account access performed.",
   "conclusion": "Prefer publisher reports and episode pages as the durable source. X can alert to new reports, but is usually a mirror and often mixed with promotion. Reddit can add otherwise unpublished witness accounts, but production research ingestion needs platform approval and deletion-aware storage.",
-  "verification_limit": "X profile and status URLs returned empty pages or fetch errors in this browsing environment. Publisher-owned pages verify five account handles, not their present timeline activity. No X account is production-enabled by this research alone. Resolve numeric account IDs and inspect a bounded authenticated sample before activation. A historical publisher link for the sixth account, RMSO, leaves current ownership unverified.",
+  "verification_limit": "X profile and status URLs returned empty pages or fetch errors in this browsing environment. Publisher-owned pages link six handles. Current activity is unverified. The historical RMSO link leaves current ownership unconfirmed. No X API access is enabled.",
   "sources": [
     {
       "id": "x-bfro-updates",
@@ -129,6 +129,24 @@
       ],
       "publisher_group": "rmso",
       "identity_note": "The April 2018 publisher post 10 Million Views! links both twitter.com/RMSOBigfoot and its YouTube channel ID."
+    },
+    {
+      "id": "x-thinkerthunker",
+      "name": "ThinkerThunker",
+      "kind": "x_account",
+      "handle": "ThinkerThunker",
+      "url": "https://x.com/ThinkerThunker",
+      "publisher_group": "thinkerthunker",
+      "priority": "secondary_discovery",
+      "acquisition_status": "researched_not_ingested",
+      "last_checked": "2026-12-29",
+      "last_scraped": null,
+      "latest_x_post_verified": null,
+      "identity_status": "publisher_linked_handle",
+      "identity_evidence": "https://www.youtube.com/@ThinkerThunker",
+      "identity_note": "The channel's public social links include https://twitter.com/ThinkerThunker.",
+      "usefulness": "Check public search results for original leads, analysis updates and corrections. Verify attribution before reporting.",
+      "completeness": "Search results are partial. No X timeline or API reads."
     },
     {
       "id": "reddit-bigfoot",

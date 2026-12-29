@@ -102,6 +102,30 @@
       "activation_note": "Fred Roehl's channel. Distinguish individual accounts from compilations and commentary."
     },
     {
+      "id": "youtube_thinkerthunker",
+      "name": "ThinkerThunker",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "ThinkerThunker",
+      "channel_id": "UCO1tABYyf7OHwv5hNIyckzQ",
+      "publisher_group": "thinkerthunker",
+      "publisher_url": "https://thethinkerthunker.substack.com/",
+      "activation_note": "Trace footage and sound analyses to their original sources. Check for repeats on The Whoop Project and in the newsletter."
+    },
+    {
+      "id": "youtube_the_whoop_project",
+      "name": "The Whoop Project",
+      "platform": "youtube",
+      "enabled": true,
+      "transport": "atom",
+      "handle": "TheWhoopProject",
+      "channel_id": "UC_2IwGWNLONpSnRWOrQXteg",
+      "publisher_group": "thinkerthunker",
+      "publisher_url": "https://linktr.ee/thinkerthunker",
+      "activation_note": "ThinkerThunker's companion channel. Separate submitted sound reports from analysis and check for reused recordings."
+    },
+    {
       "id": "web_rmso",
       "name": "Rocky Mountain Sasquatch Organization blog",
       "platform": "web",
@@ -163,6 +187,16 @@
       "identity_status": "historical_publisher_link_current_ownership_unverified",
       "identity_evidence": "https://rmsobigfoot.blogspot.com/2018/04/",
       "activation_note": "RMSO linked this handle in 2018. Verify present ownership, report yield and spending limits before enabling paid reads."
+    },
+    {
+      "id": "x-thinkerthunker",
+      "name": "ThinkerThunker",
+      "platform": "x",
+      "enabled": false,
+      "handle": "ThinkerThunker",
+      "publisher_group": "thinkerthunker",
+      "identity_evidence": "https://www.youtube.com/@ThinkerThunker",
+      "activation_note": "Publisher-linked handle for public search only. Check attribution and cross-posts. Keep paid reads off."
     },
     {
       "id": "reddit-bigfoot",

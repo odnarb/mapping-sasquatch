@@ -2,7 +2,7 @@
 
 Use public feeds to discover recent uploads and blog posts for review. These leads stay separate from the reviewed collections, map and personal reports. The [source register](data-sources.md) tracks coverage.
 
-## Watch the four publishers
+## Watch the publishers
 
 Each command runs once from the repository root. No login or API key is needed. The first line purges expired entries locally. The next two lines perform independent network checks. Run each even if the other has failed.
 
@@ -12,7 +12,7 @@ python -B scripts/ingest_sources.py --watch-youtube
 python -B scripts/ingest_sources.py --watch-publishers
 ```
 
-The December 12, 2026 baseline read five feeds. These are publication windows and do not establish dates of encounters.
+The watch checks six YouTube channels and the RMSO blog. The initial December 12, 2026 baseline covered the five feeds below. Publication times do not establish encounter dates.
 
 | Publisher | Source ID | Items in baseline | Latest publication (UTC) |
 | --- | --- | ---: | --- |
@@ -23,6 +23,12 @@ The December 12, 2026 baseline read five feeds. These are publication windows an
 | [RMSO blog](https://rmsobigfoot.blogspot.com/feeds/posts/default) | `web_rmso` | 25 | Dec 11 |
 
 The 60 video IDs were distinct and 55 entries supplied descriptions. [Subarctic’s own latest page](https://subarcticalaskasasquatch.com/) listed the same newest episode but advertised no alternate syndication feed when checked. Check that site manually for additional context. These commands do not crawl article bodies, download media, or access X or Reddit.
+
+### ThinkerThunker
+
+On December 29, 2026 at 00:47 UTC, the first check of [ThinkerThunker](https://www.youtube.com/@ThinkerThunker) (`youtube_thinkerthunker`) and [The Whoop Project](https://www.youtube.com/@TheWhoopProject) (`youtube_the_whoop_project`) established separate baselines of 15 uploads each. None triggered a new-item alert. The newest uploads in those windows were published December 11 and 19, respectively.
+
+Both channels belong to [one publisher](https://linktr.ee/thinkerthunker). Review substantial analysis updates, new recording leads and corrections. Trace each back to the original source when possible. A new analysis of old footage can change the interpretation without adding an encounter.
 
 ### Browsing recent links
 
@@ -40,11 +46,12 @@ requires running the commands above or configuring a separate schedule.
 3. Compare new items with earlier links and the [publisher review](data-sources.md#publisher-review). Record a short decision and canonical link for leads worth following. Keep the expiring cache, original descriptions and any private notes out of Git.
 4. To update the documentation snapshot, run `python -B scripts/update_source_registry.py` and then the same command with `--check`. Inspect the changes in `docs/source-activity.md` and `config/source-registry.json`. The scheduled watch only updates local caches.
 
-The device watch also checks publicly indexed X results and the Subarctic Alaska Sasquatch website daily. Search coverage is partial. Verify current ownership through the publisher before attributing any post. The public checks require no paid X access. The historical RMSO handle remains unconfirmed.
+The device watch also checks publicly indexed X results, the Subarctic Alaska Sasquatch website and [ThinkerThunker’s newsletter archive](https://thethinkerthunker.substack.com/archive) daily. Search coverage is partial. Verify current ownership through the publisher before attributing a post. The public checks require no paid X access. The historical RMSO handle remains unconfirmed.
 
 ### Interpreting a poll
 
-- `--watch-youtube` selects enabled YouTube Atom sources only. `--watch-publishers` checks the pinned RMSO blog feed only. Add `--source youtube_rmso` to the first command to limit it to one channel. Plain `python -B scripts/ingest_sources.py` shows the plan without network or storage access.
+- `--watch-youtube` selects enabled YouTube Atom sources only. `--watch-publishers` checks the pinned RMSO blog feed only. Add `--source youtube_thinkerthunker` to the YouTube command to limit it to the main channel. Plain `python -B scripts/ingest_sources.py` shows the plan without network or storage access.
+- A public watch budgets one request per selected feed, up to 30. An explicit `--request-budget` below the selected count stops the run before it makes a request. API runs retain their four-request default.
 - [YouTube’s Atom format](https://developers.google.com/youtube/data/guides/push_notifications) carries a channel ID and video ID. The reader checks each entry’s publisher, ignores embedded links and constructs the public watch URL from the video ID. For Blogger it verifies the blog ID and article permalink domain, keeping titles and links without article bodies.
 - Check each result’s `status`. A nonzero exit indicates a failure or skipped feed. Successful feeds still update when another publisher fails. A rate limit stops further requests in that batch. No automatic retries occur.
 - A source’s first success sets `coverage.baseline` to true. Subsequent results show newly encountered IDs under `coverage.new_video_ids` or `coverage.new_post_ids`. Look them up in that source’s `records.json`. Process the result before the next poll replaces it. Editing a title on the same ID updates the cache without creating another alert. A small cursor holds the last 100 distinct IDs per feed across cache expiry. IDs that drop out of that history can reappear.
