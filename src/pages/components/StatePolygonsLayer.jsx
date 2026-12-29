@@ -16,7 +16,7 @@ export default function StatePolygonsLayer({ StatePolygonsMap, activeState, onTo
         return polys.map((poly) => (poly[0] || []).map(([lng, lat]) => ({ lat, lng })));
     }
 
-    // Build polygons once (on mount)
+    // Rebuild polygons when the map or its input bindings change.
     useEffect(() => {
         if (!map || !window.google) return;
 
@@ -25,7 +25,7 @@ export default function StatePolygonsLayer({ StatePolygonsMap, activeState, onTo
         for (const [abbrev, coords] of Object.entries(StatePolygonsMap)) {
             const rings = toPolygonPaths(coords);
             const polyObjs = rings.map((path) => {
-                const poly = new google.maps.Polygon({
+                const poly = new window.google.maps.Polygon({
                     paths: path,
                     strokeOpacity: 0.3,
                     strokeWeight: 1,
@@ -51,7 +51,7 @@ export default function StatePolygonsLayer({ StatePolygonsMap, activeState, onTo
                 arr.forEach((p) => p.setMap(null));
             }
         };
-    }, [map, onToggleState]);
+    }, [map, onToggleState, setSelectedMarkerId, StatePolygonsMap]);
 
     // Style update when activeState changes
     useEffect(() => {

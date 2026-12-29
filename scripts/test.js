@@ -5,7 +5,7 @@ import fs from 'fs'
 
 const videoId = 'U0iUUIAu_-Q'
 
-async function getVideoTranscriptFromService(){
+export async function getVideoTranscriptFromService(){
 
   const res = await fetch("https://www.youtube-transcript.io/api/transcripts", {
     method: "POST",

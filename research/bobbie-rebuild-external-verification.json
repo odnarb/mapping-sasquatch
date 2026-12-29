@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-10-08",
+  "checks": [
+    {
+      "id": "boley-literary-source",
+      "local_source": "data/references/The-de-facto-Sasquatch-Behaviors-PART-1.pdf",
+      "physical_pages": [148, 154],
+      "finding": "The Boley passage's cited source is a work of historical fiction. Preserve it as a fictional example, excluded when selecting witness reports.",
+      "publisher_evidence": [
+        {
+          "publisher": "Scholastic",
+          "url": "https://www.scholastic.com/internationalsales/sts/61311sts/June_2012_New_Release_Update.pdf",
+          "physical_page": 15,
+          "supports": "Publisher classifies Into No Man's Land / The Journal of Patrick Seamus Flaherty by Ellen Emerson White as juvenile historical fiction.",
+          "short_quote": "Juvenile Fiction / Historical"
+        },
+        {
+          "publisher": "Scholastic",
+          "url": "https://www.scholastic.com/content/dam/teachers/lesson-plans/migrated-featured-files/fallen-angels-sunrise-over-fallujah-dg.pdf",
+          "physical_page": 5,
+          "supports": "Publisher teaching guide identifies the cited Patrick Seamus Flaherty book as a fictional diary.",
+          "short_quote": "fictional diary"
+        }
+      ],
+      "scope": "Verification of the explicitly cited book's genre, not a truth assessment of the collection's other reports. The entire external novel was not acquired or compared line by line."
+    }
+  ]
+}

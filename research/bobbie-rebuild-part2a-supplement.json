@@ -1,0 +1,3047 @@
+{
+  "schema_version": 1,
+  "shard": "part2a",
+  "reviewed_on": "2026-10-08",
+  "source_units_sha256": "d8d53cc90a8abc94f8f69566dca880bcb210f4e2d66fcc2554006112f71a2068",
+  "review_method": "Manually read every paragraph from p2-0171-003 through final unit p2-0198-006; separated specific accounts within multi-account paragraphs, report/publication dates and event geography. Visually rendered and reviewed physical page179, the only image-bearing page in this range; its image is a decorative logo. Independent offline schema/evidence/span/overlap checks applied. This is a source-account inventory, not verified or globally unique incidents.",
+  "accounts": [
+    {
+      "key": "supplement-adams-trailer-rocking",
+      "title": "Retired hunter reports trailer rocking and prolonged scream",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0171-004",
+          "end": "p2-0172-002"
+        }
+      ],
+      "event_date": {
+        "text": "October 5th, 2009",
+        "year": 2009,
+        "month": 10,
+        "day": 5,
+        "year_end": null,
+        "precision": "day",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0172-002",
+            "quote": "October 5th, 2009"
+          }
+        ]
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "2009 submission",
+          "evidence": [
+            {
+              "unit": "p2-0171-004",
+              "quote": "In 2009"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Adams County, Idaho identifies the witness, not expressly the campsite; event location left unknown."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-whale-pass-screams",
+      "title": "Whale Pass hunter reports frightening nighttime screams",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0172-005",
+          "end": "p2-0173-002"
+        }
+      ],
+      "event_date": {
+        "text": "20-years ago",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Relative to undated testimony",
+        "evidence": [
+          {
+            "unit": "p2-0173-002",
+            "quote": "20-years ago"
+          }
+        ]
+      },
+      "location": {
+        "text": "several miles from the Whale Pass area in Alaska",
+        "country": "United States",
+        "state_province": "Alaska",
+        "county": null,
+        "locality": "Whale Pass area",
+        "evidence": [
+          {
+            "unit": "p2-0172-005",
+            "quote": "several miles from the Whale Pass area in Alaska"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "No creature seen; cause of sounds unidentified. Houston is later residence."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-white-doris-screams",
+      "title": "Joel White and companions hear repeated lake-side screams",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0173-004",
+          "end": "p2-0173-006",
+          "end_char": 336
+        }
+      ],
+      "event_date": {
+        "text": "in 1984",
+        "year": 1984,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0173-004",
+            "quote": "in 1984"
+          }
+        ]
+      },
+      "location": {
+        "text": "Doris Lake near Mono Hot Springs; source says El Dorado County, California",
+        "country": "United States",
+        "state_province": "California",
+        "county": "El Dorado",
+        "locality": "Doris Lake / Mono Hot Springs",
+        "evidence": [
+          {
+            "unit": "p2-0173-004",
+            "quote": "El Dorado County, California"
+          },
+          {
+            "unit": "p2-0173-005",
+            "quote": "Doris Lake"
+          },
+          {
+            "unit": "p2-0173-005",
+            "quote": "Mono Hot Springs Resort"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Source county and named lake/resort may be inconsistent; preserved without external geographic correction."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-mono-horseback-friend",
+      "title": "Resort worker reportedly sees figure from horseback",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0173-006",
+          "end": "p2-0173-006",
+          "start_char": 336
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Mono Hot Springs",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "Mono Hot Springs backcountry",
+        "evidence": [
+          {
+            "unit": "p2-0173-006",
+            "quote": "Mono Hot Springs"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Separate undated secondhand observation by sister's friend; not the1984 scream event."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-george-crows",
+      "title": "Daniel George hears crashing and answering screams as crows circle",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0174-001",
+          "end": "p2-0174-004"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "No explicit event date or geographic location in this passage."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-gnats-child-watch",
+      "title": "Informant reports gnats around figure watching children",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0174-005",
+          "end": "p2-0174-005",
+          "start_char": 299,
+          "end_char": 570
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "Brief unnamed informant account embedded in commentary; no place or date stated."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-alaska-highway-gnats",
+      "title": "Couple reports insect swarm above roadside figure",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0174-005",
+          "end": "p2-0174-005",
+          "start_char": 613
+        }
+      ],
+      "event_date": {
+        "text": "1994",
+        "year": 1994,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0174-005",
+            "quote": "1994"
+          }
+        ]
+      },
+      "location": {
+        "text": "Alaskan Hwy",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "Alaskan Highway",
+        "evidence": [
+          {
+            "unit": "p2-0174-005",
+            "quote": "Alaskan Hwy"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Highway name is not evidence that event occurred in Alaska."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-allen-sycamore",
+      "title": "Kris Allen family watches figure in sycamore tree",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0175-002",
+          "end": "p2-0175-003"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "West Virginia",
+        "country": "United States",
+        "state_province": "West Virginia",
+        "county": null,
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0175-003",
+            "quote": "West Virginia"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Includes first sighting and subsequent rock throwing; not all eight reported sightings are individually described. Texas birthplace excluded from event geography."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-allen-bark",
+      "title": "Kris Allen family watches three figures stripping bark",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0175-004",
+          "end": "p2-0175-006"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "Location not assigned from previous West Virginia episode; no explicit date."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-petersen-roadcut",
+      "title": "David Petersen reports upright figure on Colorado road-cut",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0176-003",
+          "end": "p2-0176-004"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "southern Colorado",
+        "country": "United States",
+        "state_province": "Colorado",
+        "county": null,
+        "locality": "southern Colorado",
+        "evidence": [
+          {
+            "unit": "p2-0176-004",
+            "quote": "southern Colorado"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "Bugle Magazine November/December2002",
+          "evidence": [
+            {
+              "unit": "p2-0176-003",
+              "quote": "November/December 2002"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-charleston-boys",
+      "title": "Tommy and Raff report tree-like moving figure with face",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0176-006",
+          "end": "p2-0177-001"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Clark County, Nevada",
+        "country": "United States",
+        "state_province": "Nevada",
+        "county": "Clark",
+        "locality": "Mt. Charleston Lodge / Old Park Road–Aspen Circle",
+        "evidence": [
+          {
+            "unit": "p2-0176-006",
+            "quote": "Clark County, Nevada"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "2008 school-computer email",
+          "evidence": [
+            {
+              "unit": "p2-0177-001",
+              "quote": "in 2008"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "No follow-up response received per author."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-taylor-eufaula",
+      "title": "Stewart Taylor reports group swaying near Lake Eufaula",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0177-005",
+          "end": "p2-0178-002"
+        }
+      ],
+      "event_date": {
+        "text": "April 16, 2011",
+        "year": 2011,
+        "month": 4,
+        "day": 16,
+        "year_end": null,
+        "precision": "day",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0177-006",
+            "quote": "April 16, 2011"
+          }
+        ]
+      },
+      "location": {
+        "text": "Lake Eufaula, Oklahoma",
+        "country": "United States",
+        "state_province": "Oklahoma",
+        "county": null,
+        "locality": "Lake Eufaula",
+        "evidence": [
+          {
+            "unit": "p2-0177-006",
+            "quote": "Lake Eufaula, Oklahoma"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "May22,2011 email",
+          "evidence": [
+            {
+              "unit": "p2-0177-005",
+              "quote": "May 22, 2011"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-rawicz-swaying",
+      "title": "Rawicz party reports creatures blocking mountain passage",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0178-003",
+          "end": "p2-0178-003",
+          "end_char": 280
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "Source labels book1942; not normalized as event date",
+          "evidence": [
+            {
+              "unit": "p2-0178-003",
+              "quote": "1942 book"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Brief retelling; no event location provided in this passage. Bibliographic year retained as stated, not externally verified."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-fantalh-rock",
+      "title": "Debra Fantalh reports swaying figure throwing rock at her",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0178-005",
+          "end": "p2-0179-001"
+        }
+      ],
+      "event_date": {
+        "text": "2002 chance encounter",
+        "year": 2002,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0178-005",
+            "quote": "2002 chance encounter"
+          }
+        ]
+      },
+      "location": {
+        "text": "Taney County, Missouri",
+        "country": "United States",
+        "state_province": "Missouri",
+        "county": "Taney",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0178-005",
+            "quote": "Taney County, Missouri"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-westin-trash-grab",
+      "title": "Westin reports trash raider and figure restraining his shooting arm",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0179-003",
+          "end": "p2-0180-002"
+        },
+        {
+          "start": "p2-0180-004",
+          "end": "p2-0180-004"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Le Flore County , Oklahoma",
+        "country": "United States",
+        "state_province": "Oklahoma",
+        "county": "Le Flore",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0180-004",
+            "quote": "Le Flore County , Oklahoma"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "April19,2001 attribution/submission",
+          "evidence": [
+            {
+              "unit": "p2-0180-002",
+              "quote": "April 19, 2001"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Opening wording could imply April19 as event date, but continuation calls this report receipt; exact encounter date not established. Author expresses reservations and cannot recontact witness. Television-premiere detail preserved without external chronology correction."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-westin-neighbor-pets",
+      "title": "Westin relays neighbor break-in with missing dog and drowned cat",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0180-003",
+          "end": "p2-0180-003"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "rural southeastern Oklahoma",
+        "country": "United States",
+        "state_province": "Oklahoma",
+        "county": null,
+        "locality": "southeastern Oklahoma rural community",
+        "evidence": [
+          {
+            "unit": "p2-0179-003",
+            "quote": "rural southeastern Oklahoma"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Related community account, separate from Westin's trash encounter. No creature directly observed during damage or pet loss."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-phil-mcintosh-assault",
+      "title": "Phil B reports being thrown during morning woodland walk",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0181-003",
+          "end": "p2-0181-003"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "McIntosh County, Oklahoma",
+        "country": "United States",
+        "state_province": "Oklahoma",
+        "county": "McIntosh",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0181-003",
+            "quote": "McIntosh County, Oklahoma"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "September21,2011 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0181-003",
+              "quote": "September 21, 2011"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Attribution date distinct from encounter date; author later refers to this as a recent2011 report."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-gallipolis-carriage",
+      "title": "Newspaper alleges hairy wild man attacked father and daughter",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0182-002",
+          "end": "p2-0182-003"
+        }
+      ],
+      "event_date": {
+        "text": "a few days ago",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Relative to newspaper publication January26,1869",
+        "evidence": [
+          {
+            "unit": "p2-0182-003",
+            "quote": "a few days ago"
+          }
+        ]
+      },
+      "location": {
+        "text": "Gallipolis, Ohio",
+        "country": "United States",
+        "state_province": "Ohio",
+        "county": null,
+        "locality": "woods near Gallipolis",
+        "evidence": [
+          {
+            "unit": "p2-0182-003",
+            "quote": "Gallipolis, Ohio"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "Hillsdale Standard January26,1869",
+          "evidence": [
+            {
+              "unit": "p2-0182-002",
+              "quote": "Tuesday January 26, 1869"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-mike-king-roots",
+      "title": "Mike King reportedly watches figure washing roots and vegetables",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0183-002",
+          "end": "p2-0183-002",
+          "end_char": 859
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Campbell River on Vancouver Island, British Columbia",
+        "country": "Canada",
+        "state_province": "British Columbia",
+        "county": null,
+        "locality": "Campbell River, Vancouver Island",
+        "evidence": [
+          {
+            "unit": "p2-0183-002",
+            "quote": "Campbell River on Vancouver Island, British Columbia"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-solunac-horn",
+      "title": "Four hunters report wild man running through undergrowth",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0183-003",
+          "end": "p2-0183-003"
+        }
+      ],
+      "event_date": {
+        "text": "December of 1904",
+        "year": 1904,
+        "month": 12,
+        "day": null,
+        "year_end": null,
+        "precision": "month",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0183-003",
+            "quote": "December of 1904"
+          }
+        ]
+      },
+      "location": {
+        "text": "near Horn Lake",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "Horn Lake",
+        "evidence": [
+          {
+            "unit": "p2-0183-003",
+            "quote": "near Horn Lake"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Qualicum is hunters' origin; no province assigned from newspaper publication location."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-gibbs-flagstones",
+      "title": "Gibbs reports34 heavy stones arranged in masonry-yard aisle",
+      "account_type": "evidence_only",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0183-008",
+          "end": "p2-0184-003"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Southern California",
+        "country": "United States",
+        "state_province": "California",
+        "county": null,
+        "locality": "stone masonry yard in Southern California",
+        "evidence": [
+          {
+            "unit": "p2-0184-001",
+            "quote": "Southern California"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "No creature observed; source attribution of stone arrangement is speculative. Nearby fruit-stripping claims are generic context."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-ontario-rabbit-rock",
+      "title": "Brief account alleges projectile thrown at fleeing snowshoe rabbit",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0184-005",
+          "end": "p2-0184-005",
+          "end_char": 171
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "eastern Ontario",
+        "country": "Canada",
+        "state_province": "Ontario",
+        "county": null,
+        "locality": "eastern Ontario",
+        "evidence": [
+          {
+            "unit": "p2-0184-005",
+            "quote": "eastern Ontario"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-boulder-trailwalker",
+      "title": "Trail walker reportedly threatened by pushed or lobbed boulder",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0184-005",
+          "end": "p2-0184-005",
+          "start_char": 171,
+          "end_char": 344
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "Brief specific case; no explicit date/place or identified thrower."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-thompsons-prospector-reference",
+      "title": "Thompson's Flat prospector mentioned as target of rocks",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0185-001",
+          "end": "p2-0185-001"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Thompson’s Flat, Oregon",
+        "country": "United States",
+        "state_province": "Oregon",
+        "county": null,
+        "locality": "Thompson's Flat",
+        "evidence": [
+          {
+            "unit": "p2-0185-001",
+            "quote": "Thompson’s Flat, Oregon"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Very brief reference in ongoing rock-throwing discussion; candidate retelling of other prospector account, no automatic merge."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-dodson-donk-visits",
+      "title": "Dodson family describes recurring visits by named Donks",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0185-003",
+          "end": "p2-0185-004"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Kentucky",
+        "country": "United States",
+        "state_province": "Kentucky",
+        "county": null,
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0185-003",
+            "quote": "Kentucky"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Recurring familiarity/background separate from infant rescue and sprinkler/laundry claims."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-dodson-infant-rescue",
+      "title": "Dodson family alleges two Donks rescued infant from dog",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0185-005",
+          "end": "p2-0185-005"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Kentucky",
+        "country": "United States",
+        "state_province": "Kentucky",
+        "county": null,
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0185-003",
+            "quote": "Kentucky"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "Bessie Dodson Story1988 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0185-005",
+              "quote": "The Bessie Dodson Story 1988"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "1988 labels story attribution; encounter date not separately established."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-dodson-laundry-sprinklers",
+      "title": "Dodson letters describe laundry interest and sprinkler play",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0185-006",
+          "end": "p2-0185-006",
+          "end_char": 246
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Kentucky",
+        "country": "United States",
+        "state_province": "Kentucky",
+        "county": null,
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0185-003",
+            "quote": "Kentucky"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-chehalis-giants-tradition",
+      "title": "Chehalis/Harrison Lake tradition of surviving giants",
+      "account_type": "traditional",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0185-007",
+          "end": "p2-0186-001"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Harrison Lake, B.C.",
+        "country": "Canada",
+        "state_province": "British Columbia",
+        "county": null,
+        "locality": "Harrison Lake / Morris Mountain",
+        "evidence": [
+          {
+            "unit": "p2-0185-007",
+            "quote": "Harrison Lake, B.C."
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Traditional origin story and generalized attributed behaviors, not independently enumerated modern sightings."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-river-road-salt",
+      "title": "RV couple reports figure taking salt shaker and sausage",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0186-003",
+          "end": "p2-0186-003"
+        }
+      ],
+      "event_date": {
+        "text": "August 2007",
+        "year": 2007,
+        "month": 8,
+        "day": null,
+        "year_end": null,
+        "precision": "month",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0186-003",
+            "quote": "August 2007"
+          }
+        ]
+      },
+      "location": {
+        "text": "Sonoma County, California",
+        "country": "United States",
+        "state_province": "California",
+        "county": "Sonoma",
+        "locality": "River Road near River Bend Resort Campground",
+        "evidence": [
+          {
+            "unit": "p2-0186-003",
+            "quote": "Sonoma County, California"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "February2,2008 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0186-003",
+              "quote": "February 2, 2008"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-selzer-sandwich-cone",
+      "title": "Leo Selzer finds sandwich replaced by large fir cone",
+      "account_type": "first_person",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0186-004",
+          "end": "p2-0187-001"
+        }
+      ],
+      "event_date": {
+        "text": "around1979 or1980",
+        "year": 1979,
+        "month": null,
+        "day": null,
+        "year_end": 1980,
+        "precision": "alternative_years",
+        "qualifier": "Witness uncertain which year",
+        "evidence": [
+          {
+            "unit": "p2-0187-001",
+            "quote": "around 1979 or 1980"
+          }
+        ]
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "No creature seen; no event location stated."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-fornier-salmon",
+      "title": "Fornier recalls mother and grandfather giving salmon to pair",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0187-002",
+          "end": "p2-0188-001"
+        }
+      ],
+      "event_date": {
+        "text": "more than 50 years",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "More than50 years before2003 telling; no exact year calculated",
+        "evidence": [
+          {
+            "unit": "p2-0188-001",
+            "quote": "more than 50 years"
+          }
+        ]
+      },
+      "location": {
+        "text": "Pacific County, Washington State",
+        "country": "United States",
+        "state_province": "Washington",
+        "county": "Pacific",
+        "locality": "Willapa River near Raymond",
+        "evidence": [
+          {
+            "unit": "p2-0187-002",
+            "quote": "Pacific County, Washington State"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "Stephen Fornier2003 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0188-001",
+              "quote": "Stephen Fornier 2003"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-woodburn-stream",
+      "title": "Woodburn report describes horse-tender meeting figure at stream",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0188-005",
+          "end": "p2-0188-005"
+        }
+      ],
+      "event_date": {
+        "text": "September 27, 2011",
+        "year": 2011,
+        "month": 9,
+        "day": 27,
+        "year_end": null,
+        "precision": "day",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0188-005",
+            "quote": "September 27, 2011"
+          }
+        ]
+      },
+      "location": {
+        "text": "Ouachita Mountains in Arkansas",
+        "country": "United States",
+        "state_province": "Arkansas",
+        "county": null,
+        "locality": "Ouachita Mountains",
+        "evidence": [
+          {
+            "unit": "p2-0188-005",
+            "quote": "Ouachita Mountains in Arkansas"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "North Carolina identifies reporter residence; text alternates friend and Mrs.Woodburn as observer. Ambiguity retained."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-woodburn-grain",
+      "title": "Woodburn reports family taking grain and throwing gravel",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0188-006",
+          "end": "p2-0188-007",
+          "end_char": 136
+        }
+      ],
+      "event_date": {
+        "text": "A week later",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "One week after September27,2011 account; exact date not asserted",
+        "evidence": [
+          {
+            "unit": "p2-0188-006",
+            "quote": "A week later"
+          }
+        ]
+      },
+      "location": {
+        "text": "Ouachita Mountains in Arkansas",
+        "country": "United States",
+        "state_province": "Arkansas",
+        "county": null,
+        "locality": "Ouachita Mountains",
+        "evidence": [
+          {
+            "unit": "p2-0188-005",
+            "quote": "Ouachita Mountains in Arkansas"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Separate subsequent episode; generic barn/cabin and boar-remains claims retained as context."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-benear-paron-lineman",
+      "title": "Benear relays lineman's rocks and roadside figure encounter",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0189-003",
+          "end": "p2-0189-004"
+        }
+      ],
+      "event_date": {
+        "text": "Tuesday night",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "weekday",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0189-004",
+            "quote": "Tuesday night"
+          }
+        ]
+      },
+      "location": {
+        "text": "near Paron, Arkansas",
+        "country": "United States",
+        "state_province": "Arkansas",
+        "county": null,
+        "locality": "west of Little Rock near Paron / Saline County line",
+        "evidence": [
+          {
+            "unit": "p2-0189-004",
+            "quote": "near Paron, Arkansas"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "2005 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0189-004",
+              "quote": "D. Benear 2005"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Multi-step hearsay: Benear, neighbor, coworker. Event county not inferred from nearby county line."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-chesterfield-skaters",
+      "title": "Newspaper alleges club-bearing figure threatened skaters",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0189-006",
+          "end": "p2-0190-003",
+          "end_char": 135
+        }
+      ],
+      "event_date": {
+        "text": "January14,1902",
+        "year": 1902,
+        "month": 1,
+        "day": 14,
+        "year_end": null,
+        "precision": "day",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0190-002",
+            "quote": "January 14"
+          },
+          {
+            "unit": "p2-0189-008",
+            "quote": "January 27, 1902"
+          }
+        ]
+      },
+      "location": {
+        "text": "Chesterfield, located in an isolated portion of Bannock County, Idaho",
+        "country": "United States",
+        "state_province": "Idaho",
+        "county": "Bannock",
+        "locality": "Pointneuf River near John Gooch's Ranch, Chesterfield",
+        "evidence": [
+          {
+            "unit": "p2-0189-008",
+            "quote": "Chesterfield, located in an isolated portion of Bannock County, Idaho"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "February1,1902 Columbia Chronicle",
+          "evidence": [
+            {
+              "unit": "p2-0189-006",
+              "quote": "February 1, 1902"
+            }
+          ]
+        },
+        {
+          "role": "report",
+          "text": "January27,1902 dateline",
+          "evidence": [
+            {
+              "unit": "p2-0189-008",
+              "quote": "January 27, 1902"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Pointneuf spelling as source. Salt Lake is dateline, not event location."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-chesterfield-stockmen-tracks",
+      "title": "Stockmen report similar tracks west of river",
+      "account_type": "evidence_only",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0190-003",
+          "end": "p2-0190-003",
+          "start_char": 135,
+          "end_char": 213
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Chesterfield, located in an isolated portion of Bannock County, Idaho",
+        "country": "United States",
+        "state_province": "Idaho",
+        "county": "Bannock",
+        "locality": "range west of Pointneuf River",
+        "evidence": [
+          {
+            "unit": "p2-0189-008",
+            "quote": "Chesterfield, located in an isolated portion of Bannock County, Idaho"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "February1,1902 article",
+          "evidence": [
+            {
+              "unit": "p2-0189-006",
+              "quote": "February 1, 1902"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Undated track reports separate from January14 skater event."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-tribune-club-rabbit",
+      "title": "Civil War-era newspaper story of figure with club and rabbit",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0190-004",
+          "end": "p2-0190-004",
+          "end_char": 253
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "1860s Civil War-era publication per author",
+          "evidence": [
+            {
+              "unit": "p2-0190-004",
+              "quote": "1860's Civil War era"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "New York Tribune is publication title, not event location; occurrence date not separately given."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-huntsville-garden",
+      "title": "Huntsville girl reports club-bearing figure at garden gate",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0190-005",
+          "end": "p2-0190-005"
+        }
+      ],
+      "event_date": {
+        "text": "1900 sighting",
+        "year": 1900,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0190-005",
+            "quote": "1900 sighting"
+          }
+        ]
+      },
+      "location": {
+        "text": "Huntsville, a small town half way between Waitsburg and Dayton, Washington State",
+        "country": "United States",
+        "state_province": "Washington",
+        "county": null,
+        "locality": "Huntsville / Blue Mountains",
+        "evidence": [
+          {
+            "unit": "p2-0190-005",
+            "quote": "Huntsville, a small town half way between Waitsburg and Dayton, Washington State"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-barone-touch-shots",
+      "title": "Tina Barone touches figure and David fires warning shot",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0190-007",
+          "end": "p2-0191-001",
+          "end_char": 358
+        }
+      ],
+      "event_date": {
+        "text": "in 1981",
+        "year": 1981,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0190-007",
+            "quote": "in 1981"
+          }
+        ]
+      },
+      "location": {
+        "text": "St. Clair County, Michigan",
+        "country": "United States",
+        "state_province": "Michigan",
+        "county": "St. Clair",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0191-001",
+            "quote": "St. Clair County, Michigan"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "Sheriff report November22,1981 as source states",
+          "evidence": [
+            {
+              "unit": "p2-0191-001",
+              "quote": "November 22, 1981"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": [
+        {
+          "key": "part2b/tina-barone-barn",
+          "relationship": "same_account_retelling",
+          "note": "Same sisters, barn touch, growl and departure; this telling additionally attributes a warning shot to cousin David. Later telling includes peripheral ongoing animal reactions."
+        }
+      ]
+    },
+    {
+      "key": "supplement-barone-damage",
+      "title": "Mrs.Barone reports earlier barn-door and feed damage",
+      "account_type": "evidence_only",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0191-001",
+          "end": "p2-0191-001",
+          "start_char": 358,
+          "end_char": 596
+        }
+      ],
+      "event_date": {
+        "text": "earlier that year",
+        "year": 1981,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Earlier than the1981 daughters' barn encounter",
+        "evidence": [
+          {
+            "unit": "p2-0191-001",
+            "quote": "earlier that year"
+          }
+        ]
+      },
+      "location": {
+        "text": "St. Clair County, Michigan",
+        "country": "United States",
+        "state_province": "Michigan",
+        "county": "St. Clair",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0191-001",
+            "quote": "St. Clair County, Michigan"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": [
+        {
+          "key": "part2b/barone-barn-damage",
+          "relationship": "same_account_retelling",
+          "note": "Same neighbor barn door and repeated fence/grain damage; later source passage specifies September1981."
+        }
+      ]
+    },
+    {
+      "key": "supplement-barone-animal-reactions",
+      "title": "Barone family reports repeated dog and livestock alarms",
+      "account_type": "evidence_only",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0191-001",
+          "end": "p2-0191-001",
+          "start_char": 596,
+          "end_char": 729
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "St. Clair County, Michigan",
+        "country": "United States",
+        "state_province": "Michigan",
+        "county": "St. Clair",
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0191-001",
+            "quote": "St. Clair County, Michigan"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": [
+        {
+          "key": "part2b/tina-barone-barn",
+          "relationship": "overlapping_account_series",
+          "note": "Repeated animal alarms occur as a peripheral paragraph in later barn retelling; this series is not equated to the single touch encounter."
+        }
+      ]
+    },
+    {
+      "key": "supplement-cheng-truck-twins",
+      "title": "Cheng relays log truck blocked by adult retrieving two young",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0191-004",
+          "end": "p2-0191-004"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "narrow logging road",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "logging road",
+        "evidence": [
+          {
+            "unit": "p2-0191-004",
+            "quote": "narrow road"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "James R.Cheng2007 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0191-004",
+              "quote": "James R. Cheng 2007"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "B.C. labels the hauler and surrounding logging discussion; province remains unassigned because exact event location is not independently explicit.",
+        "2007 Kenworth is truck model year; no occurrence year assigned. Cheng's Washington/California residences are not event geography."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-bringsli-logs",
+      "title": "Two Doukhobor loggers report logs dumped from truck",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0191-005",
+          "end": "p2-0192-001"
+        }
+      ],
+      "event_date": {
+        "text": "early 1960",
+        "year": 1960,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "decade",
+        "qualifier": "early1960s",
+        "evidence": [
+          {
+            "unit": "p2-0191-005",
+            "quote": "early 1960"
+          }
+        ]
+      },
+      "location": {
+        "text": "Kokanee Glacier Road near Nelson, B.C.",
+        "country": "Canada",
+        "state_province": "British Columbia",
+        "county": null,
+        "locality": "Kokanee Glacier Road near Nelson",
+        "evidence": [
+          {
+            "unit": "p2-0192-001",
+            "quote": "Kokanee Glacier Road near Nelson, B.C."
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-detroit-lake-cooler",
+      "title": "Girl reportedly catches female figure taking meat from cooler",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0192-003",
+          "end": "p2-0192-004",
+          "end_char": 508
+        }
+      ],
+      "event_date": {
+        "text": "already twenty years old",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Approximately20 years before late1990s telling; exact year unknown",
+        "evidence": [
+          {
+            "unit": "p2-0192-003",
+            "quote": "already twenty years old"
+          }
+        ]
+      },
+      "location": {
+        "text": "Marion County, Oregon",
+        "country": "United States",
+        "state_province": "Oregon",
+        "county": "Marion",
+        "locality": "logging camp near Detroit Lake",
+        "evidence": [
+          {
+            "unit": "p2-0192-003",
+            "quote": "Marion County, Oregon"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "1997 Fahrenbach attribution",
+          "evidence": [
+            {
+              "unit": "p2-0192-004",
+              "quote": "W. Henner Fahrenbach 1997"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-jacobsen-pitchfork",
+      "title": "Jacobsen recalls father describing pitchfork thrown at barn owl",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0193-001",
+          "end": "p2-0193-001",
+          "start_char": 216
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-grayson-apples",
+      "title": "Grayson reports repeated apple thefts from neighboring orchard",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0193-002",
+          "end": "p2-0193-002",
+          "end_char": 134
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "1995 letter",
+          "evidence": [
+            {
+              "unit": "p2-0193-002",
+              "quote": "wrote in 1995"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-dardanos-onions",
+      "title": "Dardanos records grower finding rows of onions removed",
+      "account_type": "evidence_only",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0193-002",
+          "end": "p2-0193-002",
+          "start_char": 134
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "San Joaquin Valley of California",
+        "country": "United States",
+        "state_province": "California",
+        "county": null,
+        "locality": "San Joaquin Valley",
+        "evidence": [
+          {
+            "unit": "p2-0193-002",
+            "quote": "San Joaquin Valley of California"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-georgia-pig-thief",
+      "title": "Brief report of repeated pigs carried away",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0193-003",
+          "end": "p2-0193-003",
+          "start_char": 57,
+          "end_char": 137
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Georgia",
+        "country": "United States",
+        "state_province": "Georgia",
+        "county": null,
+        "locality": null,
+        "evidence": [
+          {
+            "unit": "p2-0193-003",
+            "quote": "Georgia"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-johnson-barter",
+      "title": "Johnson relays old settler's trading with silent giant",
+      "account_type": "historical",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0193-005",
+          "end": "p2-0193-005"
+        },
+        {
+          "start": "p2-0193-008",
+          "end": "p2-0194-005",
+          "end_char": 144
+        },
+        {
+          "start": "p2-0194-006",
+          "end": "p2-0194-009"
+        }
+      ],
+      "event_date": {
+        "text": "roughly 1886",
+        "year": 1886,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "approximate_year",
+        "qualifier": "Settler recollects era of arrival and recurring interactions, not one precisely dated transaction",
+        "evidence": [
+          {
+            "unit": "p2-0194-001",
+            "quote": "roughly 1886"
+          }
+        ]
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "1946 conversation",
+          "evidence": [
+            {
+              "unit": "p2-0193-008",
+              "quote": "In 1946"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Source calls people giant Indians and author interprets as Sasquatch; attribution preserved without endorsing that interpretation. No specific location stated."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-johnson-cougar",
+      "title": "Old settler reports giant killing cougar at wharf",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0194-005",
+          "end": "p2-0194-005",
+          "start_char": 144
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "1946 conversation",
+          "evidence": [
+            {
+              "unit": "p2-0193-008",
+              "quote": "In 1946"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Distinct episode within Johnson's recollected conversation; exact date/place not stated."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-anderson-rocks",
+      "title": "Anderson surveying party reportedly pelted from slopes",
+      "account_type": "historical",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0194-011",
+          "end": "p2-0195-001"
+        }
+      ],
+      "event_date": {
+        "text": "in 1864",
+        "year": 1864,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0195-001",
+            "quote": "in 1864"
+          }
+        ]
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "Source year1864 retained; no geography imported from external retellings."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-sixes-wildman-series",
+      "title": "Historical Sixes/Thompson Flat Wildman reports summarized",
+      "account_type": "historical",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0195-002",
+          "end": "p2-0195-002"
+        },
+        {
+          "start": "p2-0195-004",
+          "end": "p2-0195-004",
+          "end_char": 491
+        }
+      ],
+      "event_date": {
+        "text": "early1800s into1900",
+        "year": 1800,
+        "month": null,
+        "day": null,
+        "year_end": 1900,
+        "precision": "broad_range",
+        "qualifier": "Broad historical range as stated by author, not precise start/end of an individual event",
+        "evidence": [
+          {
+            "unit": "p2-0195-002",
+            "quote": "early 1800's into 1900"
+          }
+        ]
+      },
+      "location": {
+        "text": "Coos County, Oregon",
+        "country": "United States",
+        "state_province": "Oregon",
+        "county": "Coos",
+        "locality": "Myrtle Point / Thompson Flat",
+        "evidence": [
+          {
+            "unit": "p2-0195-002",
+            "quote": "Coos County, Oregon"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "Lane County Leader April7,1904",
+          "evidence": [
+            {
+              "unit": "p2-0195-002",
+              "quote": "April 7, 1904"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Series of historical allegations; newspaper location Cottage Grove is not assigned as sighting locality."
+      ],
+      "related_keys": [
+        {
+          "key": "supplement-thompsons-prospector-reference",
+          "relationship": "possibly_related",
+          "note": "Earlier brief prospector reference shares Thompson's Flat/Oregon and rock throwing, but no specific identity/date establishes one occurrence."
+        }
+      ]
+    },
+    {
+      "key": "supplement-wheatcroft-klamath-boulder",
+      "title": "Lester Wheatcroft reports boulder landing near him while fishing",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0195-007",
+          "end": "p2-0196-001"
+        }
+      ],
+      "event_date": {
+        "text": "spring run-off",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "season",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0195-007",
+            "quote": "spring run-off"
+          }
+        ]
+      },
+      "location": {
+        "text": "Klamath River",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "Klamath River near forest service road",
+        "evidence": [
+          {
+            "unit": "p2-0195-007",
+            "quote": "Klamath River"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "Ernestine W.1987 attribution",
+          "evidence": [
+            {
+              "unit": "p2-0196-001",
+              "quote": "Ernestine W. 1987"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "No creature observed; boulder source unidentified. No state inferred from river name."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-meszaros-salmon-canoe",
+      "title": "Meszaros relays canoeists seeing figure hurling boulders",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0196-002",
+          "end": "p2-0196-003"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "Salmon River in Idaho",
+        "country": "United States",
+        "state_province": "Idaho",
+        "county": null,
+        "locality": "Salmon River",
+        "evidence": [
+          {
+            "unit": "p2-0196-003",
+            "quote": "Salmon River in Idaho"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "August2001 receipt",
+          "evidence": [
+            {
+              "unit": "p2-0196-002",
+              "quote": "August 2001"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Introduction calls this friends' account, quoted narration uses we; retained as relayed report."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-broadmoor-snow-tracks",
+      "title": "Golfer relays tracks circling Broadmoor first tee",
+      "account_type": "evidence_only",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0196-005",
+          "end": "p2-0196-005"
+        }
+      ],
+      "event_date": {
+        "text": "two winters before",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Relative to2003 conversation; no exact year/day asserted",
+        "evidence": [
+          {
+            "unit": "p2-0196-005",
+            "quote": "two winters before"
+          }
+        ]
+      },
+      "location": {
+        "text": "The Broadmoor in Colorado Springs",
+        "country": "United States",
+        "state_province": "Colorado",
+        "county": null,
+        "locality": "Broadmoor east golf course, Colorado Springs",
+        "evidence": [
+          {
+            "unit": "p2-0196-005",
+            "quote": "The Broadmoor in Colorado Springs"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "2003 conversation",
+          "evidence": [
+            {
+              "unit": "p2-0196-005",
+              "quote": "in 2003"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-silverton-motorcyclists",
+      "title": "Two riders report screaming figure throwing rocks from slope",
+      "account_type": "secondhand",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0196-007",
+          "end": "p2-0197-001"
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": "east of Silverton, Colorado",
+        "country": "United States",
+        "state_province": "Colorado",
+        "county": null,
+        "locality": "east of Silverton above timberline",
+        "evidence": [
+          {
+            "unit": "p2-0196-008",
+            "quote": "east of Silverton, Colorado"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "publication",
+          "text": "Bow website since2003",
+          "evidence": [
+            {
+              "unit": "p2-0196-007",
+              "quote": "since 2003"
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-petermann-bushwoman",
+      "title": "Petermann narrative describes prospector seeing woman feed infant",
+      "account_type": "historical",
+      "incident_scope": "single",
+      "spans": [
+        {
+          "start": "p2-0197-007",
+          "end": "p2-0197-007"
+        },
+        {
+          "start": "p2-0197-009",
+          "end": "p2-0198-003"
+        },
+        {
+          "start": "p2-0198-005",
+          "end": "p2-0198-005"
+        }
+      ],
+      "event_date": {
+        "text": "In 1918",
+        "year": 1918,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "year",
+        "qualifier": null,
+        "evidence": [
+          {
+            "unit": "p2-0198-001",
+            "quote": "In 1918"
+          }
+        ]
+      },
+      "location": {
+        "text": "a day's walk north of Wrangell",
+        "country": "United States",
+        "state_province": "Alaska",
+        "county": null,
+        "locality": "north of Wrangell",
+        "evidence": [
+          {
+            "unit": "p2-0198-001",
+            "quote": "back to Wrangell from a northern most mining camp"
+          },
+          {
+            "unit": "p2-0197-007",
+            "quote": "Wrangell, AK"
+          }
+        ]
+      },
+      "other_dates": [
+        {
+          "role": "report",
+          "text": "July2005 forwarding postmark",
+          "evidence": [
+            {
+              "unit": "p2-0197-007",
+              "quote": "July 2005"
+            }
+          ]
+        },
+        {
+          "role": "publication",
+          "text": "1947 narrative attribution",
+          "evidence": [
+            {
+              "unit": "p2-0197-009",
+              "quote": "1947 narrative"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "1918 is encounter year;1947 labels narrative;2005 is forwarding. Later prospector death described as starvation is retained as follow-up background, not Sasquatch killing."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-petermann-stikine-fragment",
+      "title": "Damaged journal fragment mentions bushman and capsized dugout",
+      "account_type": "historical",
+      "incident_scope": "uncertain",
+      "spans": [
+        {
+          "start": "p2-0198-004",
+          "end": "p2-0198-004"
+        }
+      ],
+      "event_date": {
+        "text": "last spring",
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "relative",
+        "qualifier": "Relative to journal fragment; no exact year normalized",
+        "evidence": [
+          {
+            "unit": "p2-0198-004",
+            "quote": "last spring"
+          }
+        ]
+      },
+      "location": {
+        "text": "Stikine River",
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": "Stikine River",
+        "evidence": [
+          {
+            "unit": "p2-0198-004",
+            "quote": "Stikine River"
+          }
+        ]
+      },
+      "other_dates": [],
+      "notes": [
+        "Fragment is blurred/stained. It does not establish who capsized the dugout or whether bushman caused it; preserve as uncertain historical allegation."
+      ],
+      "related_keys": []
+    },
+    {
+      "key": "supplement-woodburn-hut-series",
+      "title": "Woodburn passage reports families in huts and boar remains",
+      "account_type": "secondhand",
+      "incident_scope": "multiple",
+      "spans": [
+        {
+          "start": "p2-0188-007",
+          "end": "p2-0188-007",
+          "start_char": 136
+        },
+        {
+          "start": "p2-0189-001",
+          "end": "p2-0189-001",
+          "end_char": 162
+        }
+      ],
+      "event_date": {
+        "text": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "year_end": null,
+        "precision": "unknown",
+        "qualifier": null,
+        "evidence": []
+      },
+      "location": {
+        "text": null,
+        "country": null,
+        "state_province": null,
+        "county": null,
+        "locality": null,
+        "evidence": []
+      },
+      "other_dates": [],
+      "notes": [
+        "Generic local series contains one specific but undated hut with boar remains. No individual witnesses or exact site identified; no exact occurrence count."
+      ],
+      "related_keys": []
+    }
+  ],
+  "context": [
+    {
+      "start": "p2-0171-003",
+      "end": "p2-0171-003",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0172-004",
+      "end": "p2-0172-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0173-003",
+      "end": "p2-0173-003",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0173-007",
+      "end": "p2-0173-007",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0175-001",
+      "end": "p2-0175-001",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0176-002",
+      "end": "p2-0176-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0176-005",
+      "end": "p2-0176-005",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0177-004",
+      "end": "p2-0177-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0178-004",
+      "end": "p2-0178-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0179-002",
+      "end": "p2-0179-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0181-002",
+      "end": "p2-0181-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0181-004",
+      "end": "p2-0181-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0182-005",
+      "end": "p2-0182-005",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0183-004",
+      "end": "p2-0183-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0185-002",
+      "end": "p2-0185-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0186-002",
+      "end": "p2-0186-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0188-004",
+      "end": "p2-0188-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0189-002",
+      "end": "p2-0189-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0189-005",
+      "end": "p2-0189-005",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0190-006",
+      "end": "p2-0190-006",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0191-002",
+      "end": "p2-0191-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0192-002",
+      "end": "p2-0192-002",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0193-004",
+      "end": "p2-0193-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0193-007",
+      "end": "p2-0193-007",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0194-010",
+      "end": "p2-0194-010",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0195-003",
+      "end": "p2-0195-003",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0195-006",
+      "end": "p2-0195-006",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0196-004",
+      "end": "p2-0196-004",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0196-006",
+      "end": "p2-0196-006",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0197-006",
+      "end": "p2-0197-006",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0197-008",
+      "end": "p2-0197-008",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0198-006",
+      "end": "p2-0198-006",
+      "category": "heading",
+      "note": "Section or case heading."
+    },
+    {
+      "start": "p2-0179-img01",
+      "end": "p2-0179-img01",
+      "category": "illustration",
+      "note": "Decorative book logo; visually inspected, no incident information."
+    },
+    {
+      "start": "p2-0182-001",
+      "end": "p2-0182-001",
+      "category": "reference",
+      "note": "Acknowledgment of historical clipping collector."
+    },
+    {
+      "start": "p2-0183-005",
+      "end": "p2-0183-005",
+      "category": "reference",
+      "note": "Acknowledgment of research assistance."
+    },
+    {
+      "start": "p2-0171-003",
+      "end": "p2-0198-006",
+      "category": "general_discussion",
+      "note": "All residual source text in this assigned range was read. Author commentary, transitions and generalized behavior discussions are preserved outside account records."
+    }
+  ],
+  "images": [
+    {
+      "unit": "p2-0179-img01",
+      "review": "visual",
+      "description": "Small decorative walking-creature logo beside text The de facto Sasquatch. Full page rendered and visually inspected; no additional report text inside image.",
+      "account_key": null,
+      "transcription": null
+    }
+  ],
+  "coverage": {
+    "read_all_text_units": false,
+    "unresolved": [],
+    "reviewed_range": {
+      "start": "p2-0171-003",
+      "end": "p2-0198-006",
+      "read_all_range_text_units": true,
+      "note": "Supplement is complete only for this range; integrate with principal Part2a review before marking whole shard complete."
+    }
+  }
+}

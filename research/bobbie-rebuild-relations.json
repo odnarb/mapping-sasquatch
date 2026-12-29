@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-08",
+  "method": "Parent compared the named source passages and their episode scope. Literal-overlap candidates were leads only; generic repeated commentary was not linked as an event.",
+  "relationships": [
+    {
+      "from": "part1/lake-woods-captive",
+      "to": "part2a/lake-woods-captive",
+      "relationship": "same_account_retelling",
+      "note": "Both reproduce the historical newspaper account of a captive taken from the Lake of the Woods region to France, including the dead bear detail; preserve wording and citation differences."
+    },
+    {
+      "from": "part1/nighthawk-brusseau",
+      "to": "part2b/brusseau-elliott-fight",
+      "relationship": "same_account_retelling",
+      "note": "Same George Brusseau / grandfather Elliott 1944 account near Nighthawk, repeated with the fight and hunting details."
+    },
+    {
+      "from": "part1/palmer-lake-bass",
+      "to": "part2b/brusseau-palmer",
+      "relationship": "same_account_retelling",
+      "note": "Same grandfather's hearsay about bass-diving figures in Palmer Lake, distinct from the Nighthawk fight. This is a repeated unenumerated series, not one established incident."
+    },
+    {
+      "from": "part1/lillooet-fish-gifts",
+      "to": "part2b/abraham-fish-gifts",
+      "relationship": "same_account_retelling",
+      "note": "Same Marie Abraham account of older women leaving fish by Lillooet Lake; dates describe her statement, not individual disappearances."
+    },
+    {
+      "from": "part1/duffy-lake-sister",
+      "to": "part2b/abraham-sister",
+      "relationship": "same_account_retelling",
+      "note": "Same sister's Duffy Lake Road sighting quoted within Marie Abraham's gifting account."
+    },
+    {
+      "from": "part1/lillooet-fruit-bannock",
+      "to": "part2b/abraham-gifting",
+      "relationship": "same_account_retelling",
+      "note": "Same Marie Abraham family fruit and cousin's bannock gift-disappearance series; no direct creature observation in this passage."
+    },
+    {
+      "from": "part1/bradshaw-june2001",
+      "to": "part2a/bradshaw-white-ft-lewis",
+      "relationship": "same_account_retelling",
+      "note": "Same Fred Bradshaw / George Karras group white-figure account associated with June 16, 2001. Versions differ in estimated height and how the date is introduced; no field values were propagated between versions."
+    },
+    {
+      "from": "part2a/honna-doe-stone",
+      "to": "part2b/honna-deer",
+      "relationship": "same_account_retelling",
+      "note": "Same Honna River fly-fisher's stone-struck deer account, related by a woman later living near Terrace. Preserve Queen Charlotte Islands as event locality rather than the informant's later residence."
+    },
+    {
+      "from": "part2a/bradshaw-trailer",
+      "to": "part2b/bradshaw-trailer",
+      "relationship": "possibly_related",
+      "note": "Both refer to Fred Bradshaw trailer-rocking reports; the brief earlier series reference does not establish that every episode is the same as the later narrative. Keep distinct groups."
+    }
+  ],
+  "non_account_repetitions": [
+    {
+      "units": ["p1-0024-005", "p2-0280-003"],
+      "decision": "Repeated Farnham description remains historical commentary/context, not a duplicate Sasquatch encounter."
+    }
+  ]
+}

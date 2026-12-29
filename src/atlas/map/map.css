@@ -1,0 +1,144 @@
+/* The map's CSS controls share the same north-up coordinate system as the basemap. */
+.atlas-app .atlas-map {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  container: map / size;
+  background: var(--sea);
+  --am-edge: 18px;
+}
+.atlas-map .am-surface, .atlas-map .am-overlay {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+}
+.atlas-map .am-surface { isolation: isolate }
+.atlas-map .am-overlay { pointer-events: none; overflow: hidden }
+.atlas-map .am-bar, .atlas-map .am-zoom, .atlas-map .am-layers {
+  position: absolute; top: var(--am-edge); z-index: 3;
+}
+.atlas-map .am-bar { left: var(--am-edge); display: flex; gap: 10px }
+.atlas-map .am-layers, .atlas-map .am-zoom { right: var(--am-edge) }
+.atlas-map .am-switch, .atlas-map .am-back, .atlas-map .am-zoom, .atlas-map .am-total,
+.atlas-map .am-status {
+  color: var(--ink); background: var(--bright); border-radius: 9px; box-shadow: var(--shadow);
+}
+.atlas-map .am-switch { display: flex; gap: 3px; padding: 4px }
+.atlas-map :is(.am-switch button,.am-back,.am-total,.am-zoom button) {
+  display: flex; justify-content: center; align-items: center; gap: 7px;
+  padding: 0 12px; font-size: 13px; line-height: 1; font-weight: 660;
+}
+.atlas-map :is(.am-switch,.am-back,.am-zoom) svg { width: 17px; height: 17px }
+.atlas-map .am-switch button { height: 34px; border-radius: 6px }
+.atlas-map .am-switch button:hover, .atlas-map .am-back:hover, .atlas-map .am-zoom button:hover {
+  background: var(--tint);
+}
+.atlas-map .am-switch button[aria-pressed=true] { background: var(--deep); color: var(--paper) }
+.atlas-map .am-layers button[aria-pressed=true] { background: var(--rust); color: var(--bright) }
+.atlas-map .am-zoom { top: 74px; display: flex; flex-direction: column; overflow: hidden }
+.atlas-map .am-zoom button { width: 42px; height: 42px; padding: 0 }
+.atlas-map .am-zoom button:focus-visible { outline-offset: -3px }
+.atlas-map .am-zoom button:disabled { opacity: .38 }
+.atlas-map .am-zoom button + button { border-top: 1px solid var(--line) }
+.atlas-map .am-zoom svg { width: 20px; height: 20px; stroke-width: 1.65 }
+.atlas-map.am-dark .am-zoom { top: var(--am-edge) }
+.atlas-map .am-total { height: 38px; border: 1px solid var(--line) }
+.atlas-map .am-total i { height: 9px; width: 9px; background: var(--signal); border-radius: 50% }
+.atlas-map .am-credit {
+  position: absolute; left: 0; bottom: 0; padding: 3px 8px;
+  background: var(--paperfilm); font: 530 11px/1.35 var(--sans); color: var(--ink);
+}
+.atlas-map .am-status {
+  position: absolute; left: 50%; top: 50%; translate: -50% -50%; z-index: 2;
+  padding: 11px 14px; font-weight: 590; pointer-events: none; text-align: center; text-wrap: balance;
+}
+.atlas-map .am-sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+.atlas-map .am-node { position: absolute; top: 0; left: 0; width: 0; height: 0 }
+.atlas-map .am-node:has(:hover,:focus-visible,.is-selected,.am-guide) { z-index: 1 }
+.atlas-map .am-marker, .atlas-map .am-fan button {
+  position: absolute; display: grid; place-items: center; transform: translate(-50%, -50%);
+  pointer-events: auto; touch-action: manipulation; background: #1d5544; color: #fffef7;
+  font: 735 13px/1 var(--sans); letter-spacing: -.023em; border-radius: 50%;
+  box-shadow: 0 2px 5px #101e2040, 0 0 0 2px #fffef7f7;
+}
+.atlas-map .am-marker {
+  width: var(--am-size); height: var(--am-size); font-variant-numeric: tabular-nums;
+}
+.atlas-map .am-marker::before {
+  content: ''; position: absolute; inset: min(0px, calc(var(--am-size) / 2 - 20px)); border-radius: 50%;
+}
+.atlas-map .am-marker.am-big {
+  font-size: 14px; background: #10342c;
+  box-shadow: 0 3px 8px #112d2d54, 0 0 0 2px #fffef6, 0 0 0 6px #12332629;
+}
+.atlas-map .am-marker.single { color: var(--deep); background: #fffef7 }
+.atlas-map .am-marker.single svg { width: 17px; height: 21px }
+.atlas-map .am-marker.stack {
+  border-radius: 9px; font-size: 15px; background: #b24519;
+  box-shadow: 0 0 0 2px #fffef8, 0 5px 0 #8d381e, 0 7px 0 #fffef8, 0 8px 8px #1f282949;
+}
+.atlas-map .am-marker.outside:not(:hover,:focus) { opacity: .55 }
+.atlas-map .am-marker.related {
+  box-shadow: 0 1px 6px #192f2940, 0 0 0 2px #fffef7, 0 0 0 4px #ed742d;
+}
+.atlas-map .am-marker:is(:hover,:focus-visible,.is-selected,.am-guide) {
+  color: #fff; background: #c44918; outline-offset: 4px;
+}
+.atlas-map .am-marker.is-selected, .atlas-map .am-marker.am-guide {
+  box-shadow: 0 1px 7px #2c352636, 0 0 0 3px #fffef7, 0 0 0 7px #c44e2750;
+}
+.atlas-map .am-marker.am-guide::after {
+  content: 'Split these 2 reports'; white-space: nowrap; font: 650 13px/1.4 var(--sans);
+  position: absolute; bottom: calc(100% + 12px); letter-spacing: 0;
+  background: #12352d; color: #fffef7; padding: 7px 12px; border-radius: 6px; box-shadow: var(--shadow);
+}
+.atlas-map .am-fold {
+  position: absolute; top: -6px; left: -6px; width: 12px; height: 12px;
+  background: var(--deep); border: 1.5px solid var(--paper); border-radius: 50%;
+}
+.atlas-map .am-pins[inert] { opacity: .25 }
+.atlas-map .am-pins[inert] .am-marker { pointer-events: none }
+.atlas-map .am-fan { z-index: 2 }
+.atlas-map .am-arms { stroke: #9c401b; stroke-width: 2; filter: drop-shadow(0 1px 1px #ffffffb0) }
+.atlas-map .am-fan .am-hub { background: var(--rust); width: 36px; height: 36px; border-radius: 9px }
+.atlas-map .am-fan .branch {
+  display: flex; gap: 7px; justify-content: center; white-space: nowrap; padding: 0 12px;
+  background: #fffef7; color: var(--ink); border: 1.5px solid var(--rust); font-size: 13px;
+  border-radius: 22px; height: 38px; box-shadow: var(--shadow);
+}
+.atlas-map .am-fan .branch svg { width: 14px; height: 20px; color: var(--rust) }
+.atlas-map .am-fan .branch:is(:hover,:focus-visible,[aria-pressed=true]) { background: var(--rust); color: #fff }
+.atlas-map .am-fan .branch:is(:hover,:focus-visible,[aria-pressed=true]) svg { color: #fff }
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-map .am-fan .branch { animation: am-spread .28s ease-out }
+  @keyframes am-spread { from { translate: var(--dx) var(--dy); opacity: .2 } to { translate: 0 0; opacity: 1 } }
+}
+@container map (width < 680px) {
+  .atlas-map .am-layers span, .atlas-map .am-back span { display: none }
+  .atlas-map .am-switch button, .atlas-map .am-back { padding: 0 10px }
+}
+@container map (width < 435px) {
+  .atlas-map .am-zoom button { width: 38px; height: 38px }
+  .atlas-map .am-back { padding: 0 9px }
+}
+@container map (width < 360px) {
+  .atlas-map .am-bar .am-switch svg { display: none }
+  .atlas-map .am-marker.am-big { font-size: 12px; box-shadow: 0 0 0 2px #fffef7, 0 2px 5px #12332642 }
+}
+@media (max-width: 760px) {
+  .atlas-app .atlas-map { --am-edge: 12px }
+  .atlas-map:not(.am-dark) .am-bar { left: 112px; gap: 6px }
+  .atlas-map .am-switch { gap: 0; padding: 3px }
+  .atlas-map .am-switch button { height: 38px; padding: 0 9px; gap: 4px; font-size: 12px }
+  .atlas-map .am-switch button, .atlas-map .am-back { min-width: 36px }
+  .atlas-map .am-layers { top: 66px; right: auto; left: var(--am-edge) }
+  .atlas-map .am-layers span, .atlas-map .am-back span { display: none }
+  .atlas-map .am-zoom { top: 66px; flex-direction: row }
+  .atlas-map .am-zoom button { width: 42px; height: 39px }
+  .atlas-map .am-zoom button + button { border-top: none; border-left: 1px solid var(--line) }
+  .atlas-map .am-total { height: 38px; padding: 0 10px; font-size: 12px }
+  .atlas-map .am-credit { font-size: 10px }
+}
+@media (max-width: 354px) {
+  .atlas-map .am-bar .am-switch svg { display: none }
+  .atlas-map .am-bar .am-switch button { padding: 0 8px }
+}

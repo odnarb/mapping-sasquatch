@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mobile · Filters</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:#24493E}a:hover{color:#16302A}
+button{font:inherit;cursor:pointer}input{font:inherit}
+.cl{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(22,48,42,.35)}
+.cl b{border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Source Sans 3',sans-serif;color:#16302A;font-variant-numeric:tabular-nums}
+.cl.dk{box-shadow:0 0 0 2px #0F1714,0 2px 6px rgba(0,0,0,.5)}.cl.dk b{background:#17241F;color:#EEF3EF}
+.pin{position:absolute;width:32px;height:44px;margin:-43px 0 0 -16px}
+.sw{appearance:none;width:38px;height:22px;border-radius:11px;background:#C3CBC5;position:relative;margin:0;flex:none}
+.sw::before{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.sw:checked{background:#24493E}.sw:checked::before{left:19px}
+.ck{appearance:none;width:20px;height:20px;border-radius:5px;border:2px solid #7D8A83;position:relative;margin:0;flex:none;background:#fff}
+.ck:checked{background:#24493E;border-color:#24493E}
+.ck:checked::after{content:'';position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.num{font-variant-numeric:tabular-nums}
+</style>
+</helmet>
+<div style="width:390px;height:844px;position:relative;overflow:hidden;font-family:'Source Sans 3',system-ui,sans-serif;color:#1E2723;background:#EFEEE7">
+<img src="@@m3-map.svg@@" alt="" style="position:absolute;left:0;top:0;width:390px;height:844px"><div style="position:absolute;inset:0;background:rgba(22,35,30,.42);z-index:3"></div><section style="position:absolute;left:0;right:0;top:52px;bottom:0;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -6px 24px rgba(22,48,42,.2);z-index:4;display:flex;flex-direction:column;overflow:hidden"><div style="display:flex;justify-content:center;padding:8px 0 4px"><span style="width:40px;height:5px;border-radius:3px;background:#CBD1CC" aria-hidden="true"></span></div><div style="display:flex;align-items:center;justify-content:space-between;padding:2px 10px 10px 18px;border-bottom:1px solid #EDEBE4">
+<h2 style="margin:0;font-family:Rufina,serif;font-size:23px;color:#16302A">Filters</h2>
+<div style="display:flex;gap:2px"><button type="button" style="height:40px;padding:0 10px;border:0;background:transparent;color:#24493E;font-size:15px;font-weight:600">Reset</button>
+<button type="button" aria-label="Close filters" style="width:40px;height:40px;border:0;border-radius:20px;background:#F1F0EA;color:#2D3732;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+<div style="padding:16px 18px;flex:1;overflow:hidden">
+<div style="margin-bottom:18px"><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">Where</h3></div><label style="display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;border:1px solid #C9D1CA;border-radius:12px;background:#FBFAF6;font-size:15px;color:#1E2723"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B6660" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span style="flex:1">Washington</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B6660" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M6 9l6 6 6-6"/></svg></label></div>
+<div style="display:flex;flex-direction:column;gap:22px">
+<div><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">When</h3><span style="font-size:13px;color:#5B6660">Dec 11, 2016 – today</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<button type="button" aria-pressed="false" style="height:40px;border-radius:10px;font-size:14px;font-weight:600;background:#fff;color:#2D3732;border:1px solid #D5D9D2">All time</button><button type="button" aria-pressed="false" style="height:40px;border-radius:10px;font-size:14px;font-weight:600;background:#fff;color:#2D3732;border:1px solid #D5D9D2">Last 12 months</button><button type="button" aria-pressed="true" style="height:40px;border-radius:10px;font-size:14px;font-weight:600;background:#24493E;color:#fff;border:1px solid #24493E">Last 10 years</button><button type="button" aria-pressed="false" style="height:40px;border-radius:10px;font-size:14px;font-weight:600;background:#fff;color:#2D3732;border:1px solid #D5D9D2">Older than 10 years</button>
+</div>
+<button type="button" style="margin-top:8px;border:0;background:transparent;padding:4px 0;color:#24493E;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Pick exact dates…</button>
+</div>
+<div><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">Class</h3><a href="#" style="font-size:13px;font-weight:600">What do classes mean?</a></div>
+<div style="display:flex;flex-direction:column;gap:8px">
+<label style="display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid #B9CDBF;border-radius:12px;background:#F3F7F4"><span aria-label="Class A" style="flex:none;width:24px;height:24px;border-radius:50%;background:#24493E;color:#fff;border:2px solid #24493E;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center">A</span><input class="ck" type="checkbox" checked><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:15px;font-weight:600;color:#1E2723">Class A</span><span style="font-size:13px;color:#5B6660">Direct sighting</span></span><span class="num" style="font-size:14px;color:#47524C">15</span></label>
+<label style="display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid #B9CDBF;border-radius:12px;background:#F3F7F4"><span aria-label="Class B" style="flex:none;width:24px;height:24px;border-radius:50%;background:#fff;color:#24493E;border:2px solid #24493E;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center">B</span><input class="ck" type="checkbox" checked><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:15px;font-weight:600;color:#1E2723">Class B</span><span style="font-size:13px;color:#5B6660">Sounds, tracks or a distant view</span></span><span class="num" style="font-size:14px;color:#47524C">49</span></label>
+<label style="display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid #E1DED4;border-radius:12px;background:#fff"><span aria-label="Class C" style="flex:none;width:24px;height:24px;border-radius:50%;background:#fff;color:#5B6660;border:2px dashed #7D8A83;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center">C</span><input class="ck" type="checkbox"><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:15px;font-weight:600;color:#1E2723">Class C</span><span style="font-size:13px;color:#5B6660">Second-hand account</span></span><span class="num" style="font-size:14px;color:#47524C">0</span></label>
+</div></div>
+<div><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">Season</h3></div><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><button type="button" aria-pressed="true" style="height:40px;border-radius:10px;background:#E3ECE6;border:1px solid #B9CDBF;color:#16302A;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px">Spring<span class="num" style="font-weight:500;opacity:.75">16</span></button><button type="button" aria-pressed="true" style="height:40px;border-radius:10px;background:#E3ECE6;border:1px solid #B9CDBF;color:#16302A;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px">Summer<span class="num" style="font-weight:500;opacity:.75">25</span></button><button type="button" aria-pressed="true" style="height:40px;border-radius:10px;background:#E3ECE6;border:1px solid #B9CDBF;color:#16302A;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px">Fall<span class="num" style="font-weight:500;opacity:.75">15</span></button><button type="button" aria-pressed="true" style="height:40px;border-radius:10px;background:#E3ECE6;border:1px solid #B9CDBF;color:#16302A;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px">Winter<span class="num" style="font-weight:500;opacity:.75">8</span></button></div></div>
+<div><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">Sources & collections</h3></div>
+<label style="display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid #B9CDBF;border-radius:12px;background:#F3F7F4"><input class="ck" type="checkbox" checked><span style="flex:1;display:flex;flex-direction:column"><span style="font-size:15px;font-weight:600;color:#1E2723">BFRO</span><span style="font-size:13px;color:#5B6660">Public report database</span></span><span class="num" style="font-size:14px;color:#47524C">64</span></label>
+<p style="margin:8px 2px 0;font-size:13px;color:#5B6660">Coming later: NAWAC, John Green, Bobbie Short. They appear here once imported and checked.</p>
+</div>
+<div><div style="display:flex;align-items:baseline;justify-content:space-between;margin:0 0 10px"><h3 style="margin:0;font-size:13px;font-weight:700;color:#16302A;text-transform:uppercase;letter-spacing:.7px">Location</h3></div>
+<label style="display:flex;align-items:center;gap:12px;font-size:15px;color:#1E2723"><input class="sw" type="checkbox" checked><span style="flex:1">Include list-only reports<span style="display:block;font-size:13px;color:#5B6660">No usable map location, still searchable</span></span><span class="num" style="font-size:14px;color:#47524C">8</span></label>
+</div>
+</div>
+</div>
+<div style="padding:12px 18px 18px;border-top:1px solid #EDEBE4;background:#fff">
+<button type="button" class="num" style="width:100%;height:52px;border-radius:14px;border:0;background:#24493E;color:#fff;font-size:16px;font-weight:700">Show 64 reports</button></div></section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

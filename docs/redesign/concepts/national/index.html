@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11352d">
+<title>National atlas · Mapping Sasquatch</title>
+<link rel="stylesheet" href="./national.css">
+<link rel="icon" href="../../source/assets/mark.svg">
+<script type="module" src="./atlas.mjs"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../" aria-label="Mapping Sasquatch · Compare designs"><i data-icon="foot"></i><span>Mapping Sasquatch</span></a>
+  <nav aria-label="Explore the atlas">
+    <button data-action="home" aria-current="true"><i data-icon="map"></i>Overview</button>
+    <button data-action="olympic"><i data-icon="mountain"></i>Olympic<span> Peninsula</span></button>
+    <button data-action="ozette"><i data-icon="pin"></i>Ozette<span> Lake</span></button>
+    <button data-action="shared"><i data-icon="stack"></i>Shared<span> location</span></button>
+  </nav>
+  <button class="key" data-action="key" aria-label="Map key"><i data-icon="info"></i>Map key</button>
+</header>
+<main>
+  <aside id="panel" aria-label="Report index">
+    <div id="browsing">
+      <img class="panorama" src="../art/olympic.png" alt="">
+      <div class="tools">
+        <div class="title-line"><h1>Report archive</h1><button class="dismiss" data-action="fold" aria-label="Return to map"><i data-icon="down"></i></button></div>
+        <div class="lookup"><label><i data-icon="search"></i><input id="q" type="search" autocomplete="off" placeholder="Place, keyword or report #" aria-label="Search the BFRO archive"></label>
+          <button data-action="filters"><i data-icon="filter"></i>Filters</button></div>
+        <div id="applied"></div>
+      </div>
+      <div id="list-head"></div>
+      <div id="rows"></div>
+    </div>
+    <div id="detail" hidden></div>
+  </aside>
+  <div id="view" role="region" aria-label="Interactive report map">
+    <div id="surface"></div>
+    <div id="pins"></div>
+    <div id="fan"></div>
+    <div id="tip" hidden></div>
+    <div id="hud">
+      <button data-action="back" hidden><i data-icon="back"></i><span>Back</span></button>
+      <button data-action="search" aria-label="Find reports"><i data-icon="search"></i></button>
+    </div>
+    <div id="basemap" hidden>
+      <button data-action="terrain" aria-pressed="true"><i data-icon="mountain"></i>Terrain</button>
+      <button data-action="satellite" aria-pressed="false"><i data-icon="layers"></i>Satellite</button>
+    </div>
+    <div id="zoom">
+      <button data-action="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+      <button data-action="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+      <button data-action="fit" title="Fit all mapped results" aria-label="Fit all mapped results"><i data-icon="fit"></i></button>
+    </div>
+    <div id="legend"><span class="legend-dot">12</span>Group<span class="legend-print"><i data-icon="foot"></i></span>Report<span class="legend-stack"><i data-icon="stack"></i></span>Shared point</div>
+    <div id="notice" role="status">Loading the atlas…</div>
+    <button id="fallback" hidden data-action="key">Outline map · Natural Earth</button>
+  </div>
+  <button id="sheet" data-action="list" aria-expanded="false" aria-controls="panel"></button>
+</main>
+<dialog aria-labelledby="modal-title"></dialog>
+<div id="live" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

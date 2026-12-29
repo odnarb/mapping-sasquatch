@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design studies · Mapping Sasquatch</title>
+<style>
+@font-face{font-family:Sans;src:url(fonts/dm-sans-latin-wght-normal.woff2);font-weight:100 900}
+@font-face{font-family:Book;src:url(fonts/newsreader-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:Mono;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2);font-weight:500}
+*{box-sizing:border-box}
+:root{--ink:#14322b;--muted:#4c5f58;--rust:#a33f14;--paper:#f5f4ed;--rule:#c8cdc1}
+body{background:var(--paper);color:var(--ink);margin:auto;padding:0 clamp(20px,4.15vw,84px);max-width:1720px;font:normal 16px/1.5 Sans,sans-serif}
+header,.wordmark,section,footer,.actions{display:flex;align-items:center;justify-content:space-between}
+header{padding:30px 0;gap:14px;border-bottom:1px solid var(--ink)}
+h1,h2,p{margin:0}
+.wordmark{gap:15px}
+.wordmark svg{color:#d85821;width:38px;flex:none;transform:rotate(-20deg)}
+h1{font:560 clamp(26px,2.25vw,38px)/1.18 Book,serif;letter-spacing:-.04em}
+header p,footer{color:var(--muted);font-size:14px}
+button,a{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid #a5ada1;border-radius:6px;padding:10px 15px;font-size:14px;font-weight:600;background:transparent;display:flex;align-items:center;gap:12px}
+button:hover{background:#e8eadf}
+button svg{width:17px;height:17px}
+button[aria-expanded=true] svg{transform:rotate(45deg)}
+a{text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+section{display:grid;grid-template-columns:minmax(250px,1.32fr) 3.46256fr 1fr;gap:clamp(16px,1.8vw,34px);padding:clamp(32px,3.1vw,60px) 0;border-bottom:1px solid var(--rule)}
+[hidden]{display:none!important}
+.copy{padding-right:clamp(10px,2vw,40px)}
+.number{font:500 13px Mono,monospace;color:var(--rust);letter-spacing:.05em;display:flex;align-items:center;gap:11px;margin-bottom:20px}
+.number:after{content:'';height:1px;width:30px;background:currentColor}
+h2{font:530 clamp(44px,4.1vw,76px)/.99 Book,serif;letter-spacing:-.056em}
+.copy p{margin:12px 0 23px;font-size:clamp(15px,1.16vw,19px);letter-spacing:-.01em;color:var(--muted);text-wrap:pretty;max-width:32ch}
+.actions{gap:10px 20px;flex-wrap:wrap;justify-content:flex-start}
+.try{display:inline-flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:650;gap:15px;text-decoration:none;border-bottom:1px solid;padding:6px 0}
+.try svg{width:17px;height:17px}
+.choice{border-top:1px solid var(--rule);margin-top:32px;padding-top:16px;display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;max-width:300px}
+label{font-size:13px;color:var(--muted)}
+select{font:600 14px Sans,sans-serif;background:transparent;color:var(--ink);border:1px solid #a5ada1;border-radius:5px;min-height:38px;padding:4px 8px;cursor:pointer;flex:1;max-width:100%}
+.shot{cursor:zoom-in;display:block;outline:1px solid #122e2612;box-shadow:0 3px 4px #1c342012,0 11px 26px -9px #20302829;transition:box-shadow .16s ease}
+.shot:hover{box-shadow:0 3px 4px #1c34201a,0 11px 28px -9px #20302852}
+img{display:block;width:100%;aspect-ratio:1440/900}
+.phone img{aspect-ratio:390/844}
+#original img{aspect-ratio:auto}
+footer{gap:18px;padding:22px 0 28px}
+footer a{white-space:nowrap}
+@media(max-width:1110px){
+  section{grid-template-columns:3.46256fr 1fr;gap:22px}
+  .copy{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px 24px;padding:0}
+  h2{font-size:44px}
+  .number{display:none}
+  .copy p{grid-row:2;margin:0;max-width:56ch}
+  .actions{grid-column:2;grid-row:1;justify-self:end}
+  .choice{margin:0;padding:0;border:0;justify-self:end}
+  footer{font-size:13px}
+}
+@media(max-width:700px){
+  header,footer{align-items:flex-start;flex-direction:column}
+  header{padding:20px 0}
+  .wordmark{gap:10px}
+  .wordmark svg{width:28px}
+  header p{font-size:13px;margin-top:4px}
+  button{font-size:13px;padding:8px 10px}
+  section{display:flex;flex-direction:column;align-items:stretch}
+  .copy{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+  .copy p{font-size:16px}
+  .choice{width:100%;margin-top:6px;max-width:none}
+  select{min-height:44px;font-size:16px}
+  h2{font-size:41px}
+  .phone{width:min(82%,330px);align-self:center}
+}
+@media(prefers-reduced-motion:reduce){.shot{transition:none}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wordmark">
+    <svg viewBox="0 0 30 38" fill="currentColor" aria-hidden="true"><g transform="rotate(13 15 19)"><path d="M5 15C6 9 23 7 25 13C27 18 21 23 21 28C21 37 11 37 10 30C10 24 4 20 5 15Z"/><ellipse cx="21.8" cy="5.3" rx="3.6" ry="4.3"/><ellipse cx="14" cy="4.5" rx="2.7" ry="3.1"/><ellipse cx="8.1" cy="6" rx="2.2" ry="2.5"/><circle cx="4" cy="9.6" r="1.8"/><circle cx="1.8" cy="13.8" r="1.35"/></g></svg>
+    <div><h1>Mapping Sasquatch</h1><p>Four ways to explore the BFRO archive</p></div>
+  </div>
+  <button aria-expanded="false" aria-controls="original"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v16M2 10h16"/></svg><span>Show original proposal</span></button>
+</header>
+<main></main>
+<footer>
+  <p>BFRO · September 14, 2026 · The first three studies cover the Olympic Peninsula. The fourth uses all 5,541 reports. Artwork is AI-generated.</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+<script>
+const entries=[
+  {
+    id:'original',name:'One panel',description:'The original proposal opens on a national map. One floating panel switches between results, report details and filters.',
+    states:[['Explore','../01-desktop-explore','../04-mobile-explore'],['Report','../02-desktop-report','../05-mobile-report'],['Filters','../03-desktop-filters','../06-mobile-filters'],['Mobile list','../01-desktop-explore','../07-mobile-list']]
+  },
+  {
+    id:'atlas',name:'Atlas',description:'Start with a place. Browse 101 reports across four counties, select a pin and keep the surrounding terrain in view.',
+    states:[['Explore','atlas'],['Report','report'],['Filters','filters'],['Density','density'],['Mobile list','atlas','list-mobile']]
+  },
+  {
+    id:'patterns',name:'Patterns',description:'Start with a question. Where did people report encounters in July? Pick a month, season or decade to see the matching places and accounts.',
+    states:[['July','patterns'],['Winter','winter']]
+  },
+  {
+    id:'journal',name:'Field notes',description:'Start with a witness account. Read an excerpt, check the original report or find the location on the map.',
+    states:[['Upper Hoh Road','journal'],['Shi Shi Beach','beach'],['Elk Mountain','ridge']]
+  },
+  {
+    id:'national',name:'National atlas',description:'Follow a cluster to the next split. At shared locations, the report numbers fan out from one point. These previews use the outline map. Try the live version for Google terrain and satellite views.',
+    states:[['Overview','national'],['Cluster split','national-split'],['Olympic Peninsula','national-olympic'],['Ozette Lake','national-ozette'],['Shared location','national-shared'],['Open report','national-detail']]
+  }
+];
+const arrow='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 17 16 4M4 4h12v12"/></svg>';
+for(const [i,{id,name,description,states}] of entries.entries()){
+  const section=document.createElement('section');
+  section.id=id;
+  section.hidden=!i;
+  section.setAttribute('aria-labelledby',id+'-heading');
+  const live=location.hostname==='127.0.0.1'&&location.port==='5187'?'http://127.0.0.1:5188/concepts/national/':'national/';
+  const actions=id==='national'?`<a class="try" href="${live}">Try National atlas ${arrow}</a>`:i?`<a class="try" href="screen.html#${id}">Try ${name} ${arrow}</a>`:
+    `<a class="try" href="../08-pins-and-markers.png">Markers ${arrow}</a><a class="try" href="../09-foundations.png">Foundations ${arrow}</a>`;
+  section.innerHTML=`<div class="copy">
+    <span class="number">${i?'0'+i:'Original'}</span>
+    <h2 id="${id}-heading">${name}</h2>
+    <p>${description}</p>
+    <div class="actions">${actions}</div>
+    <div class="choice"><label for="${id}-state">Preview</label><select id="${id}-state" aria-label="${name} preview">
+      ${states.map(([label],n)=>`<option value="${n}">${label}</option>`).join('')}
+    </select></div>
+  </div>
+  <a class="shot" target="_blank" rel="noopener"><img alt=""></a>
+  <a class="shot phone" target="_blank" rel="noopener"><img alt=""></a>`;
+  const select=section.querySelector('select');
+  function update(){
+    const [label,desktop,phone]=states[select.value];
+    section.querySelectorAll('.shot').forEach((a,n)=>{
+      const path=(i?'previews/':'')+(n?phone||desktop+'-mobile':desktop)+'.png';
+      a.href=path;
+      const img=a.querySelector('img');
+      img.src=path;
+      img.alt=`${name} · ${!n&&label==='Mobile list'?'Explore':label} on ${n?'mobile':'desktop'}. Open full-size preview.`;
+    });
+  }
+  select.onchange=update;
+  update();
+  document.querySelector('main').append(section);
+}
+const toggle=document.querySelector('header button');
+const original=document.getElementById('original');
+toggle.onclick=()=>{
+  original.hidden=!original.hidden;
+  toggle.setAttribute('aria-expanded',String(!original.hidden));
+  toggle.querySelector('span').textContent=original.hidden?'Show original proposal':'Hide original proposal';
+};
+</script>
+</body>
+</html>

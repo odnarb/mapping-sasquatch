@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-10-08",
+  "verdict": "incomplete_requires_rebuild",
+  "conclusion": "Incomplete extraction with mixed account boundaries, repeated accounts, non-report rows and contaminated dates/locations;353rows are document chunks, not validated sightings. Rebuild account records before independent incident analysis.",
+  "catalog_path": "data/Bobbie-Short-sightings-catalog.json",
+  "catalog_sha256": "3235c32639baddea4ac445e808f3ab5277a3d34cb3a8c032591c29f75eafc8cf",
+  "catalog_modified": false,
+  "pdfs": [
+    {
+      "part": "part1",
+      "path": "data/references/The-de-facto-Sasquatch-Behaviors-PART-1.pdf",
+      "sha256": "48b0e58bdfcf6d94ca66df2a95f34d91df0e2eb232d8f9ff3513386568a13b9b",
+      "physical_pages": 157
+    },
+    {
+      "part": "part2",
+      "path": "data/references/The-de-facto-Sasquatch-Behaviors-PART-2.pdf",
+      "sha256": "e8b232f478c54f59c5af70d8bcb928f0ff4414784dd233d36511bfaffbcf131f",
+      "physical_pages": 406
+    }
+  ],
+  "scope": {
+    "pdf_pages_screened": 563,
+    "catalog_rows_screened": 353,
+    "all_pages_classified": true,
+    "all_candidate_long_gaps_dispositioned": true,
+    "missing_run_candidates_reviewed": 61,
+    "manual_review": "Targeted full extracted-page and catalog-boundary review plus selected rendered pages; not a hand-enumerated census of every incident.",
+    "image_bearing_pages": 47,
+    "image_resource_references": 51,
+    "all_images_transcribed": false,
+    "unique_incident_count_known": false,
+    "external_archive_completeness_checked": false
+  },
+  "text_preservation": [
+    {
+      "pdf": "part1",
+      "source_path": "data/references/The-de-facto-Sasquatch-Behaviors-PART-1.pdf",
+      "sha256": "48b0e58bdfcf6d94ca66df2a95f34d91df0e2eb232d8f9ff3513386568a13b9b",
+      "page_count": 157,
+      "catalog_rows": 103,
+      "source_tokens": 75522,
+      "tokens_in_matching_5grams": 73513,
+      "tokens_in_matching_10grams": 73469,
+      "text_match_5gram_percent": 97.34,
+      "text_match_10gram_percent": 97.282,
+      "pages_without_catalog_reference": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pages_with_candidate_missing_runs": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        26,
+        32,
+        65,
+        66
+      ]
+    },
+    {
+      "pdf": "part2",
+      "source_path": "data/references/The-de-facto-Sasquatch-Behaviors-PART-2.pdf",
+      "sha256": "e8b232f478c54f59c5af70d8bcb928f0ff4414784dd233d36511bfaffbcf131f",
+      "page_count": 406,
+      "catalog_rows": 250,
+      "source_tokens": 182854,
+      "tokens_in_matching_5grams": 177161,
+      "tokens_in_matching_10grams": 176919,
+      "text_match_5gram_percent": 96.887,
+      "text_match_10gram_percent": 96.754,
+      "pages_without_catalog_reference": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        170
+      ],
+      "pages_with_candidate_missing_runs": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        31,
+        66,
+        98,
+        102,
+        158,
+        159,
+        163,
+        169,
+        170,
+        171,
+        196,
+        199,
+        226,
+        268,
+        278,
+        279,
+        309,
+        320,
+        344,
+        361,
+        384
+      ]
+    }
+  ],
+  "text_percentage_is_incident_recall": false,
+  "declared_page_match_minimum_percent": 95.833,
+  "structural_counts": {
+    "records": 353,
+    "by_part": {
+      "part2": 250,
+      "part1": 103
+    },
+    "unique_ids": 353,
+    "duplicate_id_count": 0,
+    "exact_normalized_narrative_duplicate_groups": 0,
+    "text_overlap_candidate_pairs": 3,
+    "high_text_overlap_pairs": 0,
+    "manually_confirmed_repeated_account_pairs": 2,
+    "repeated_nonincident_quotation_pairs": 1,
+    "multi_page_chunks": 272,
+    "chunks_at_least_6_pages": 21,
+    "source_span_errors": 0,
+    "calendar_invalid_dates": 0,
+    "selected_year_absent_from_narrative": 0,
+    "selected_year_differs_from_first_mentioned_year_screen": 76,
+    "region_name_collision_flags": 21,
+    "manually_confirmed_nonincident_only_chunks_minimum": 1,
+    "max_remaining_candidates_after_known_back_matter_exclusion": 352
+  },
+  "confirmed_nonincident_row_examples": [
+    "part1_0001",
+    "part1_0057",
+    "part1_0058",
+    "part1_0103"
+  ],
+  "contextual_findings": {
+    "part1": 16,
+    "part2": 35,
+    "whole_account_omission_findings_part1_minimum": 1,
+    "whole_account_omission_findings_part2": 15,
+    "count_interpretation": "Finding/account-passage counts are not unique incident counts. Findings overlap structural examples; source accounts can contain several events or repeat events elsewhere."
+  },
+  "limitations": [
+    "Text-match percentages are not the percentage of sightings captured, nor a measure of factual accuracy.",
+    "Repeated phrases may match a different occurrence; PDF extraction, hyphenation, page headers and reading order can cause false gaps.",
+    "A referenced page is not necessarily fully represented. Front matter, illustrations and bibliography are not sighting reports.",
+    "Only extractable PDF text is measured. Image-only captions or newspaper clippings are outside the token denominator.",
+    "Missing-run candidates require source context review before being called omitted accounts.",
+    "Only the two local PDFs are in scope; a complete extraction of them would not establish coverage of the author's entire original archive.",
+    "Gap screening can miss short omissions; paraphrased versions of apparently omitted accounts may appear elsewhere.",
+    "No source claim or encounter authenticity was independently established. Existing dates/locations have not been corrected by this audit."
+  ],
+  "report": "docs/bobbie-short-completeness-audit.md",
+  "evidence_inputs": [
+    {
+      "path": "data/analysis/bobbie-short-audit/coverage.json",
+      "sha256": "aee14aea96d666d58aaa5b9e718e4c0b0b2429859b991938acdbafe8dc2a65cc"
+    },
+    {
+      "path": "research/bobbie-short-structure-audit.json",
+      "sha256": "2a091d2061fd4004155943d055f2bd0fb1fe476bc4d9d754ad64a0fa7c1fd2d9"
+    },
+    {
+      "path": "research/bobbie-short-part1-audit.json",
+      "sha256": "d65d26ed04aee9c235067810b64c6712f5a688baf1f570e20e45c54e2421a8da"
+    },
+    {
+      "path": "research/bobbie-short-part2-audit.json",
+      "sha256": "5acb9990f6696689f69a2afd6ef7f7593677ced88300104e59eb15a3bce0cb67"
+    },
+    {
+      "path": "data/analysis/bobbie-short-audit/source-text/image-inventory.json",
+      "sha256": "b6bcddc2c72541840832b3a53b03e193cbaa9bc3ad0f45878224148313785772"
+    }
+  ]
+}
